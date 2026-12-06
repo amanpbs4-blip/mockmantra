@@ -1,0 +1,3564 @@
+[
+  {
+    "answer": 3,
+    "exam": "sbi-po",
+    "optionsEn": [
+      "Mango",
+      "Apple",
+      "Orange",
+      "Rose"
+    ],
+    "optionsHi": [
+      "आम",
+      "सेब",
+      "संतरा",
+      "गुलाब"
+    ],
+    "questionEn": "Four of the following words are alike in some way, while one is different. Find the one which is different.",
+    "questionHi": "निम्नलिखित शब्दों में से चार किसी प्रकार से एक समान हैं, जबकि एक भिन्न है। वह भिन्न शब्द ज्ञात कीजिए।",
+    "shift": "Main Examination 02 Jan 2022",
+    "solutionEn": "Mango, apple and orange are all fruits, while rose is a flower.",
+    "solutionHi": "आम, सेब और संतरा सभी फल हैं, जबकि गुलाब एक फूल है।",
+    "source": "Official paper",
+    "sourceUrl": "https://sbi.co.in/documents/77530/11154687/16122021-SBI+PO+%28MAIN%29+IH+2021+EN.pdf/01514a80-af56-87d0-6193-1b68f3545d0b?t=1639658222924",
+    "subject": "Reasoning Ability",
+    "topic": "Odd One Out",
+    "year": 2022
+  },
+  {
+    "answer": 2,
+    "exam": "sbi-po",
+    "optionsEn": [
+      "Hole",
+      "Carrot",
+      "Elephant",
+      "Rat"
+    ],
+    "optionsHi": [
+      "बिल",
+      "गाजर",
+      "हाथी",
+      "चूहा"
+    ],
+    "questionEn": "Hut : Mansion :: Rabbit : ?",
+    "questionHi": "झोपड़ी : हवेली :: खरगोश : ?",
+    "shift": "Main Examination 02 Jan 2022",
+    "solutionEn": "A hut is a small dwelling and a mansion is a large dwelling, just as a rabbit is a small animal and an elephant is a large animal.",
+    "solutionHi": "झोपड़ी एक छोटा आवास है और हवेली एक बड़ा आवास है, वैसे ही खरगोश एक छोटा जानवर है और हाथी एक बड़ा जानवर है।",
+    "source": "Official paper",
+    "sourceUrl": "https://sbi.co.in/documents/77530/11154687/16122021-SBI+PO+%28MAIN%29+IH+2021+EN.pdf/01514a80-af56-87d0-6193-1b68f3545d0b?t=1639658222924",
+    "subject": "Reasoning Ability",
+    "topic": "Analogy",
+    "year": 2022
+  },
+  {
+    "answer": 1,
+    "exam": "sbi-po",
+    "optionsEn": [
+      "Honesty",
+      "Intelligence",
+      "Perseverance",
+      "Efficiency"
+    ],
+    "optionsHi": [
+      "ईमानदारी",
+      "बुद्धिमत्ता",
+      "दृढ़ता",
+      "दक्षता"
+    ],
+    "questionEn": "Study the following table carefully and answer the question. The table shows percentages out of a total of 700 employees ranking six attributes that help promotion. Rank I is the highest. Percent of employees giving ranks I, II, III, IV, V, VI: Seniority: 32, 17, 22, 19, 5, 5; Perseverance: 14, 19, 17, 9, 27, 14; Efficiency: 15, 19, 21, 14, 14, 17; Intelligence: 10, 14, 10, 14, 17, 35; Honesty: 24, 17, 7, 9, 27, 16; Sociability: 5, 14, 23, 35, 10, 13. Which attribute is considered the least important for promotion?",
+    "questionHi": "निम्नलिखित तालिका का ध्यानपूर्वक अध्ययन करें और प्रश्न का उत्तर दें। तालिका में कुल 700 कर्मचारियों द्वारा पदोन्नति में सहायक छह गुणों को दी गई रैंक का प्रतिशत दर्शाया गया है। रैंक I सर्वोच्च है। रैंक I, II, III, IV, V, VI देने वाले कर्मचारियों का प्रतिशत: वरिष्ठता: 32, 17, 22, 19, 5, 5; दृढ़ता: 14, 19, 17, 9, 27, 14; दक्षता: 15, 19, 21, 14, 14, 17; बुद्धिमत्ता: 10, 14, 10, 14, 17, 35; ईमानदारी: 24, 17, 7, 9, 27, 16; मिलनसारिता: 5, 14, 23, 35, 10, 13। पदोन्नति के लिए किस गुण को सबसे कम महत्वपूर्ण माना जाता है?",
+    "shift": "Main Examination 02 Jan 2022",
+    "solutionEn": "The least important attribute is the one ranked last (Rank VI) by the most employees. Intelligence has the highest Rank VI percentage, 35%, so it is considered the least important.",
+    "solutionHi": "सबसे कम महत्वपूर्ण गुण वह है जिसे सबसे अधिक कर्मचारियों ने अंतिम रैंक (रैंक VI) दी है। बुद्धिमत्ता का रैंक VI प्रतिशत सबसे अधिक, 35%, है, इसलिए इसे सबसे कम महत्वपूर्ण माना जाता है।",
+    "source": "Official paper",
+    "sourceUrl": "https://sbi.co.in/documents/77530/11154687/16122021-SBI+PO+%28MAIN%29+IH+2021+EN.pdf/01514a80-af56-87d0-6193-1b68f3545d0b?t=1639658222924",
+    "subject": "Quantitative Aptitude",
+    "topic": "Data Interpretation",
+    "year": 2022
+  },
+  {
+    "answer": 2,
+    "exam": "sbi-po",
+    "optionsEn": [
+      "Energy",
+      "Tourism",
+      "Service",
+      "Agriculture"
+    ],
+    "optionsHi": [
+      "ऊर्जा",
+      "पर्यटन",
+      "सेवा",
+      "कृषि"
+    ],
+    "questionEn": "Which of the following sectors contributes maximum in deciding the growth in income of the states in India?",
+    "questionHi": "भारत में राज्यों की आय की वृद्धि तय करने में निम्नलिखित में से कौन-सा क्षेत्र सर्वाधिक योगदान देता है?",
+    "shift": "Main Examination 02 Jan 2022",
+    "solutionEn": "The service sector is the largest contributor to the income of Indian states, ahead of agriculture, industry and other sectors.",
+    "solutionHi": "सेवा क्षेत्र भारतीय राज्यों की आय में सबसे बड़ा योगदान देता है, जो कृषि, उद्योग और अन्य क्षेत्रों से आगे है।",
+    "source": "Official paper",
+    "sourceUrl": "https://sbi.co.in/documents/77530/11154687/16122021-SBI+PO+%28MAIN%29+IH+2021+EN.pdf/01514a80-af56-87d0-6193-1b68f3545d0b?t=1639658222924",
+    "subject": "General Awareness",
+    "topic": "Economics",
+    "year": 2022
+  },
+  {
+    "answer": 0,
+    "exam": "sbi-po",
+    "optionsEn": [
+      "conquer",
+      "smash",
+      "earn",
+      "brave"
+    ],
+    "optionsHi": [
+      "conquer (विजय पाना)",
+      "smash (तोड़ना)",
+      "earn (कमाना)",
+      "brave (बहादुर)"
+    ],
+    "questionEn": "Select the word nearest in meaning to the word given in capitals: TRIUMPH",
+    "questionHi": "बड़े अक्षरों में दिए गए शब्द के निकटतम अर्थ वाला शब्द चुनिए: TRIUMPH",
+    "shift": "Main Examination 02 Jan 2022",
+    "solutionEn": "Triumph means to win or achieve victory, which is nearest in meaning to conquer.",
+    "solutionHi": "Triumph का अर्थ है विजय पाना या जीत हासिल करना, जो conquer (विजय पाना) के सबसे निकट है।",
+    "source": "Official paper",
+    "sourceUrl": "https://sbi.co.in/documents/77530/11154687/16122021-SBI+PO+%28MAIN%29+IH+2021+EN.pdf/01514a80-af56-87d0-6193-1b68f3545d0b?t=1639658222924",
+    "subject": "English Language",
+    "topic": "Synonyms",
+    "year": 2022
+  },
+  {
+    "exam": "ibps-po",
+    "year": 2026,
+    "shift": "Main Examination 04 Oct 2026",
+    "source": "Official paper",
+    "sourceUrl": "https://ibps.in/wp-content/uploads/IBPS-MAIN-PO-MT-XV-IH-Eng-2026.pdf",
+    "subject": "Reasoning Ability",
+    "topic": "Odd One Out",
+    "questionEn": "In the following question, four of the words are alike in some way, while one is different. Find the one which is different.",
+    "questionHi": "निम्नलिखित प्रश्न में चार शब्द किसी प्रकार से एक समान हैं, जबकि एक भिन्न है। वह भिन्न शब्द ज्ञात कीजिए।",
+    "optionsEn": [
+      "black",
+      "red",
+      "green",
+      "paint"
+    ],
+    "optionsHi": [
+      "काला",
+      "लाल",
+      "हरा",
+      "पेंट"
+    ],
+    "answer": 3,
+    "solutionEn": "Black, red, green and yellow are all names of colours, while paint is not the name of a colour.",
+    "solutionHi": "काला, लाल, हरा और पीला सभी रंगों के नाम हैं, जबकि पेंट किसी रंग का नाम नहीं है।"
+  },
+  {
+    "exam": "ibps-po",
+    "year": 2026,
+    "shift": "Main Examination 04 Oct 2026",
+    "source": "Official paper",
+    "sourceUrl": "https://ibps.in/wp-content/uploads/IBPS-MAIN-PO-MT-XV-IH-Eng-2026.pdf",
+    "subject": "Reasoning Ability",
+    "topic": "Analogy",
+    "questionEn": "Foot : man :: hoof : ?",
+    "questionHi": "पैर : मनुष्य :: खुर : ?",
+    "optionsEn": [
+      "leg",
+      "dog",
+      "horse",
+      "boy"
+    ],
+    "optionsHi": [
+      "टाँग",
+      "कुत्ता",
+      "घोड़ा",
+      "लड़का"
+    ],
+    "answer": 2,
+    "solutionEn": "Just as a man walks on his foot, a horse walks on its hoof.",
+    "solutionHi": "जैसे मनुष्य अपने पैर से चलता है, वैसे ही घोड़ा अपने खुर से चलता है।"
+  },
+  {
+    "exam": "ibps-po",
+    "year": 2026,
+    "shift": "Main Examination 04 Oct 2026",
+    "source": "Official paper",
+    "sourceUrl": "https://ibps.in/wp-content/uploads/IBPS-MAIN-PO-MT-XV-IH-Eng-2026.pdf",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism",
+    "questionEn": "Statements: All machines are windows. All windows are clouds. Conclusions: I. All machines are clouds. II. All clouds are machines. Which conclusion(s) follow?",
+    "questionHi": "कथन: सभी मशीनें खिड़कियाँ हैं। सभी खिड़कियाँ बादल हैं। निष्कर्ष: I. सभी मशीनें बादल हैं। II. सभी बादल मशीनें हैं। कौन-सा/से निष्कर्ष अनुसरण करता/करते है/हैं?",
+    "optionsEn": [
+      "None follows",
+      "Only I follows",
+      "Both I and II follow",
+      "Only II follows"
+    ],
+    "optionsHi": [
+      "कोई अनुसरण नहीं करता",
+      "केवल I अनुसरण करता है",
+      "I और II दोनों अनुसरण करते हैं",
+      "केवल II अनुसरण करता है"
+    ],
+    "answer": 1,
+    "solutionEn": "Since all machines are windows and all windows are clouds, all machines must be clouds. But the statements do not say that all clouds are machines, so conclusion II does not follow.",
+    "solutionHi": "चूँकि सभी मशीनें खिड़कियाँ हैं और सभी खिड़कियाँ बादल हैं, इसलिए सभी मशीनें बादल अवश्य हैं। लेकिन कथनों से यह नहीं निकलता कि सभी बादल मशीनें हैं, इसलिए निष्कर्ष II अनुसरण नहीं करता।"
+  },
+  {
+    "exam": "ibps-po",
+    "year": 2026,
+    "shift": "Main Examination 04 Oct 2026",
+    "source": "Official paper",
+    "sourceUrl": "https://ibps.in/wp-content/uploads/IBPS-MAIN-PO-MT-XV-IH-Eng-2026.pdf",
+    "subject": "Quantitative Aptitude",
+    "topic": "Unitary Method",
+    "questionEn": "At 10 paise each, how many paise will 6 lemons cost?",
+    "questionHi": "10 पैसे प्रति नींबू की दर से 6 नींबुओं की कीमत कितने पैसे होगी?",
+    "optionsEn": [
+      "6",
+      "10",
+      "60",
+      "610"
+    ],
+    "optionsHi": [
+      "6",
+      "10",
+      "60",
+      "610"
+    ],
+    "answer": 2,
+    "solutionEn": "6 lemons at 10 paise each cost 6 × 10 = 60 paise.",
+    "solutionHi": "10 पैसे प्रति नींबू की दर से 6 नींबुओं की कीमत 6 × 10 = 60 पैसे होगी।"
+  },
+  {
+    "exam": "ibps-po",
+    "year": 2026,
+    "shift": "Main Examination 04 Oct 2026",
+    "source": "Official paper",
+    "sourceUrl": "https://ibps.in/wp-content/uploads/IBPS-MAIN-PO-MT-XV-IH-Eng-2026.pdf",
+    "subject": "Quantitative Aptitude",
+    "topic": "Profit and Loss",
+    "questionEn": "If the profit made by selling a pen for Rs. 10 is as much as its cost, what is the cost price of the pen?",
+    "questionHi": "यदि एक पेन को 10 रुपये में बेचने पर होने वाला लाभ उसके लागत मूल्य के बराबर है, तो पेन का लागत मूल्य क्या है?",
+    "optionsEn": [
+      "Rs. 3",
+      "Rs. 5",
+      "Rs. 10",
+      "Rs. 20"
+    ],
+    "optionsHi": [
+      "3 रुपये",
+      "5 रुपये",
+      "10 रुपये",
+      "20 रुपये"
+    ],
+    "answer": 1,
+    "solutionEn": "Let the cost price be x. Profit equals cost price, so selling price = x + x = 2x = Rs. 10, giving x = Rs. 5.",
+    "solutionHi": "माना लागत मूल्य x है। लाभ लागत मूल्य के बराबर है, इसलिए विक्रय मूल्य = x + x = 2x = 10 रुपये, अतः x = 5 रुपये।"
+  },
+  {
+    "exam": "ibps-po",
+    "year": 2026,
+    "shift": "Main Examination 04 Oct 2026",
+    "source": "Official paper",
+    "sourceUrl": "https://ibps.in/wp-content/uploads/IBPS-MAIN-PO-MT-XV-IH-Eng-2026.pdf",
+    "subject": "English Language",
+    "topic": "Fill in the Blank",
+    "questionEn": "He quickly glanced ____ the book to find what it said about the Indian economy.",
+    "questionHi": "भारतीय अर्थव्यवस्था के बारे में क्या लिखा है, यह जानने के लिए उसने किताब पर जल्दी से ____ नज़र डाली।",
+    "optionsEn": [
+      "at",
+      "through",
+      "in",
+      "to"
+    ],
+    "optionsHi": [
+      "at (पर)",
+      "through (पूरी तरह)",
+      "in (में)",
+      "to (की ओर)"
+    ],
+    "answer": 1,
+    "solutionEn": "'Glance through' means to read something quickly, which fits the sentence.",
+    "solutionHi": "'Glance through' का अर्थ है किसी चीज़ को जल्दी से पढ़ना, जो इस वाक्य में उपयुक्त है।"
+  },
+  {
+    "exam": "ibps-po",
+    "year": 2026,
+    "shift": "Main Examination 04 Oct 2026",
+    "source": "Official paper",
+    "sourceUrl": "https://ibps.in/wp-content/uploads/IBPS-MAIN-PO-MT-XV-IH-Eng-2026.pdf",
+    "subject": "English Language",
+    "topic": "Synonyms",
+    "questionEn": "Select the word nearest in meaning to the word given in capitals: LETHAL",
+    "questionHi": "बड़े अक्षरों में दिए गए शब्द के निकटतम अर्थ वाला शब्द चुनिए: LETHAL",
+    "optionsEn": [
+      "light",
+      "dangerous",
+      "deadly",
+      "cruel"
+    ],
+    "optionsHi": [
+      "light (हल्का)",
+      "dangerous (खतरनाक)",
+      "deadly (घातक)",
+      "cruel (क्रूर)"
+    ],
+    "answer": 2,
+    "solutionEn": "Lethal means deadly, that is, capable of causing death.",
+    "solutionHi": "Lethal का अर्थ है घातक, अर्थात् मृत्यु का कारण बनने में सक्षम।"
+  },
+  {
+    "exam": "ibps-po",
+    "year": 2026,
+    "shift": "Main Examination 04 Oct 2026",
+    "source": "Official paper",
+    "sourceUrl": "https://ibps.in/wp-content/uploads/IBPS-MAIN-PO-MT-XV-IH-Eng-2026.pdf",
+    "subject": "General Awareness",
+    "topic": "Banking Awareness",
+    "questionEn": "To combat money laundering, which financial institution introduced the 'Know Your Customer' Scheme?",
+    "questionHi": "धन शोधन (मनी लॉन्ड्रिंग) से निपटने के लिए किस वित्तीय संस्था ने 'अपने ग्राहक को जानिए' (Know Your Customer) योजना शुरू की?",
+    "optionsEn": [
+      "IDBI",
+      "RBI",
+      "NABARD",
+      "SIDBI"
+    ],
+    "optionsHi": [
+      "आईडीबीआई",
+      "आरबीआई",
+      "नाबार्ड",
+      "सिडबी"
+    ],
+    "answer": 1,
+    "solutionEn": "The Reserve Bank of India introduced the Know Your Customer norms to prevent money laundering.",
+    "solutionHi": "भारतीय रिज़र्व बैंक ने धन शोधन (मनी लॉन्ड्रिंग) को रोकने के लिए 'अपने ग्राहक को जानिए' (KYC) मानदंड लागू किए।"
+  },
+  {
+    "exam": "ibps-clerk",
+    "year": 2024,
+    "shift": "Main Examination 13 Oct 2024",
+    "source": "Official paper",
+    "sourceUrl": "https://ibps.in/wp-content/uploads/IBPS-CLERKS-XIV-IH-Eng-2024.pdf",
+    "subject": "Reasoning Ability",
+    "topic": "Analogy",
+    "questionEn": "Day : Night :: Kind : ?",
+    "questionHi": "दिन : रात :: दयालु : ?",
+    "optionsEn": [
+      "Dark",
+      "Bright",
+      "Cruel",
+      "Generous"
+    ],
+    "optionsHi": [
+      "अंधेरा",
+      "उज्ज्वल",
+      "क्रूर",
+      "उदार"
+    ],
+    "answer": 2,
+    "solutionEn": "Day is the opposite of night, just as kind is the opposite of cruel.",
+    "solutionHi": "दिन रात का विलोम है, वैसे ही दयालु का विलोम क्रूर है।"
+  },
+  {
+    "exam": "ibps-clerk",
+    "year": 2024,
+    "shift": "Main Examination 13 Oct 2024",
+    "source": "Official paper",
+    "sourceUrl": "https://ibps.in/wp-content/uploads/IBPS-CLERKS-XIV-IH-Eng-2024.pdf",
+    "subject": "Reasoning Ability",
+    "topic": "Word Formation",
+    "questionEn": "If the letters in the word TOPS can be rearranged to form a meaningful word beginning with O, the last letter of that word is your answer. If more than one such word can be formed, M is the answer and if no such word can be formed, X is the answer.",
+    "questionHi": "यदि TOPS शब्द के अक्षरों को पुनर्व्यवस्थित करके O से शुरू होने वाला एक सार्थक शब्द बनाया जा सके, तो उस शब्द का अंतिम अक्षर आपका उत्तर है। यदि एक से अधिक ऐसे शब्द बन सकते हैं, तो उत्तर M है और यदि कोई ऐसा शब्द नहीं बन सकता, तो उत्तर X है।",
+    "optionsEn": [
+      "T",
+      "P",
+      "M",
+      "S"
+    ],
+    "optionsHi": [
+      "T",
+      "P",
+      "M",
+      "S"
+    ],
+    "answer": 3,
+    "solutionEn": "The letters of TOPS can be rearranged to form the word OPTS, which begins with O and ends with S.",
+    "solutionHi": "TOPS के अक्षरों को पुनर्व्यवस्थित करके OPTS शब्द बनाया जा सकता है, जो O से शुरू होता है और S पर समाप्त होता है।"
+  },
+  {
+    "exam": "ibps-clerk",
+    "year": 2024,
+    "shift": "Main Examination 13 Oct 2024",
+    "source": "Official paper",
+    "sourceUrl": "https://ibps.in/wp-content/uploads/IBPS-CLERKS-XIV-IH-Eng-2024.pdf",
+    "subject": "Reasoning Ability",
+    "topic": "Logical Reasoning",
+    "questionEn": "Every person above eighteen years of age who is registered as a voter, can vote. To find out whether Madhu, who was born twenty years ago, can vote, which of the following further information is needed? (I) Madhu's date of birth (II) Whether Madhu is registered as a voter",
+    "questionHi": "अठारह वर्ष से अधिक आयु का प्रत्येक व्यक्ति जो मतदाता के रूप में पंजीकृत है, मतदान कर सकता है। यह जानने के लिए कि बीस वर्ष पहले जन्मी मधु मतदान कर सकती है या नहीं, निम्नलिखित में से कौन-सी अतिरिक्त जानकारी आवश्यक है? (I) मधु की जन्म तिथि (II) क्या मधु मतदाता के रूप में पंजीकृत है",
+    "optionsEn": [
+      "Only I",
+      "Only II",
+      "Either I or II",
+      "Both I and II"
+    ],
+    "optionsHi": [
+      "केवल I",
+      "केवल II",
+      "I या II में से कोई एक",
+      "I और II दोनों"
+    ],
+    "answer": 1,
+    "solutionEn": "Madhu was born twenty years ago, so she is above eighteen. The only fact still needed is whether she is registered as a voter.",
+    "solutionHi": "मधु का जन्म बीस वर्ष पहले हुआ था, इसलिए वह अठारह वर्ष से अधिक आयु की है। अब केवल यह जानना बाकी है कि क्या वह मतदाता के रूप में पंजीकृत है।"
+  },
+  {
+    "exam": "ibps-clerk",
+    "year": 2024,
+    "shift": "Main Examination 13 Oct 2024",
+    "source": "Official paper",
+    "sourceUrl": "https://ibps.in/wp-content/uploads/IBPS-CLERKS-XIV-IH-Eng-2024.pdf",
+    "subject": "Quantitative Aptitude",
+    "topic": "Divisibility",
+    "questionEn": "Which of the following can be an exact multiple of 4?",
+    "questionHi": "निम्नलिखित में से कौन-सी संख्या 4 की पूर्ण गुणज हो सकती है?",
+    "optionsEn": [
+      "27114",
+      "58204",
+      "48402",
+      "32286"
+    ],
+    "optionsHi": [
+      "27114",
+      "58204",
+      "48402",
+      "32286"
+    ],
+    "answer": 1,
+    "solutionEn": "A number is divisible by 4 if its last two digits form a number divisible by 4. Only 58204 ends in 04, which is divisible by 4.",
+    "solutionHi": "कोई संख्या 4 से तभी विभाज्य होती है जब उसके अंतिम दो अंक 4 से विभाज्य हों। केवल 58204 के अंतिम दो अंक 04 हैं, जो 4 से विभाज्य हैं।"
+  },
+  {
+    "exam": "ibps-clerk",
+    "year": 2024,
+    "shift": "Main Examination 13 Oct 2024",
+    "source": "Official paper",
+    "sourceUrl": "https://ibps.in/wp-content/uploads/IBPS-CLERKS-XIV-IH-Eng-2024.pdf",
+    "subject": "English Language",
+    "topic": "Fill in the Blank",
+    "questionEn": "The counsel urged the court to ____ down the obnoxious law.",
+    "questionHi": "वकील ने न्यायालय से आग्रह किया कि वह आपत्तिजनक कानून को ____ कर दे।",
+    "optionsEn": [
+      "enact",
+      "enforce",
+      "cancel",
+      "strike"
+    ],
+    "optionsHi": [
+      "enact (बनाना)",
+      "enforce (लागू करना)",
+      "cancel (रद्द करना)",
+      "strike (निरस्त करना)"
+    ],
+    "answer": 3,
+    "solutionEn": "A court 'strikes down' a law, meaning it declares the law invalid.",
+    "solutionHi": "न्यायालय किसी कानून को 'strike down' करता है, अर्थात् उसे अमान्य घोषित करता है।"
+  },
+  {
+    "exam": "ibps-clerk",
+    "year": 2024,
+    "shift": "Main Examination 13 Oct 2024",
+    "source": "Official paper",
+    "sourceUrl": "https://ibps.in/wp-content/uploads/IBPS-CLERKS-XIV-IH-Eng-2024.pdf",
+    "subject": "English Language",
+    "topic": "Antonyms",
+    "questionEn": "Select the word most opposite in meaning to the word given in capitals: LIVELY",
+    "questionHi": "बड़े अक्षरों में दिए गए शब्द के सबसे विपरीत अर्थ वाला शब्द चुनिए: LIVELY",
+    "optionsEn": [
+      "simple",
+      "weak",
+      "dull",
+      "angry"
+    ],
+    "optionsHi": [
+      "simple (सरल)",
+      "weak (कमज़ोर)",
+      "dull (नीरस)",
+      "angry (क्रोधित)"
+    ],
+    "answer": 2,
+    "solutionEn": "Lively means full of life and energy; its opposite is dull.",
+    "solutionHi": "Lively का अर्थ है जीवन और ऊर्जा से भरपूर; इसका विलोम dull (नीरस) है।"
+  },
+  {
+    "exam": "ibps-clerk",
+    "year": 2024,
+    "shift": "Main Examination 13 Oct 2024",
+    "source": "Official paper",
+    "sourceUrl": "https://ibps.in/wp-content/uploads/IBPS-CLERKS-XIV-IH-Eng-2024.pdf",
+    "subject": "English Language",
+    "topic": "Error Spotting",
+    "questionEn": "Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. 'Of all the teachers / in our school / our class teacher / were very strict.' Which part has the error?",
+    "questionHi": "वाक्य में व्याकरण संबंधी त्रुटि ज्ञात कीजिए: 'Of all the teachers / in our school / our class teacher / were very strict.' किस भाग में त्रुटि है?",
+    "optionsEn": [
+      "Part (1)",
+      "Part (2)",
+      "Part (3)",
+      "Part (4)"
+    ],
+    "optionsHi": [
+      "भाग (1)",
+      "भाग (2)",
+      "भाग (3)",
+      "भाग (4)"
+    ],
+    "answer": 3,
+    "solutionEn": "The subject 'our class teacher' is singular, so the verb should be 'was', not 'were'. The error is in part (4).",
+    "solutionHi": "कर्ता 'our class teacher' एकवचन है, इसलिए क्रिया 'was' होनी चाहिए, 'were' नहीं। त्रुटि भाग (4) में है।"
+  },
+  {
+    "exam": "ibps-clerk",
+    "year": 2024,
+    "shift": "Main Examination 13 Oct 2024",
+    "source": "Official paper",
+    "sourceUrl": "https://ibps.in/wp-content/uploads/IBPS-CLERKS-XIV-IH-Eng-2024.pdf",
+    "subject": "General Awareness",
+    "topic": "Economics",
+    "questionEn": "Monetary policy is concerned with _______.",
+    "questionHi": "मौद्रिक नीति का संबंध _______ से है।",
+    "optionsEn": [
+      "changes in supply of money",
+      "buying and selling of financial instruments",
+      "reducing unemployment",
+      "All (1), (2) & (3)"
+    ],
+    "optionsHi": [
+      "मुद्रा की आपूर्ति में परिवर्तन",
+      "वित्तीय साधनों की खरीद-बिक्री",
+      "बेरोज़गारी कम करना",
+      "उपरोक्त सभी (1), (2) और (3)"
+    ],
+    "answer": 3,
+    "solutionEn": "Monetary policy covers the supply of money, buying and selling of financial instruments, and reducing unemployment — all three.",
+    "solutionHi": "मौद्रिक नीति में मुद्रा की आपूर्ति, वित्तीय साधनों की खरीद-बिक्री और बेरोज़गारी कम करना — तीनों शामिल हैं।"
+  },
+  {
+    "exam": "sbi-po",
+    "year": 2022,
+    "shift": "Main Examination 02 Jan 2022",
+    "source": "Official paper",
+    "sourceUrl": "https://sbi.co.in/documents/77530/11154687/16122021-SBI+PO+%28MAIN%29+IH+2021+EN.pdf/01514a80-af56-87d0-6193-1b68f3545d0b?t=1639658222924",
+    "subject": "English Language",
+    "topic": "Fill in the Blank",
+    "questionEn": "The local official ____ the Minister of the situation.",
+    "questionHi": "स्थानीय अधिकारी ने मंत्री को स्थिति से ____ कराया।",
+    "optionsEn": [
+      "explained",
+      "warned",
+      "apprised",
+      "told"
+    ],
+    "optionsHi": [
+      "explained (समझाया)",
+      "warned (चेतावनी दी)",
+      "apprised (अवगत)",
+      "told (बताया)"
+    ],
+    "answer": 2,
+    "solutionEn": "The correct idiom is 'apprised the Minister of the situation', meaning informed him about it.",
+    "solutionHi": "'Apprised' का अर्थ है अवगत कराना — अधिकारी ने मंत्री को स्थिति से अवगत कराया।"
+  },
+  {
+    "exam": "sbi-po",
+    "year": 2022,
+    "shift": "Main Examination 02 Jan 2022",
+    "source": "Official paper",
+    "sourceUrl": "https://sbi.co.in/documents/77530/11154687/16122021-SBI+PO+%28MAIN%29+IH+2021+EN.pdf/01514a80-af56-87d0-6193-1b68f3545d0b?t=1639658222924",
+    "subject": "English Language",
+    "topic": "Synonyms",
+    "questionEn": "Select the word nearest in meaning to the word given in capitals: CENTENARY",
+    "questionHi": "बड़े अक्षरों में दिए गए शब्द के निकटतम अर्थ वाला शब्द चुनिए: CENTENARY",
+    "optionsEn": [
+      "a guard",
+      "a hundred years",
+      "a very old man",
+      "hundred runs"
+    ],
+    "optionsHi": [
+      "a guard (एक पहरेदार)",
+      "a hundred years (सौ वर्ष)",
+      "a very old man (एक बहुत बूढ़ा आदमी)",
+      "hundred runs (सौ रन)"
+    ],
+    "answer": 1,
+    "solutionEn": "Centenary means a period of a hundred years.",
+    "solutionHi": "Centenary का अर्थ है सौ वर्षों की अवधि।"
+  },
+  {
+    "exam": "sbi-po",
+    "year": 2022,
+    "shift": "Main Examination 02 Jan 2022",
+    "source": "Official paper",
+    "sourceUrl": "https://sbi.co.in/documents/77530/11154687/16122021-SBI+PO+%28MAIN%29+IH+2021+EN.pdf/01514a80-af56-87d0-6193-1b68f3545d0b?t=1639658222924",
+    "subject": "English Language",
+    "topic": "Error Spotting",
+    "questionEn": "Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. 'I am twenty / two years old / when I first / joined the bank.' Which part has the error?",
+    "questionHi": "वाक्य में व्याकरण संबंधी त्रुटि ज्ञात कीजिए: 'I am twenty / two years old / when I first / joined the bank.' किस भाग में त्रुटि है?",
+    "optionsEn": [
+      "Part (1)",
+      "Part (2)",
+      "Part (3)",
+      "Part (4)"
+    ],
+    "optionsHi": [
+      "भाग (1)",
+      "भाग (2)",
+      "भाग (3)",
+      "भाग (4)"
+    ],
+    "answer": 0,
+    "solutionEn": "The sentence describes a past event, so 'I am twenty' should be 'I was twenty'. The error is in part (1).",
+    "solutionHi": "वाक्य भूतकाल की घटना का वर्णन करता है, इसलिए 'I am twenty' के स्थान पर 'I was twenty' होना चाहिए। त्रुटि भाग (1) में है।"
+  },
+  {
+    "exam": "sbi-po",
+    "year": 2022,
+    "shift": "Main Examination 02 Jan 2022",
+    "source": "Official paper",
+    "sourceUrl": "https://sbi.co.in/documents/77530/11154687/16122021-SBI+PO+%28MAIN%29+IH+2021+EN.pdf/01514a80-af56-87d0-6193-1b68f3545d0b?t=1639658222924",
+    "subject": "General Awareness",
+    "topic": "Important Personalities",
+    "questionEn": "Who is closely associated with Operation Flood and was honoured by the Padma Vibhushan?",
+    "questionHi": "ऑपरेशन फ्लड से निकट रूप से जुड़े और पद्म विभूषण से सम्मानित व्यक्ति कौन हैं?",
+    "optionsEn": [
+      "Dr. V. Kurien",
+      "Dr. M. S. Swaminathan",
+      "Dr. Amartya Sen",
+      "Shri L. K. Advani"
+    ],
+    "optionsHi": [
+      "डॉ. वी. कुरियन",
+      "डॉ. एम. एस. स्वामीनाथन",
+      "डॉ. अमर्त्य सेन",
+      "श्री एल. के. आडवाणी"
+    ],
+    "answer": 0,
+    "solutionEn": "Dr. Verghese Kurien, the father of the White Revolution, led Operation Flood and was honoured with the Padma Vibhushan.",
+    "solutionHi": "श्वेत क्रांति के जनक डॉ. वर्गीज़ कुरियन ने ऑपरेशन फ्लड का नेतृत्व किया और उन्हें पद्म विभूषण से सम्मानित किया गया।"
+  },
+  {
+    "exam": "sbi-clerk",
+    "year": 2016,
+    "shift": "Main Examination 2016",
+    "source": "Official paper",
+    "sourceUrl": "https://www.sbi.co.in/webfiles/uploads/files/1462876103614_ACQUAINT_YOURSELF_BOOKLET_ENGLISH.pdf",
+    "subject": "Reasoning Ability",
+    "topic": "Coding-Decoding",
+    "questionEn": "In the following questions a group of numbers and symbols is to be coded by the letter code as per the given scheme and conditions. Number/Symbol: 2 $ @ 7 6 # 8. Letter Code: Q B H L F M T. Conditions: 1. If the first as well as the last element is a symbol, both are to be coded as 'A'. 2. If the first element is an even digit and the last element is a symbol, their codes are to be interchanged. What is the correct code for 67@2#?",
+    "questionHi": "निम्नलिखित प्रश्नों में संख्याओं और प्रतीकों के एक समूह को दी गई योजना और शर्तों के अनुसार अक्षर कोड द्वारा कोडित किया जाना है। संख्या/प्रतीक: 2 $ @ 7 6 # 8। अक्षर कोड: Q B H L F M T। शर्तें: 1. यदि पहला और अंतिम दोनों तत्व प्रतीक हों, तो दोनों को 'A' के रूप में कोडित किया जाएगा। 2. यदि पहला तत्व सम अंक हो और अंतिम तत्व प्रतीक हो, तो उनके कोड आपस में बदल दिए जाएँगे। 67@2# का सही कोड क्या है?",
+    "optionsEn": [
+      "FLHQM",
+      "MLHQF",
+      "MLQHE",
+      "FLQHM"
+    ],
+    "optionsHi": [
+      "FLHQM",
+      "MLHQF",
+      "MLQHE",
+      "FLQHM"
+    ],
+    "answer": 1,
+    "solutionEn": "Codes are 6=F, 7=L, @=H, 2=Q, #=M. The first element 6 is an even digit and the last element # is a symbol, so their codes interchange, giving M L H Q F.",
+    "solutionHi": "कोड हैं: 6=F, 7=L, @=H, 2=Q, #=M। पहला तत्व 6 सम अंक है और अंतिम तत्व # प्रतीक है, इसलिए उनके कोड आपस में बदल जाते हैं, जिससे M L H Q F प्राप्त होता है।"
+  },
+  {
+    "exam": "sbi-clerk",
+    "year": 2016,
+    "shift": "Main Examination 2016",
+    "source": "Official paper",
+    "sourceUrl": "https://www.sbi.co.in/webfiles/uploads/files/1462876103614_ACQUAINT_YOURSELF_BOOKLET_ENGLISH.pdf",
+    "subject": "Reasoning Ability",
+    "topic": "Coding-Decoding",
+    "questionEn": "In the following questions a group of numbers and symbols is to be coded by the letter code as per the given scheme and conditions. Number/Symbol: 2 $ @ 7 6 # 8. Letter Code: Q B H L F M T. Conditions: 1. If the first as well as the last element is a symbol, both are to be coded as 'A'. 2. If the first element is an even digit and the last element is a symbol, their codes are to be interchanged. What is the correct code for $687#?",
+    "questionHi": "निम्नलिखित प्रश्नों में संख्याओं और प्रतीकों के एक समूह को दी गई योजना और शर्तों के अनुसार अक्षर कोड द्वारा कोडित किया जाना है। संख्या/प्रतीक: 2 $ @ 7 6 # 8। अक्षर कोड: Q B H L F M T। शर्तें: 1. यदि पहला और अंतिम दोनों तत्व प्रतीक हों, तो दोनों को 'A' के रूप में कोडित किया जाएगा। 2. यदि पहला तत्व सम अंक हो और अंतिम तत्व प्रतीक हो, तो उनके कोड आपस में बदल दिए जाएँगे। $687# का सही कोड क्या है?",
+    "optionsEn": [
+      "AFTLA",
+      "AFTLM",
+      "BFTLA",
+      "BFTLM"
+    ],
+    "optionsHi": [
+      "AFTLA",
+      "AFTLM",
+      "BFTLA",
+      "BFTLM"
+    ],
+    "answer": 0,
+    "solutionEn": "Codes are $=B, 6=F, 8=T, 7=L, #=M. Both the first and last elements are symbols, so both are coded as A, giving A F T L A.",
+    "solutionHi": "कोड हैं: $=B, 6=F, 8=T, 7=L, #=M। पहला और अंतिम दोनों तत्व प्रतीक हैं, इसलिए दोनों को A के रूप में कोडित किया जाता है, जिससे A F T L A प्राप्त होता है।"
+  },
+  {
+    "exam": "sbi-clerk",
+    "year": 2016,
+    "shift": "Main Examination 2016",
+    "source": "Official paper",
+    "sourceUrl": "https://www.sbi.co.in/webfiles/uploads/files/1462876103614_ACQUAINT_YOURSELF_BOOKLET_ENGLISH.pdf",
+    "subject": "Reasoning Ability",
+    "topic": "Odd One Out",
+    "questionEn": "In the following question, there are five letter groups. Four of these letter groups are alike in some way, while one is different. Find the one which is different.",
+    "questionHi": "निम्नलिखित प्रश्न में पाँच अक्षर-समूह दिए गए हैं। चार अक्षर-समूह किसी प्रकार से एक समान हैं, जबकि एक भिन्न है। वह भिन्न अक्षर-समूह ज्ञात कीजिए।",
+    "optionsEn": [
+      "BC",
+      "MN",
+      "PQ",
+      "XZ"
+    ],
+    "optionsHi": [
+      "BC",
+      "MN",
+      "PQ",
+      "XZ"
+    ],
+    "answer": 3,
+    "solutionEn": "BC, MN and PQ are pairs of consecutive letters of the alphabet, but X and Z are not consecutive.",
+    "solutionHi": "BC, MN और PQ वर्णमाला के क्रमागत अक्षरों के जोड़े हैं, लेकिन X और Z क्रमागत नहीं हैं।"
+  },
+  {
+    "exam": "sbi-clerk",
+    "year": 2016,
+    "shift": "Main Examination 2016",
+    "source": "Official paper",
+    "sourceUrl": "https://www.sbi.co.in/webfiles/uploads/files/1462876103614_ACQUAINT_YOURSELF_BOOKLET_ENGLISH.pdf",
+    "subject": "Quantitative Aptitude",
+    "topic": "Data Interpretation",
+    "questionEn": "Study the following table carefully and answer the question. The table shows percentages out of a total of 700 employees ranking six attributes that help promotion. Rank I is the highest. Percent of employees giving ranks I, II, III, IV, V, VI: Seniority: 32, 17, 22, 19, 5, 5; Perseverance: 14, 19, 17, 9, 27, 14; Efficiency: 15, 19, 21, 14, 14, 17; Intelligence: 10, 14, 10, 14, 17, 35; Honesty: 24, 17, 7, 9, 27, 16; Sociability: 5, 14, 23, 35, 10, 13. Which attribute for promotion has received the highest rank?",
+    "questionHi": "निम्नलिखित तालिका का ध्यानपूर्वक अध्ययन करें और प्रश्न का उत्तर दें। तालिका में कुल 700 कर्मचारियों द्वारा पदोन्नति में सहायक छह गुणों को दी गई रैंक का प्रतिशत दर्शाया गया है। रैंक I सर्वोच्च है। रैंक I, II, III, IV, V, VI देने वाले कर्मचारियों का प्रतिशत: वरिष्ठता: 32, 17, 22, 19, 5, 5; दृढ़ता: 14, 19, 17, 9, 27, 14; दक्षता: 15, 19, 21, 14, 14, 17; बुद्धिमत्ता: 10, 14, 10, 14, 17, 35; ईमानदारी: 24, 17, 7, 9, 27, 16; मिलनसारिता: 5, 14, 23, 35, 10, 13। पदोन्नति के लिए किस गुण को सर्वोच्च रैंक मिली है?",
+    "optionsEn": [
+      "Perseverance",
+      "Seniority",
+      "Honesty",
+      "Sociability"
+    ],
+    "optionsHi": [
+      "दृढ़ता",
+      "वरिष्ठता",
+      "ईमानदारी",
+      "मिलनसारिता"
+    ],
+    "answer": 1,
+    "solutionEn": "The highest percentage under Rank I is 32%, which belongs to Seniority.",
+    "solutionHi": "रैंक I के अंतर्गत सबसे अधिक प्रतिशत 32% है, जो वरिष्ठता (Seniority) का है।"
+  },
+  {
+    "exam": "sbi-clerk",
+    "year": 2016,
+    "shift": "Main Examination 2016",
+    "source": "Official paper",
+    "sourceUrl": "https://www.sbi.co.in/webfiles/uploads/files/1462876103614_ACQUAINT_YOURSELF_BOOKLET_ENGLISH.pdf",
+    "subject": "Quantitative Aptitude",
+    "topic": "Data Interpretation",
+    "questionEn": "Study the following table carefully and answer the question. The table shows percentages out of a total of 700 employees ranking six attributes that help promotion. Rank I is the highest. Percent of employees giving ranks I, II, III, IV, V, VI: Seniority: 32, 17, 22, 19, 5, 5; Perseverance: 14, 19, 17, 9, 27, 14; Efficiency: 15, 19, 21, 14, 14, 17; Intelligence: 10, 14, 10, 14, 17, 35; Honesty: 24, 17, 7, 9, 27, 16; Sociability: 5, 14, 23, 35, 10, 13. How many employees gave rank III to intelligence?",
+    "questionHi": "निम्नलिखित तालिका का ध्यानपूर्वक अध्ययन करें और प्रश्न का उत्तर दें। तालिका में कुल 700 कर्मचारियों द्वारा पदोन्नति में सहायक छह गुणों को दी गई रैंक का प्रतिशत दर्शाया गया है। रैंक I सर्वोच्च है। रैंक I, II, III, IV, V, VI देने वाले कर्मचारियों का प्रतिशत: वरिष्ठता: 32, 17, 22, 19, 5, 5; दृढ़ता: 14, 19, 17, 9, 27, 14; दक्षता: 15, 19, 21, 14, 14, 17; बुद्धिमत्ता: 10, 14, 10, 14, 17, 35; ईमानदारी: 24, 17, 7, 9, 27, 16; मिलनसारिता: 5, 14, 23, 35, 10, 13। कितने कर्मचारियों ने बुद्धिमत्ता को रैंक III दी?",
+    "optionsEn": [
+      "119",
+      "98",
+      "77",
+      "70"
+    ],
+    "optionsHi": [
+      "119",
+      "98",
+      "77",
+      "70"
+    ],
+    "answer": 3,
+    "solutionEn": "10% of the 700 employees gave rank III to intelligence, and 10% of 700 is 70.",
+    "solutionHi": "700 कर्मचारियों में से 10% ने बुद्धिमत्ता को रैंक III दी, और 700 का 10% = 70 है।"
+  },
+  {
+    "exam": "sbi-clerk",
+    "year": 2016,
+    "shift": "Main Examination 2016",
+    "source": "Official paper",
+    "sourceUrl": "https://www.sbi.co.in/webfiles/uploads/files/1462876103614_ACQUAINT_YOURSELF_BOOKLET_ENGLISH.pdf",
+    "subject": "English Language",
+    "topic": "Antonyms",
+    "questionEn": "Select the word most opposite in meaning to the word given in capitals: INEPT",
+    "questionHi": "बड़े अक्षरों में दिए गए शब्द के सबसे विपरीत अर्थ वाला शब्द चुनिए: INEPT",
+    "optionsEn": [
+      "accurate",
+      "skilful",
+      "sensible",
+      "artistic"
+    ],
+    "optionsHi": [
+      "accurate (सटीक)",
+      "skilful (कुशल)",
+      "sensible (समझदार)",
+      "artistic (कलात्मक)"
+    ],
+    "answer": 1,
+    "solutionEn": "Inept means lacking skill; its opposite is skilful.",
+    "solutionHi": "Inept का अर्थ है अकुशल; इसका विलोम skilful (कुशल) है।"
+  },
+  {
+    "exam": "rbi-assistant",
+    "year": 2020,
+    "shift": "Main Examination 29 Mar 2020",
+    "source": "Official paper",
+    "sourceUrl": "https://blogmedia.testbook.com/blog/wp-content/uploads/2021/08/rbi-assistant-information-handout-for-mains-cdb896ce.pdf",
+    "subject": "Reasoning Ability",
+    "topic": "Puzzle",
+    "questionEn": "Six plays A, B, C, D, E and F of a famous playwright are to be staged one on each day from Monday to Saturday. The schedule of the plays is to be in accordance with the following. (1) A must be on the previous day of the day on which E is staged. (2) C must not be staged on Tuesday. (3) B must be on a day which follows the day on which F is staged. (4) D must be staged on Friday only and should not be immediately preceded by B. (5) E must not be staged on the last day of the schedule. Play C cannot definitely be staged on which of the following days in addition to Tuesday?",
+    "questionHi": "एक प्रसिद्ध नाटककार के छह नाटक A, B, C, D, E और F सोमवार से शनिवार तक प्रत्येक दिन एक-एक करके मंचित किए जाने हैं। नाटकों की समय-सारणी निम्नलिखित के अनुसार होगी। (1) A उस दिन से पहले वाले दिन मंचित होना चाहिए जिस दिन E मंचित होता है। (2) C मंगलवार को मंचित नहीं होना चाहिए। (3) B उस दिन के बाद वाले दिन मंचित होना चाहिए जिस दिन F मंचित होता है। (4) D केवल शुक्रवार को ही मंचित होना चाहिए और उसके ठीक पहले B नहीं होना चाहिए। (5) E समय-सारणी के अंतिम दिन मंचित नहीं होना चाहिए। नाटक C मंगलवार के अलावा निम्नलिखित में से किस दिन निश्चित रूप से मंचित नहीं किया जा सकता?",
+    "optionsEn": [
+      "Monday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "optionsHi": [
+      "सोमवार",
+      "बुधवार",
+      "गुरुवार",
+      "शुक्रवार"
+    ],
+    "answer": 3,
+    "solutionEn": "D must be staged on Friday only, so no other play, including C, can be staged on Friday. Tuesday is already ruled out for C.",
+    "solutionHi": "D केवल शुक्रवार को ही मंचित होना है, इसलिए C सहित कोई अन्य नाटक शुक्रवार को मंचित नहीं हो सकता। C के लिए मंगलवार पहले से ही वर्जित है।"
+  },
+  {
+    "exam": "rbi-assistant",
+    "year": 2020,
+    "shift": "Main Examination 29 Mar 2020",
+    "source": "Official paper",
+    "sourceUrl": "https://blogmedia.testbook.com/blog/wp-content/uploads/2021/08/rbi-assistant-information-handout-for-mains-cdb896ce.pdf",
+    "subject": "Quantitative Aptitude",
+    "topic": "Data Interpretation",
+    "questionEn": "Study the following table carefully and answer the question. Distribution of 1000 candidates as regards their marks in written examination out of 300 and interview out of 100 in a selection examination. Interview marks columns: Below 30, 30-39, 40-49, 50-59, 60-69, 70 & above. Written examination marks rows: 260 & above: 8, 18, 26, 18, 26, 4; 210 to 259: 5, 4, 30, 22, 10, 9; 160 to 209: 16, 10, 45, 56, 18, 9; 110 to 159: 28, 42, 100, 190, 15, 5; 60 to 109: 35, 115, 20, 8, 7, 5; Below 60: 32, 32, 20, 4, 6, 2. How many candidates did obtain more than 69 percent marks and above in both written examination and interview?",
+    "questionHi": "निम्नलिखित तालिका का ध्यानपूर्वक अध्ययन करें और प्रश्न का उत्तर दें। एक चयन परीक्षा में लिखित परीक्षा (300 में से) और साक्षात्कार (100 में से) के अंकों के अनुसार 1000 उम्मीदवारों का वितरण। साक्षात्कार अंकों के स्तंभ: 30 से कम, 30-39, 40-49, 50-59, 60-69, 70 और अधिक। लिखित परीक्षा अंकों की पंक्तियाँ: 260 और अधिक: 8, 18, 26, 18, 26, 4; 210 से 259: 5, 4, 30, 22, 10, 9; 160 से 209: 16, 10, 45, 56, 18, 9; 110 से 159: 28, 42, 100, 190, 15, 5; 60 से 109: 35, 115, 20, 8, 7, 5; 60 से कम: 32, 32, 20, 4, 6, 2। कितने उम्मीदवारों ने लिखित परीक्षा और साक्षात्कार दोनों में 69 प्रतिशत से अधिक अंक प्राप्त किए?",
+    "optionsEn": [
+      "22",
+      "49",
+      "13",
+      "9"
+    ],
+    "optionsHi": [
+      "22",
+      "49",
+      "13",
+      "9"
+    ],
+    "answer": 2,
+    "solutionEn": "More than 69% in the written exam (out of 300) means above 207 marks. In the '70 & above' interview column, the rows 260 & above and 210-259 give 4 + 9 = 13 candidates.",
+    "solutionHi": "लिखित परीक्षा (300 में से) में 69% से अधिक का अर्थ है 207 से अधिक अंक। साक्षात्कार के '70 और अधिक' स्तंभ में 260 और अधिक तथा 210–259 वाली पंक्तियों से 4 + 9 = 13 उम्मीदवार मिलते हैं।"
+  },
+  {
+    "exam": "rbi-assistant",
+    "year": 2020,
+    "shift": "Main Examination 29 Mar 2020",
+    "source": "Official paper",
+    "sourceUrl": "https://blogmedia.testbook.com/blog/wp-content/uploads/2021/08/rbi-assistant-information-handout-for-mains-cdb896ce.pdf",
+    "subject": "Quantitative Aptitude",
+    "topic": "Profit and Loss",
+    "questionEn": "Sohanlal purchased 120 reams of paper at Rs. 100 per ream. The expenditure on transport was Rs. 480. He had to pay an octroi duty of 50 paise per ream and the coolie charges were Rs. 60. What should be the selling price of each ream if he wants a profit of 20%?",
+    "questionHi": "सोहनलाल ने 100 रुपये प्रति रीम की दर से 120 रीम कागज़ खरीदे। परिवहन पर खर्च 480 रुपये था। उसे प्रति रीम 50 पैसे चुंगी देनी पड़ी और कुली का खर्च 60 रुपये था। यदि वह 20% लाभ चाहता है, तो प्रत्येक रीम का विक्रय मूल्य क्या होना चाहिए?",
+    "optionsEn": [
+      "Rs. 126",
+      "Rs. 115.50",
+      "Rs. 105",
+      "Rs. 120"
+    ],
+    "optionsHi": [
+      "126 रुपये",
+      "115.50 रुपये",
+      "105 रुपये",
+      "120 रुपये"
+    ],
+    "answer": 0,
+    "solutionEn": "Total cost = 120 × 100 + 480 + 120 × 0.50 + 60 = Rs. 12,600, i.e. Rs. 105 per ream. With 20% profit, the selling price is 105 × 1.20 = Rs. 126.",
+    "solutionHi": "कुल लागत = 120 × 100 + 480 + 120 × 0.50 + 60 = 12,600 रुपये, अर्थात् प्रति रीम 105 रुपये। 20% लाभ के साथ विक्रय मूल्य 105 × 1.20 = 126 रुपये होगा।"
+  },
+  {
+    "exam": "rbi-assistant",
+    "year": 2020,
+    "shift": "Main Examination 29 Mar 2020",
+    "source": "Official paper",
+    "sourceUrl": "https://blogmedia.testbook.com/blog/wp-content/uploads/2021/08/rbi-assistant-information-handout-for-mains-cdb896ce.pdf",
+    "subject": "English Language",
+    "topic": "Fill in the Blank",
+    "questionEn": "Pick out the word which would complete the sentence correctly and meaningfully: Continuous unemployment has induced in the people a kind of _____ which is most depressing.",
+    "questionHi": "वाक्य को सही और सार्थक रूप से पूरा करने वाला शब्द चुनिए: लगातार बेरोज़गारी ने लोगों में एक प्रकार की _____ पैदा कर दी है, जो अत्यंत निराशाजनक है।",
+    "optionsEn": [
+      "laziness",
+      "encouragement",
+      "satisfaction",
+      "anger"
+    ],
+    "optionsHi": [
+      "laziness (सुस्ती)",
+      "encouragement (प्रोत्साहन)",
+      "satisfaction (संतुष्टि)",
+      "anger (क्रोध)"
+    ],
+    "answer": 0,
+    "solutionEn": "Continuous unemployment creates a depressing kind of laziness in people.",
+    "solutionHi": "लगातार बेरोज़गारी लोगों में एक निराशाजनक प्रकार की सुस्ती पैदा कर देती है।"
+  },
+  {
+    "exam": "rbi-assistant",
+    "year": 2020,
+    "shift": "Main Examination 29 Mar 2020",
+    "source": "Official paper",
+    "sourceUrl": "https://blogmedia.testbook.com/blog/wp-content/uploads/2021/08/rbi-assistant-information-handout-for-mains-cdb896ce.pdf",
+    "subject": "English Language",
+    "topic": "Cloze Test",
+    "questionEn": "In the following passage there are blanks, each of which has been numbered. Find out the appropriate word in each case. The true source of rights is duty. If we all (3) our duties, rights will not be (4) to seek. If leaving duties unperformed we run (5) rights, they will escape us like an elusive person. Which word fits blank (3)?",
+    "questionHi": "निम्नलिखित गद्यांश में रिक्त स्थानों को क्रमांक दिया गया है। प्रत्येक स्थिति में उपयुक्त शब्द ज्ञात कीजिए। The true source of rights is duty. If we all (3) our duties, rights will not be (4) to seek. If leaving duties unperformed we run (5) rights, they will escape us like an elusive person. रिक्त स्थान (3) के लिए कौन-सा शब्द उपयुक्त है?",
+    "optionsEn": [
+      "deny",
+      "devote",
+      "discharge",
+      "imagine"
+    ],
+    "optionsHi": [
+      "deny (इनकार करना)",
+      "devote (समर्पित करना)",
+      "discharge (पालन करना)",
+      "imagine (कल्पना करना)"
+    ],
+    "answer": 2,
+    "solutionEn": "'Discharge our duties' means to perform or carry out our duties.",
+    "solutionHi": "'Discharge our duties' का अर्थ है अपने कर्तव्यों का पालन करना।"
+  },
+  {
+    "exam": "rbi-assistant",
+    "year": 2020,
+    "shift": "Main Examination 29 Mar 2020",
+    "source": "Official paper",
+    "sourceUrl": "https://blogmedia.testbook.com/blog/wp-content/uploads/2021/08/rbi-assistant-information-handout-for-mains-cdb896ce.pdf",
+    "subject": "English Language",
+    "topic": "Cloze Test",
+    "questionEn": "In the following passage there are blanks, each of which has been numbered. Find out the appropriate word in each case. The true source of rights is duty. If we all (3) our duties, rights will not be (4) to seek. If leaving duties unperformed we run (5) rights, they will escape us like an elusive person. Which word fits blank (5)?",
+    "questionHi": "निम्नलिखित गद्यांश में रिक्त स्थानों को क्रमांक दिया गया है। प्रत्येक स्थिति में उपयुक्त शब्द ज्ञात कीजिए। The true source of rights is duty. If we all (3) our duties, rights will not be (4) to seek. If leaving duties unperformed we run (5) rights, they will escape us like an elusive person. रिक्त स्थान (5) के लिए कौन-सा शब्द उपयुक्त है?",
+    "optionsEn": [
+      "as",
+      "after",
+      "at",
+      "from"
+    ],
+    "optionsHi": [
+      "as (जैसे)",
+      "after (के पीछे)",
+      "at (पर)",
+      "from (से)"
+    ],
+    "answer": 1,
+    "solutionEn": "The correct idiom is 'run after rights', meaning to chase after rights.",
+    "solutionHi": "यहाँ सही मुहावरा 'run after rights' है, अर्थात् अधिकारों के पीछे भागना।"
+  },
+  {
+    "exam": "rbi-assistant",
+    "year": 2020,
+    "shift": "Main Examination 29 Mar 2020",
+    "source": "Official paper",
+    "sourceUrl": "https://blogmedia.testbook.com/blog/wp-content/uploads/2021/08/rbi-assistant-information-handout-for-mains-cdb896ce.pdf",
+    "subject": "General Awareness",
+    "topic": "General Awareness",
+    "questionEn": "R. K. Laxman is famous for ______.",
+    "questionHi": "आर. के. लक्ष्मण किसके लिए प्रसिद्ध हैं?",
+    "optionsEn": [
+      "Painting",
+      "Cartoons",
+      "Screenplay Writing",
+      "Film Direction"
+    ],
+    "optionsHi": [
+      "चित्रकला",
+      "कार्टून",
+      "पटकथा लेखन",
+      "फिल्म निर्देशन"
+    ],
+    "answer": 1,
+    "solutionEn": "R. K. Laxman was India's famous cartoonist, the creator of the Common Man.",
+    "solutionHi": "आर. के. लक्ष्मण भारत के प्रसिद्ध कार्टूनिस्ट थे, 'कॉमन मैन' के निर्माता।"
+  },
+  {
+    "exam": "rbi-assistant",
+    "year": 2020,
+    "shift": "Main Examination 29 Mar 2020",
+    "source": "Official paper",
+    "sourceUrl": "https://blogmedia.testbook.com/blog/wp-content/uploads/2021/08/rbi-assistant-information-handout-for-mains-cdb896ce.pdf",
+    "subject": "General Awareness",
+    "topic": "General Awareness",
+    "questionEn": "'Kumbh-Mela' is held in our country after every ______.",
+    "questionHi": "हमारे देश में 'कुंभ मेला' हर ______ आयोजित किया जाता है।",
+    "optionsEn": [
+      "6 years",
+      "10 years",
+      "12 years",
+      "14 years"
+    ],
+    "optionsHi": [
+      "6 वर्ष",
+      "10 वर्ष",
+      "12 वर्ष",
+      "14 वर्ष"
+    ],
+    "answer": 2,
+    "solutionEn": "The Kumbh Mela is held every 12 years.",
+    "solutionHi": "कुंभ मेला हर 12 वर्ष में आयोजित होता है।"
+  },
+  {
+    "exam": "jee-main",
+    "year": 2024,
+    "shift": "27 Jan 2024 Shift 2",
+    "source": "Official paper",
+    "sourceUrl": "https://collegedunia.com/articles/e-301-jee-main-2024-question-paper-jan-27-shift-2",
+    "subject": "Mathematics",
+    "topic": "Inverse Trigonometry",
+    "questionEn": "Considering only the principal values of inverse trigonometric functions, the number of positive real values of x satisfying tan⁻¹(x) + tan⁻¹(2x) = π/4 is:",
+    "questionHi": "प्रतिलोम त्रिकोणमितीय फलनों के केवल मुख्य मानों पर विचार करते हुए, tan⁻¹(x) + tan⁻¹(2x) = π/4 को संतुष्ट करने वाले x के धनात्मक वास्तविक मानों की संख्या है:",
+    "optionsEn": [
+      "More than 2",
+      "1",
+      "2",
+      "0"
+    ],
+    "optionsHi": [
+      "2 से अधिक",
+      "1",
+      "2",
+      "0"
+    ],
+    "answer": 1,
+    "solutionEn": "Taking tan of both sides gives 3x/(1-2x²) = 1, i.e. 2x² + 3x - 1 = 0, whose only positive root is (√17 - 3)/4. Hence there is exactly 1 positive value.",
+    "solutionHi": "दोनों पक्षों का tan लेने पर 3x/(1-2x²) = 1 मिलता है, अर्थात् 2x² + 3x - 1 = 0, जिसका एकमात्र धनात्मक मूल (√17 - 3)/4 है। अतः ठीक 1 धनात्मक मान है।"
+  },
+  {
+    "exam": "jee-main",
+    "year": 2024,
+    "shift": "27 Jan 2024 Shift 2",
+    "source": "Official paper",
+    "sourceUrl": "https://collegedunia.com/articles/e-301-jee-main-2024-question-paper-jan-27-shift-2",
+    "subject": "Mathematics",
+    "topic": "Probability",
+    "questionEn": "An urn contains 6 white and 9 black balls. Two successive draws of 4 balls are made without replacement. The probability that the first draw gives all white balls, and the second draw gives all black balls, is:",
+    "questionHi": "एक कलश में 6 सफेद और 9 काली गेंदें हैं। बिना प्रतिस्थापन के 4-4 गेंदों के दो क्रमिक निकाले जाते हैं। पहली बार सभी सफेद गेंदें और दूसरी बार सभी काली गेंदें निकलने की प्रायिकता है:",
+    "optionsEn": [
+      "5/256",
+      "2/715",
+      "3/715",
+      "3/256"
+    ],
+    "optionsHi": [
+      "5/256",
+      "2/715",
+      "3/715",
+      "3/256"
+    ],
+    "answer": 2,
+    "solutionEn": "P = C(6,4)/C(15,4) × C(9,4)/C(11,4) = (1/91) × (21/55) = 3/715.",
+    "solutionHi": "P = C(6,4)/C(15,4) × C(9,4)/C(11,4) = (1/91) × (21/55) = 3/715।"
+  },
+  {
+    "exam": "jee-main",
+    "year": 2024,
+    "shift": "27 Jan 2024 Shift 2",
+    "source": "Official paper",
+    "sourceUrl": "https://collegedunia.com/articles/e-301-jee-main-2024-question-paper-jan-27-shift-2",
+    "subject": "Mathematics",
+    "topic": "Sets and Relations",
+    "questionEn": "Let A and B be two finite sets with m and n elements respectively. The total number of subsets of the set A is 56 more than the total number of subsets of B. Then the distance of the point P(m, n) from the point Q(-2, -3) is:",
+    "questionHi": "मान लीजिए A और B दो परिमित समुच्चय हैं जिनमें क्रमशः m और n अवयव हैं। समुच्चय A के उपसमुच्चयों की कुल संख्या, B के उपसमुच्चयों की कुल संख्या से 56 अधिक है। तब बिंदु P(m, n) की बिंदु Q(-2, -3) से दूरी है:",
+    "optionsEn": [
+      "10",
+      "6",
+      "4",
+      "8"
+    ],
+    "optionsHi": [
+      "10",
+      "6",
+      "4",
+      "8"
+    ],
+    "answer": 0,
+    "solutionEn": "2^m - 2^n = 56 gives m = 6 and n = 3. Distance = √(8² + 6²) = 10.",
+    "solutionHi": "2^m - 2^n = 56 से m = 6 और n = 3 मिलता है। दूरी = √(8² + 6²) = 10।"
+  },
+  {
+    "exam": "jee-main",
+    "year": 2024,
+    "shift": "27 Jan 2024 Shift 2",
+    "source": "Official paper",
+    "sourceUrl": "https://collegedunia.com/articles/e-301-jee-main-2024-question-paper-jan-27-shift-2",
+    "subject": "Physics",
+    "topic": "Electromagnetic Induction",
+    "questionEn": "Primary side of a transformer is connected to 230 V, 50 Hz supply. Turns ratio of primary to secondary winding is 10 : 1. Load resistance connected to secondary side is 46 Ω. The power consumed in it is:",
+    "questionHi": "एक ट्रांसफॉर्मर की प्राथमिक कुंडली 230 V, 50 Hz की आपूर्ति से जुड़ी है। प्राथमिक और द्वितीयक कुंडली के फेरों का अनुपात 10 : 1 है। द्वितीयक पक्ष से जुड़े 46 Ω के लोड प्रतिरोध में खपत होने वाली शक्ति है:",
+    "optionsEn": [
+      "12.5 W",
+      "10.0 W",
+      "11.5 W",
+      "12.0 W"
+    ],
+    "optionsHi": [
+      "12.5 W",
+      "10.0 W",
+      "11.5 W",
+      "12.0 W"
+    ],
+    "answer": 2,
+    "solutionEn": "Secondary voltage Vs = 230/10 = 23 V. Power = Vs²/R = 529/46 = 11.5 W.",
+    "solutionHi": "द्वितीयक वोल्टता Vs = 230/10 = 23 V। शक्ति = Vs²/R = 529/46 = 11.5 W।"
+  },
+  {
+    "exam": "jee-main",
+    "year": 2024,
+    "shift": "27 Jan 2024 Shift 2",
+    "source": "Official paper",
+    "sourceUrl": "https://collegedunia.com/articles/e-301-jee-main-2024-question-paper-jan-27-shift-2",
+    "subject": "Physics",
+    "topic": "Modern Physics",
+    "questionEn": "The atomic mass of ¹²C is 12.000000 u and that of ¹³C is 13.003354 u. The required energy to remove a neutron from ¹³C, if mass of neutron is 1.008665 u, will be:",
+    "questionHi": "¹²C का परमाणु द्रव्यमान 12.000000 u है और ¹³C का 13.003354 u है। यदि न्यूट्रॉन का द्रव्यमान 1.008665 u है, तो ¹³C से एक न्यूट्रॉन निकालने के लिए आवश्यक ऊर्जा होगी:",
+    "optionsEn": [
+      "62.5 MeV",
+      "6.25 MeV",
+      "4.95 MeV",
+      "49.5 MeV"
+    ],
+    "optionsHi": [
+      "62.5 MeV",
+      "6.25 MeV",
+      "4.95 MeV",
+      "49.5 MeV"
+    ],
+    "answer": 2,
+    "solutionEn": "Mass defect = 13.003354 - 12 - 1.008665 = 0.005311 u. Energy = 0.005311 × 931.5 ≈ 4.95 MeV.",
+    "solutionHi": "द्रव्यमान क्षति = 13.003354 - 12 - 1.008665 = 0.005311 u। ऊर्जा = 0.005311 × 931.5 ≈ 4.95 MeV।"
+  },
+  {
+    "exam": "jee-main",
+    "year": 2024,
+    "shift": "27 Jan 2024 Shift 2",
+    "source": "Official paper",
+    "sourceUrl": "https://collegedunia.com/articles/e-301-jee-main-2024-question-paper-jan-27-shift-2",
+    "subject": "Physics",
+    "topic": "Thermodynamics",
+    "questionEn": "During an adiabatic process, the pressure of a gas is found to be proportional to the cube of its absolute temperature. The ratio Cp/Cv for the gas is:",
+    "questionHi": "एक रुद्धोष्म प्रक्रम के दौरान, किसी गैस का दाब उसके परम ताप के घन के समानुपाती पाया जाता है। गैस के लिए Cp/Cv का अनुपात है:",
+    "optionsEn": [
+      "5/3",
+      "3/2",
+      "7/5",
+      "9/7"
+    ],
+    "optionsHi": [
+      "5/3",
+      "3/2",
+      "7/5",
+      "9/7"
+    ],
+    "answer": 1,
+    "solutionEn": "For an adiabatic process P ∝ T^(γ/(γ-1)). Setting γ/(γ-1) = 3 gives γ = 3/2.",
+    "solutionHi": "रुद्धोष्म प्रक्रम में P ∝ T^(γ/(γ-1)) होता है। γ/(γ-1) = 3 रखने पर γ = 3/2 मिलता है।"
+  },
+  {
+    "exam": "jee-main",
+    "year": 2024,
+    "shift": "27 Jan 2024 Shift 2",
+    "source": "Official paper",
+    "sourceUrl": "https://collegedunia.com/articles/e-301-jee-main-2024-question-paper-jan-27-shift-2",
+    "subject": "Physics",
+    "topic": "Kinetic Theory of Gases",
+    "questionEn": "The total kinetic energy of 1 mole of oxygen at 27°C is: [Use universal gas constant (R) = 8.31 J/mole K]",
+    "questionHi": "27°C पर 1 मोल ऑक्सीजन की कुल गतिज ऊर्जा है: [सार्वत्रिक गैस नियतांक (R) = 8.31 J/mole K का उपयोग करें]",
+    "optionsEn": [
+      "6232.5 J",
+      "6845.5 J",
+      "5942.0 J",
+      "5670.5 J"
+    ],
+    "optionsHi": [
+      "6232.5 J",
+      "6845.5 J",
+      "5942.0 J",
+      "5670.5 J"
+    ],
+    "answer": 0,
+    "solutionEn": "Oxygen is diatomic with 5 degrees of freedom, so KE = (5/2)RT = 2.5 × 8.31 × 300 = 6232.5 J.",
+    "solutionHi": "ऑक्सीजन द्विपरमाणुक है जिसके 5 स्वतंत्रता की कोटियाँ हैं, अतः KE = (5/2)RT = 2.5 × 8.31 × 300 = 6232.5 J।"
+  },
+  {
+    "exam": "jee-main",
+    "year": 2024,
+    "shift": "27 Jan 2024 Shift 2",
+    "source": "Official paper",
+    "sourceUrl": "https://collegedunia.com/articles/e-301-jee-main-2024-question-paper-jan-27-shift-2",
+    "subject": "Chemistry",
+    "topic": "Industrial Chemistry",
+    "questionEn": "Identify the incorrect pair from the following:",
+    "questionHi": "निम्नलिखित में से गलत युग्म को पहचानिए:",
+    "optionsEn": [
+      "Photography - AgBr",
+      "Polythene preparation - TiCl4, Al(CH3)3",
+      "Haber process - Iron",
+      "Wacker process - PtCl2"
+    ],
+    "optionsHi": [
+      "फोटोग्राफी - AgBr",
+      "पॉलिथीन निर्माण - TiCl4, Al(CH3)3",
+      "हैबर प्रक्रम - लोहा",
+      "वैकर प्रक्रम - PtCl2"
+    ],
+    "answer": 3,
+    "solutionEn": "The Wacker process uses PdCl2 (with CuCl) as catalyst, not PtCl2. The other three pairs are correct.",
+    "solutionHi": "वैकर प्रक्रम में उत्प्रेरक के रूप में PtCl2 नहीं, बल्कि PdCl2 (CuCl के साथ) का उपयोग होता है। अन्य तीन युग्म सही हैं।"
+  },
+  {
+    "exam": "jee-main",
+    "year": 2024,
+    "shift": "27 Jan 2024 Shift 2",
+    "source": "Official paper",
+    "sourceUrl": "https://collegedunia.com/articles/e-301-jee-main-2024-question-paper-jan-27-shift-2",
+    "subject": "Chemistry",
+    "topic": "Purification of Organic Compounds",
+    "questionEn": "The technique used for purification of steam volatile water immiscible substance is:",
+    "questionHi": "वाष्प-वाष्पशील जल-अमिश्रणीय पदार्थ के शुद्धिकरण के लिए उपयोग की जाने वाली तकनीक है:",
+    "optionsEn": [
+      "Fractional distillation",
+      "Fractional distillation under reduced pressure",
+      "Distillation",
+      "Steam distillation"
+    ],
+    "optionsHi": [
+      "प्रभाजी आसवन",
+      "कम दाब पर प्रभाजी आसवन",
+      "आसवन",
+      "वाष्प आसवन"
+    ],
+    "answer": 3,
+    "solutionEn": "Steam-volatile substances that are immiscible with water are purified by steam distillation.",
+    "solutionHi": "वाष्प-वाष्पशील और जल में अमिश्रणीय पदार्थों को वाष्प आसवन द्वारा शुद्ध किया जाता है।"
+  },
+  {
+    "exam": "jee-main",
+    "year": 2024,
+    "shift": "27 Jan 2024 Shift 2",
+    "source": "Official paper",
+    "sourceUrl": "https://collegedunia.com/articles/e-301-jee-main-2024-question-paper-jan-27-shift-2",
+    "subject": "Chemistry",
+    "topic": "Biomolecules",
+    "questionEn": "Which structure of protein remains intact after coagulation of egg white on boiling?",
+    "questionHi": "उबालने पर अंडे की सफेदी के जमने (स्कंदन) के बाद प्रोटीन की कौन सी संरचना अक्षुण्ण रहती है?",
+    "optionsEn": [
+      "Primary",
+      "Secondary",
+      "Tertiary",
+      "Quaternary"
+    ],
+    "optionsHi": [
+      "प्राथमिक",
+      "द्वितीयक",
+      "तृतीयक",
+      "चतुष्क"
+    ],
+    "answer": 0,
+    "solutionEn": "Boiling denatures the secondary and tertiary structures, but the primary structure (amino acid sequence) remains intact.",
+    "solutionHi": "उबालने से द्वितीयक और तृतीयक संरचनाएँ विकृत हो जाती हैं, लेकिन प्राथमिक संरचना (अमीनो अम्ल अनुक्रम) अक्षुण्ण रहती है।"
+  },
+  {
+    "exam": "jee-advanced",
+    "year": 2023,
+    "shift": "Paper 1",
+    "source": "Official paper",
+    "sourceUrl": "https://www.abhyaasika.com/jee-advanced/2023/paper-1",
+    "subject": "Mathematics",
+    "topic": "Limits",
+    "questionEn": "Let f : (0, 1) → R be the function defined as f(x) = √n if x ∈ [1/(n+1), 1/n) where n ∈ N. Let g : (0, 1) → R be a function such that ∫ from x² to x of √((1-t)/t) dt < g(x) < 2√x for all x ∈ (0, 1). Then lim(x→0) f(x)g(x)",
+    "questionHi": "मान लीजिए f : (0, 1) → R एक फलन है जो f(x) = √n द्वारा परिभाषित है यदि x ∈ [1/(n+1), 1/n) जहाँ n ∈ N। मान लीजिए g : (0, 1) → R एक फलन है जैसे कि सभी x ∈ (0, 1) के लिए ∫ (x² से x तक) √((1-t)/t) dt < g(x) < 2√x। तब lim(x→0) f(x)g(x)",
+    "optionsEn": [
+      "does NOT exist",
+      "is equal to 1",
+      "is equal to 2",
+      "is equal to 3"
+    ],
+    "optionsHi": [
+      "अस्तित्व में नहीं है",
+      "1 के बराबर है",
+      "2 के बराबर है",
+      "3 के बराबर है"
+    ],
+    "answer": 2,
+    "solutionEn": "By the sandwich theorem, f(x)g(x) is squeezed between quantities both tending to 2, so the limit is 2.",
+    "solutionHi": "सैंडविच प्रमेय से, f(x)g(x) उन राशियों के बीच दबा है जो दोनों 2 की ओर अग्रसर हैं, अतः सीमा 2 है।"
+  },
+  {
+    "exam": "jee-advanced",
+    "year": 2023,
+    "shift": "Paper 1",
+    "source": "Official paper",
+    "sourceUrl": "https://www.abhyaasika.com/jee-advanced/2023/paper-1",
+    "subject": "Mathematics",
+    "topic": "Three Dimensional Geometry",
+    "questionEn": "Let Q be the cube with vertices (x1, x2, x3) ∈ R³ where x1, x2, x3 ∈ {0, 1}. Let F be the set of all twelve lines containing the diagonals of the six faces of the cube Q. Let S be the set of all four lines containing the main diagonals of the cube Q. For lines l1 and l2, let d(l1, l2) denote the shortest distance between them. Then the maximum value of d(l1, l2), as l1 varies over F and l2 varies over S, is",
+    "questionHi": "मान लीजिए Q एक घन है जिसके शीर्ष (x1, x2, x3) ∈ R³ हैं जहाँ x1, x2, x3 ∈ {0, 1}। मान लीजिए F घन Q के छह फलकों के विकर्णों वाली सभी बारह रेखाओं का समुच्चय है। मान लीजिए S घन Q के मुख्य विकर्णों वाली सभी चार रेखाओं का समुच्चय है। रेखाओं l1 और l2 के लिए, d(l1, l2) उनके बीच की न्यूनतम दूरी को दर्शाता है। तब d(l1, l2) का अधिकतम मान, जब l1, F में और l2, S में बदलता है, है",
+    "optionsEn": [
+      "1/√6",
+      "1/√8",
+      "1/√3",
+      "1/√12"
+    ],
+    "optionsHi": [
+      "1/√6",
+      "1/√8",
+      "1/√3",
+      "1/√12"
+    ],
+    "answer": 0,
+    "solutionEn": "For a skew pair, e.g. the face diagonal through (1, 0, 0) with direction (-1, 1, 0) and the body diagonal with direction (1, 1, 1), the shortest distance is |(1,0,0)·(-1,-1,2)|/√6 = 1/√6, and every skew pair gives the same value.",
+    "solutionHi": "एक विषम युग्म के लिए, जैसे (1, 0, 0) से गुजरने वाला फलक विकर्ण जिसकी दिशा (-1, 1, 0) है और मुख्य विकर्ण जिसकी दिशा (1, 1, 1) है, न्यूनतम दूरी |(1,0,0)·(-1,-1,2)|/√6 = 1/√6 है, और प्रत्येक विषम युग्म यही मान देता है।"
+  },
+  {
+    "exam": "jee-advanced",
+    "year": 2023,
+    "shift": "Paper 1",
+    "source": "Official paper",
+    "sourceUrl": "https://www.abhyaasika.com/jee-advanced/2023/paper-1",
+    "subject": "Mathematics",
+    "topic": "Probability",
+    "questionEn": "Let X = {(x, y) ∈ Z × Z : x²/8 + y²/20 < 1 and y² < 5x}. Three distinct points P, Q and R are randomly chosen from X. Then the probability that P, Q and R form a triangle whose area is a positive integer, is",
+    "questionHi": "मान लीजिए X = {(x, y) ∈ Z × Z : x²/8 + y²/20 < 1 और y² < 5x}। X से तीन भिन्न बिंदु P, Q और R यादृच्छिक रूप से चुने जाते हैं। तब P, Q और R द्वारा बनाए गए त्रिभुज का क्षेत्रफल एक धनात्मक पूर्णांक होने की प्रायिकता है",
+    "optionsEn": [
+      "71/220",
+      "73/220",
+      "79/220",
+      "83/220"
+    ],
+    "optionsHi": [
+      "71/220",
+      "73/220",
+      "79/220",
+      "83/220"
+    ],
+    "answer": 1,
+    "solutionEn": "X has 12 points (5 with x = 1 and 7 with x = 2), so C(12,3) = 220 triangles. Counting pairs with even base difference gives 28 + 45 = 73 favourable cases, so the probability is 73/220.",
+    "solutionHi": "X में 12 बिंदु हैं (x = 1 पर 5 और x = 2 पर 7), अतः C(12,3) = 220 त्रिभुज। सम आधार अंतर वाले युग्मों की गिनती से 28 + 45 = 73 अनुकूल स्थितियाँ मिलती हैं, अतः प्रायिकता 73/220 है।"
+  },
+  {
+    "exam": "jee-advanced",
+    "year": 2023,
+    "shift": "Paper 1",
+    "source": "Official paper",
+    "sourceUrl": "https://www.abhyaasika.com/jee-advanced/2023/paper-1",
+    "subject": "Mathematics",
+    "topic": "Parabola",
+    "questionEn": "Let P be a point on the parabola y² = 4ax, where a > 0. The normal to the parabola at P meets the x-axis at a point Q. The area of the triangle PFQ, where F is the focus of the parabola, is 120. If the slope m of the normal and a are both positive integers, then the pair (a, m) is",
+    "questionHi": "मान लीजिए P परवलय y² = 4ax पर एक बिंदु है, जहाँ a > 0। P पर परवलय का अभिलंब x-अक्ष को बिंदु Q पर मिलता है। त्रिभुज PFQ का क्षेत्रफल, जहाँ F परवलय की नाभि है, 120 है। यदि अभिलंब की प्रवणता m और a दोनों धनात्मक पूर्णांक हैं, तो युग्म (a, m) है",
+    "optionsEn": [
+      "(2, 3)",
+      "(1, 3)",
+      "(2, 4)",
+      "(3, 4)"
+    ],
+    "optionsHi": [
+      "(2, 3)",
+      "(1, 3)",
+      "(2, 4)",
+      "(3, 4)"
+    ],
+    "answer": 0,
+    "solutionEn": "With P = (at², 2at), the area is a²m(1 + m²) = 120 where m = |t|. Only (a, m) = (2, 3) satisfies this, since 4 × 3 × 10 = 120.",
+    "solutionHi": "P = (at², 2at) लेने पर क्षेत्रफल a²m(1 + m²) = 120 होता है जहाँ m = |t|। केवल (a, m) = (2, 3) इसे संतुष्ट करता है, क्योंकि 4 × 3 × 10 = 120।"
+  },
+  {
+    "exam": "jee-advanced",
+    "year": 2023,
+    "shift": "Paper 1",
+    "source": "Official paper",
+    "sourceUrl": "https://www.abhyaasika.com/jee-advanced/2023/paper-1",
+    "subject": "Physics",
+    "topic": "Rotational Dynamics",
+    "questionEn": "A bar of mass M = 1.00 kg and length L = 0.20 m is lying on a horizontal frictionless surface. One end of the bar is pivoted at a point about which it is free to rotate. A small mass m = 0.10 kg is moving on the same horizontal surface with 5.00 m/s speed on a path perpendicular to the bar. It hits the bar at a distance L/2 from the pivoted end and returns back on the same path with speed v. After this elastic collision, the bar rotates with an angular velocity ω. Which of the following statement is correct?",
+    "questionHi": "द्रव्यमान M = 1.00 kg और लंबाई L = 0.20 m की एक छड़ क्षैतिज घर्षणरहित सतह पर पड़ी है। छड़ का एक सिरा एक बिंदु पर कीलित है जिसके परितः वह स्वतंत्र रूप से घूम सकती है। एक छोटा द्रव्यमान m = 0.10 kg उसी क्षैतिज सतह पर 5.00 m/s की चाल से छड़ के लंबवत पथ पर गतिमान है। यह कीलित सिरे से L/2 दूरी पर छड़ से टकराता है और उसी पथ पर v चाल से लौटता है। इस प्रत्यास्थ टक्कर के बाद, छड़ ω कोणीय वेग से घूमती है। निम्नलिखित में से कौन सा कथन सही है?",
+    "optionsEn": [
+      "ω = 6.98 rad/s and v = 4.30 m/s",
+      "ω = 3.75 rad/s and v = 4.30 m/s",
+      "ω = 3.75 rad/s and v = 10.0 m/s",
+      "ω = 6.80 rad/s and v = 4.10 m/s"
+    ],
+    "optionsHi": [
+      "ω = 6.98 rad/s और v = 4.30 m/s",
+      "ω = 3.75 rad/s और v = 4.30 m/s",
+      "ω = 3.75 rad/s और v = 10.0 m/s",
+      "ω = 6.80 rad/s और v = 4.10 m/s"
+    ],
+    "answer": 0,
+    "solutionEn": "Angular momentum about the pivot is conserved and the collision is elastic, giving ω = 6.98 rad/s and v = 4.30 m/s.",
+    "solutionHi": "कीलक के परितः कोणीय संवेग संरक्षित रहता है और टक्कर प्रत्यास्थ है, जिससे ω = 6.98 rad/s और v = 4.30 m/s मिलता है।"
+  },
+  {
+    "exam": "jee-advanced",
+    "year": 2023,
+    "shift": "Paper 1",
+    "source": "Official paper",
+    "sourceUrl": "https://www.abhyaasika.com/jee-advanced/2023/paper-1",
+    "subject": "Physics",
+    "topic": "Capacitance",
+    "questionEn": "A container has a base of 50 cm × 5 cm and height 50 cm. It has two parallel electrically conducting walls each of area 50 cm × 50 cm. The remaining walls of the container are thin and non-conducting. The container is being filled with a liquid of dielectric constant 3 at a uniform rate of 250 cm³/s. What is the value of the capacitance of the container after 10 seconds? [Given: Permittivity of free space ε0 = 9 × 10⁻¹² C²N⁻¹m⁻², the effects of the non-conducting walls on the capacitance are negligible]",
+    "questionHi": "एक पात्र का आधार 50 cm × 5 cm और ऊँचाई 50 cm है। इसकी दो समानांतर विद्युत चालक दीवारें हैं, प्रत्येक का क्षेत्रफल 50 cm × 50 cm है। पात्र की शेष दीवारें पतली और अचालक हैं। पात्र में परावैद्युतांक 3 वाला द्रव 250 cm³/s की समान दर से भरा जा रहा है। 10 सेकंड बाद पात्र की धारिता का मान क्या है? [दिया है: मुक्त आकाश की विद्युतशीलता ε0 = 9 × 10⁻¹² C²N⁻¹m⁻², अचालक दीवारों का धारिता पर प्रभाव नगण्य है]",
+    "optionsEn": [
+      "27 pF",
+      "63 pF",
+      "81 pF",
+      "135 pF"
+    ],
+    "optionsHi": [
+      "27 pF",
+      "63 pF",
+      "81 pF",
+      "135 pF"
+    ],
+    "answer": 1,
+    "solutionEn": "After 10 s the liquid height is 10 cm. The liquid and air strips act as parallel capacitors: C = (ε0/d)(3 × 0.05 + 0.2) = 63 pF.",
+    "solutionHi": "10 s बाद द्रव की ऊँचाई 10 cm है। द्रव और वायु की पट्टियाँ समानांतर संधारित्रों की तरह कार्य करती हैं: C = (ε0/d)(3 × 0.05 + 0.2) = 63 pF।"
+  },
+  {
+    "exam": "jee-advanced",
+    "year": 2023,
+    "shift": "Paper 1",
+    "source": "Official paper",
+    "sourceUrl": "https://www.abhyaasika.com/jee-advanced/2023/paper-1",
+    "subject": "Physics",
+    "topic": "Thermodynamics",
+    "questionEn": "One mole of an ideal gas expands adiabatically from an initial state (TA, V0) to final state (Tf, 5V0). Another mole of the same gas expands isothermally from a different initial state (TB, V0) to the same final state (Tf, 5V0). The ratio of the specific heats at constant pressure and constant volume of this ideal gas is γ. What is the ratio TA/TB?",
+    "questionHi": "एक मोल आदर्श गैस प्रारंभिक अवस्था (TA, V0) से अंतिम अवस्था (Tf, 5V0) तक रुद्धोष्म रूप से फैलती है। उसी गैस का एक अन्य मोल एक भिन्न प्रारंभिक अवस्था (TB, V0) से उसी अंतिम अवस्था (Tf, 5V0) तक समतापीय रूप से फैलता है। इस आदर्श गैस की नियत दाब और नियत आयतन पर विशिष्ट ऊष्माओं का अनुपात γ है। TA/TB का अनुपात क्या है?",
+    "optionsEn": [
+      "5^(γ-1)",
+      "5^(1-γ)",
+      "5^γ",
+      "5^(1+γ)"
+    ],
+    "optionsHi": [
+      "5^(γ-1)",
+      "5^(1-γ)",
+      "5^γ",
+      "5^(1+γ)"
+    ],
+    "answer": 0,
+    "solutionEn": "Adiabatic: TA = 5^(γ-1) × Tf. Isothermal: TB = Tf. Hence TA/TB = 5^(γ-1).",
+    "solutionHi": "रुद्धोष्म प्रक्रम में TA = 5^(γ-1) × Tf। समतापीय प्रक्रम में TB = Tf। अतः TA/TB = 5^(γ-1)।"
+  },
+  {
+    "exam": "jee-advanced",
+    "year": 2023,
+    "shift": "Paper 1",
+    "source": "Official paper",
+    "sourceUrl": "https://www.abhyaasika.com/jee-advanced/2023/paper-1",
+    "subject": "Physics",
+    "topic": "Gravitation",
+    "questionEn": "Two satellites P and Q are moving in different circular orbits around the Earth (radius R). The heights of P and Q from the Earth surface are hP and hQ, respectively, where hP = R/3. The accelerations of P and Q due to Earth's gravity are gP and gQ, respectively. If gP/gQ = 36/25, what is the value of hQ?",
+    "questionHi": "दो उपग्रह P और Q पृथ्वी (त्रिज्या R) के चारों ओर विभिन्न वृत्ताकार कक्षाओं में गतिमान हैं। पृथ्वी की सतह से P और Q की ऊँचाइयाँ क्रमशः hP और hQ हैं, जहाँ hP = R/3 है। पृथ्वी के गुरुत्व के कारण P और Q के त्वरण क्रमशः gP और gQ हैं। यदि gP/gQ = 36/25 है, तो hQ का मान क्या है?",
+    "optionsEn": [
+      "3R/5",
+      "R/6",
+      "6R/5",
+      "5R/6"
+    ],
+    "optionsHi": [
+      "3R/5",
+      "R/6",
+      "6R/5",
+      "5R/6"
+    ],
+    "answer": 0,
+    "solutionEn": "g = GM/(R+h)², so (R+hQ)/(R+R/3) = 6/5, giving R + hQ = 8R/5 and hQ = 3R/5.",
+    "solutionHi": "g = GM/(R+h)², अतः (R+hQ)/(R+R/3) = 6/5, जिससे R + hQ = 8R/5 और hQ = 3R/5 मिलता है।"
+  },
+  {
+    "exam": "jee-advanced",
+    "year": 2023,
+    "shift": "Paper 1",
+    "source": "Official paper",
+    "sourceUrl": "https://www.abhyaasika.com/jee-advanced/2023/paper-1",
+    "subject": "Chemistry",
+    "topic": "Qualitative Analysis",
+    "questionEn": "In the scheme given below, X and Y, respectively, are: Metal halide → (aq. NaOH) White precipitate (P) + Filtrate (Q). P → (aq. H2SO4, PbO2 excess, heat) X (a coloured species in solution). Q → (MnO(OH)2, conc. H2SO4, warm) Y (gives blue-colouration with KI-starch paper).",
+    "questionHi": "नीचे दी गई योजना में, X और Y क्रमशः हैं: धातु हैलाइड → (जलीय NaOH) श्वेत अवक्षेप (P) + निस्यंद (Q)। P → (जलीय H2SO4, PbO2 अधिकता, ऊष्मा) X (विलयन में एक रंगीन स्पीशीज़)। Q → (MnO(OH)2, सांद्र H2SO4, गर्म) Y (KI-स्टार्च पत्र के साथ नीला रंग देता है)।",
+    "optionsEn": [
+      "CrO4²⁻ and Br2",
+      "MnO4²⁻ and Cl2",
+      "MnO4⁻ and Cl2",
+      "MnSO4 and HOCl"
+    ],
+    "optionsHi": [
+      "CrO4²⁻ और Br2",
+      "MnO4²⁻ और Cl2",
+      "MnO4⁻ और Cl2",
+      "MnSO4 और HOCl"
+    ],
+    "answer": 2,
+    "solutionEn": "The white hydroxide is Mn(OH)2; PbO2 in acid oxidises Mn(II) to purple MnO4⁻. The chloride in the filtrate is oxidised to Cl2, which liberates I2 from KI and turns starch blue.",
+    "solutionHi": "श्वेत हाइड्रॉक्साइड Mn(OH)2 है; अम्ल में PbO2 Mn(II) को बैंगनी MnO4⁻ में ऑक्सीकृत करता है। निस्यंद में क्लोराइड Cl2 में ऑक्सीकृत होता है, जो KI से I2 मुक्त करता है और स्टार्च को नीला कर देता है।"
+  },
+  {
+    "exam": "jee-advanced",
+    "year": 2023,
+    "shift": "Paper 1",
+    "source": "Official paper",
+    "sourceUrl": "https://www.abhyaasika.com/jee-advanced/2023/paper-1",
+    "subject": "Chemistry",
+    "topic": "Electrochemistry",
+    "questionEn": "Plotting 1/Λm against cΛm for aqueous solutions of a monobasic weak acid (HX) resulted in a straight line with y-axis intercept of P and slope of S. The ratio P/S is: [Λm = molar conductivity, Λm° = limiting molar conductivity, c = molar concentration, Ka = dissociation constant of HX]",
+    "questionHi": "एक क्षारीय दुर्बल अम्ल (HX) के जलीय विलयनों के लिए 1/Λm को cΛm के सापेक्ष आलेखित करने पर y-अक्ष पर अंतःखंड P और ढाल S वाली एक सीधी रेखा प्राप्त हुई। P/S का अनुपात है: [Λm = मोलर चालकता, Λm° = सीमांत मोलर चालकता, c = मोलर सांद्रता, Ka = HX का वियोजन स्थिरांक]",
+    "optionsEn": [
+      "Ka Λm°",
+      "Ka Λm°/2",
+      "2Ka Λm°",
+      "1/(Ka Λm°)"
+    ],
+    "optionsHi": [
+      "Ka Λm°",
+      "Ka Λm°/2",
+      "2Ka Λm°",
+      "1/(Ka Λm°)"
+    ],
+    "answer": 0,
+    "solutionEn": "Ostwald's law linearised gives 1/Λm = 1/Λm° + cΛm/(Ka Λm°²), so P = 1/Λm° and S = 1/(Ka Λm°²), giving P/S = Ka Λm°.",
+    "solutionHi": "ओस्टवाल्ड के नियम को रैखिक रूप में लिखने पर 1/Λm = 1/Λm° + cΛm/(Ka Λm°²) मिलता है, अतः P = 1/Λm° और S = 1/(Ka Λm°²), जिससे P/S = Ka Λm°।"
+  },
+  {
+    "exam": "jee-advanced",
+    "year": 2023,
+    "shift": "Paper 1",
+    "source": "Official paper",
+    "sourceUrl": "https://www.abhyaasika.com/jee-advanced/2023/paper-1",
+    "subject": "Chemistry",
+    "topic": "Ionic Equilibrium",
+    "questionEn": "On decreasing the pH from 7 to 2, the solubility of a sparingly soluble salt (MX) of a weak acid (HX) increased from 10⁻⁴ mol/L to 10⁻³ mol/L. The pKa of HX is",
+    "questionHi": "pH को 7 से घटाकर 2 करने पर, एक दुर्बल अम्ल (HX) के अल्प विलेय लवण (MX) की विलेयता 10⁻⁴ mol/L से बढ़कर 10⁻³ mol/L हो गई। HX का pKa है",
+    "optionsEn": [
+      "3",
+      "4",
+      "5",
+      "2"
+    ],
+    "optionsHi": [
+      "3",
+      "4",
+      "5",
+      "2"
+    ],
+    "answer": 1,
+    "solutionEn": "s² = Ksp(1 + [H+]/Ka). The solubility ratio squared is 100, so 1 + 10⁻²/Ka ≈ 100, giving Ka ≈ 10⁻⁴ and pKa = 4.",
+    "solutionHi": "s² = Ksp(1 + [H+]/Ka)। विलेयता अनुपात का वर्ग 100 है, अतः 1 + 10⁻²/Ka ≈ 100, जिससे Ka ≈ 10⁻⁴ और pKa = 4।"
+  },
+  {
+    "exam": "jee-advanced",
+    "year": 2023,
+    "shift": "Paper 1",
+    "source": "Official paper",
+    "sourceUrl": "https://www.abhyaasika.com/jee-advanced/2023/paper-1",
+    "subject": "Chemistry",
+    "topic": "Chemistry in Everyday Life",
+    "questionEn": "In the given reaction scheme, P is a phenyl alkyl ether, Q is an aromatic compound; R and S are the major products. P → (HI) Q → ((i) NaOH, (ii) CO2, (iii) H3O⁺) R → ((i) (CH3CO)2O, (ii) H3O⁺) S. The correct statement about S is",
+    "questionHi": "दी गई अभिक्रिया योजना में, P एक फेनिल ऐल्किल ईथर है, Q एक ऐरोमैटिक यौगिक है; R और S प्रमुख उत्पाद हैं। P → (HI) Q → ((i) NaOH, (ii) CO2, (iii) H3O⁺) R → ((i) (CH3CO)2O, (ii) H3O⁺) S। S के बारे में सही कथन है",
+    "optionsEn": [
+      "It primarily inhibits noradrenaline degrading enzymes.",
+      "It inhibits the synthesis of prostaglandin.",
+      "It is a narcotic drug.",
+      "It is ortho-acetylbenzoic acid."
+    ],
+    "optionsHi": [
+      "यह मुख्य रूप से नॉरएड्रेनालिन को नष्ट करने वाले एंजाइमों को रोकता है।",
+      "यह प्रोस्टाग्लैंडिन के संश्लेषण को रोकता है।",
+      "यह एक मादक औषधि है।",
+      "यह ऑर्थो-एसीटिलबेंजोइक अम्ल है।"
+    ],
+    "answer": 1,
+    "solutionEn": "Q is phenol, R is salicylic acid (Kolbe's reaction) and S is aspirin (acetylsalicylic acid), which inhibits prostaglandin synthesis.",
+    "solutionHi": "Q फीनॉल है, R सैलिसिलिक अम्ल है (कोल्बे अभिक्रिया) और S एस्पिरिन (एसीटिलसैलिसिलिक अम्ल) है, जो प्रोस्टाग्लैंडिन के संश्लेषण को रोकता है।"
+  },
+  {
+    "exam": "neet",
+    "year": 2024,
+    "shift": "5 May 2024",
+    "source": "Official paper",
+    "sourceUrl": "https://www.collegedekho.com/exam/neet-ug/question-paper-2024-esp",
+    "subject": "Physics",
+    "topic": "Wave Optics",
+    "questionEn": "If the monochromatic source in Young's double slit experiment is replaced by white light, then",
+    "questionHi": "यदि यंग के द्वि-स्लिट प्रयोग में एकवर्णीय स्रोत को श्वेत प्रकाश से बदल दिया जाए, तो",
+    "optionsEn": [
+      "Interference pattern will disappear",
+      "There will be a central dark fringe surrounded by a few coloured fringes",
+      "There will be a central bright white fringe surrounded by a few coloured fringes",
+      "All bright fringes will be of equal width"
+    ],
+    "optionsHi": [
+      "व्यतिकरण प्रतिरूप लुप्त हो जाएगा",
+      "कुछ रंगीन फ्रिंजों से घिरी एक केंद्रीय अदीप्त फ्रिंज होगी",
+      "कुछ रंगीन फ्रिंजों से घिरी एक केंद्रीय दीप्त श्वेत फ्रिंज होगी",
+      "सभी दीप्त फ्रिंजें समान चौड़ाई की होंगी"
+    ],
+    "answer": 2,
+    "solutionEn": "With white light, all colours overlap at the centre to give a white central bright fringe, with a few coloured fringes on either side.",
+    "solutionHi": "श्वेत प्रकाश में सभी रंग केंद्र पर मिलकर एक श्वेत केंद्रीय दीप्त फ्रिंज बनाते हैं, जिसके दोनों ओर कुछ रंगीन फ्रिंजें होती हैं।"
+  },
+  {
+    "exam": "neet",
+    "year": 2024,
+    "shift": "5 May 2024",
+    "source": "Official paper",
+    "sourceUrl": "https://www.collegedekho.com/exam/neet-ug/question-paper-2024-esp",
+    "subject": "Physics",
+    "topic": "Mechanical Properties of Solids",
+    "questionEn": "The maximum elongation of a steel wire of 1 m length if the elastic limit of steel and its Young's modulus, respectively, are 8 × 10⁸ N/m² and 2 × 10¹¹ N/m², is:",
+    "questionHi": "1 m लंबाई के इस्पात के तार का अधिकतम प्रसार क्या है यदि इस्पात की प्रत्यास्थ सीमा और यंग गुणांक क्रमशः 8 × 10⁸ N/m² और 2 × 10¹¹ N/m² हैं?",
+    "optionsEn": [
+      "4 mm",
+      "0.4 mm",
+      "40 mm",
+      "8 mm"
+    ],
+    "optionsHi": [
+      "4 mm",
+      "0.4 mm",
+      "40 mm",
+      "8 mm"
+    ],
+    "answer": 0,
+    "solutionEn": "Maximum strain = stress/Y = 8×10⁸/2×10¹¹ = 4×10⁻³. Elongation = 4×10⁻³ × 1 m = 4 mm.",
+    "solutionHi": "अधिकतम विकृति = प्रतिबल/Y = 8×10⁸/2×10¹¹ = 4×10⁻³। प्रसार = 4×10⁻³ × 1 m = 4 mm।"
+  },
+  {
+    "exam": "neet",
+    "year": 2024,
+    "shift": "5 May 2024",
+    "source": "Official paper",
+    "sourceUrl": "https://www.collegedekho.com/exam/neet-ug/question-paper-2024-esp",
+    "subject": "Physics",
+    "topic": "System of Particles and Rotational Motion",
+    "questionEn": "The moment of inertia of a thin rod about an axis passing through its midpoint and perpendicular to the rod is 2400 g cm². The length of the 400 g rod is nearly:",
+    "questionHi": "एक पतली छड़ का उसके मध्यबिंदु से गुजरने वाली और छड़ के लंबवत अक्ष के परितः जड़त्व आघूर्ण 2400 g cm² है। 400 g की छड़ की लंबाई लगभग है:",
+    "optionsEn": [
+      "8.5 cm",
+      "17.5 cm",
+      "20.7 cm",
+      "72.0 cm"
+    ],
+    "optionsHi": [
+      "8.5 cm",
+      "17.5 cm",
+      "20.7 cm",
+      "72.0 cm"
+    ],
+    "answer": 0,
+    "solutionEn": "I = ML²/12, so L = √(12 × 2400/400) = √72 ≈ 8.5 cm.",
+    "solutionHi": "I = ML²/12, अतः L = √(12 × 2400/400) = √72 ≈ 8.5 cm।"
+  },
+  {
+    "exam": "neet",
+    "year": 2024,
+    "shift": "5 May 2024",
+    "source": "Official paper",
+    "sourceUrl": "https://www.collegedekho.com/exam/neet-ug/question-paper-2024-esp",
+    "subject": "Chemistry",
+    "topic": "p-Block Elements",
+    "questionEn": "Among Group 16 elements, which one does NOT show -2 oxidation state?",
+    "questionHi": "वर्ग 16 के तत्वों में से कौन सा -2 ऑक्सीकरण अवस्था नहीं दर्शाता है?",
+    "optionsEn": [
+      "O",
+      "Se",
+      "Te",
+      "Po"
+    ],
+    "optionsHi": [
+      "O",
+      "Se",
+      "Te",
+      "Po"
+    ],
+    "answer": 3,
+    "solutionEn": "Polonium is metallic and shows +2, +4 and +6 oxidation states, but not -2.",
+    "solutionHi": "पोलोनियम धात्विक है और +2, +4 और +6 ऑक्सीकरण अवस्थाएँ दर्शाता है, लेकिन -2 नहीं।"
+  },
+  {
+    "exam": "neet",
+    "year": 2024,
+    "shift": "5 May 2024",
+    "source": "Official paper",
+    "sourceUrl": "https://www.collegedekho.com/exam/neet-ug/question-paper-2024-esp",
+    "subject": "Chemistry",
+    "topic": "Biomolecules",
+    "questionEn": "Fehling's solution 'A' is",
+    "questionHi": "फेहलिंग विलयन 'A' है",
+    "optionsEn": [
+      "Aqueous Copper Sulphate",
+      "Alkaline Copper Sulphate",
+      "Alkaline Solution of Sodium Potassium Tartrate (Rochelle's salt)",
+      "Aqueous Sodium Citrate"
+    ],
+    "optionsHi": [
+      "जलीय कॉपर सल्फेट",
+      "क्षारीय कॉपर सल्फेट",
+      "सोडियम पोटैशियम टार्ट्रेट (रोशेल लवण) का क्षारीय विलयन",
+      "जलीय सोडियम साइट्रेट"
+    ],
+    "answer": 0,
+    "solutionEn": "Fehling's solution A is aqueous copper sulphate; solution B is the alkaline Rochelle salt solution.",
+    "solutionHi": "फेहलिंग विलयन A जलीय कॉपर सल्फेट है; विलयन B रोशेल लवण का क्षारीय विलयन है।"
+  },
+  {
+    "exam": "neet",
+    "year": 2024,
+    "shift": "5 May 2024",
+    "source": "Official paper",
+    "sourceUrl": "https://www.collegedekho.com/exam/neet-ug/question-paper-2024-esp",
+    "subject": "Chemistry",
+    "topic": "Chemical Kinetics",
+    "questionEn": "Activation energy of any chemical reaction can be calculated if one knows the value of",
+    "questionHi": "किसी भी रासायनिक अभिक्रिया की सक्रियण ऊर्जा की गणना की जा सकती है यदि किसी को ज्ञात हो",
+    "optionsEn": [
+      "rate constant at standard temperature",
+      "probability of collision",
+      "orientation of reactant molecules during collision",
+      "rate constant at two different temperatures"
+    ],
+    "optionsHi": [
+      "मानक ताप पर वेग स्थिरांक",
+      "टक्कर की प्रायिकता",
+      "टक्कर के दौरान अभिकारक अणुओं का अभिविन्यास",
+      "दो भिन्न तापों पर वेग स्थिरांक"
+    ],
+    "answer": 3,
+    "solutionEn": "From the Arrhenius equation, log(k2/k1) = (Ea/2.303R)(1/T1 - 1/T2), so Ea can be found from rate constants at two temperatures.",
+    "solutionHi": "आर्हेनियस समीकरण से, log(k2/k1) = (Ea/2.303R)(1/T1 - 1/T2), अतः दो तापों पर वेग स्थिरांक से Ea ज्ञात किया जा सकता है।"
+  },
+  {
+    "exam": "neet",
+    "year": 2024,
+    "shift": "5 May 2024",
+    "source": "Official paper",
+    "sourceUrl": "https://www.collegedekho.com/exam/neet-ug/question-paper-2024-esp",
+    "subject": "Botany",
+    "topic": "Molecular Basis of Inheritance",
+    "questionEn": "The lactose present in the growth medium of bacteria is transported to the cell by the action of",
+    "questionHi": "जीवाणुओं के वृद्धि माध्यम में उपस्थित लैक्टोज़ कोशिका में किसकी क्रिया द्वारा पहुँचाया जाता है?",
+    "optionsEn": [
+      "Beta-galactosidase",
+      "Acetylase",
+      "Permease",
+      "Polymerase"
+    ],
+    "optionsHi": [
+      "बीटा-गैलेक्टोसिडेज़",
+      "एसीटिलेज़",
+      "परमीएज़",
+      "पॉलीमरेज़"
+    ],
+    "answer": 2,
+    "solutionEn": "Permease, the product of the lacY gene, transports lactose into the bacterial cell.",
+    "solutionHi": "परमीएज़, जो lacY जीन का उत्पाद है, लैक्टोज़ को जीवाणु कोशिका में पहुँचाता है।"
+  },
+  {
+    "exam": "neet",
+    "year": 2024,
+    "shift": "5 May 2024",
+    "source": "Official paper",
+    "sourceUrl": "https://www.collegedekho.com/exam/neet-ug/question-paper-2024-esp",
+    "subject": "Botany",
+    "topic": "Molecular Basis of Inheritance",
+    "questionEn": "A transcription unit in DNA is defined primarily by the three regions in DNA and these are with respect to upstream and down stream end;",
+    "questionHi": "DNA में एक अनुलेखन इकाई मुख्य रूप से DNA के तीन क्षेत्रों द्वारा परिभाषित होती है और ये अपस्ट्रीम और डाउनस्ट्रीम सिरे के संदर्भ में हैं;",
+    "optionsEn": [
+      "Repressor, Operator gene, Structural gene",
+      "Structural gene, Transposons, Operator gene",
+      "Inducer, Repressor, Structural gene",
+      "Promoter, Structural gene, Terminator"
+    ],
+    "optionsHi": [
+      "दमनकारी, ऑपरेटर जीन, संरचनात्मक जीन",
+      "संरचनात्मक जीन, ट्रांसपोसॉन, ऑपरेटर जीन",
+      "प्रेरक, दमनकारी, संरचनात्मक जीन",
+      "प्रवर्तक, संरचनात्मक जीन, समापक"
+    ],
+    "answer": 3,
+    "solutionEn": "A transcription unit consists of the promoter, the structural gene and the terminator.",
+    "solutionHi": "एक अनुलेखन इकाई में प्रवर्तक, संरचनात्मक जीन और समापक होते हैं।"
+  },
+  {
+    "exam": "neet",
+    "year": 2024,
+    "shift": "5 May 2024",
+    "source": "Official paper",
+    "sourceUrl": "https://www.collegedekho.com/exam/neet-ug/question-paper-2024-esp",
+    "subject": "Botany",
+    "topic": "Biomolecules",
+    "questionEn": "The cofactor of the enzyme carboxypeptidase is:",
+    "questionHi": "कार्बोक्सीपेप्टिडेज़ एंजाइम का सहकारक है:",
+    "optionsEn": [
+      "Zinc",
+      "Niacin",
+      "Flavin",
+      "Haem"
+    ],
+    "optionsHi": [
+      "जस्ता",
+      "नियासिन",
+      "फ्लेविन",
+      "हीम"
+    ],
+    "answer": 0,
+    "solutionEn": "Carboxypeptidase is a zinc-containing metalloenzyme, so zinc is its cofactor.",
+    "solutionHi": "कार्बोक्सीपेप्टिडेज़ एक जस्ता-युक्त धातु एंजाइम है, अतः जस्ता इसका सहकारक है।"
+  },
+  {
+    "exam": "neet",
+    "year": 2024,
+    "shift": "5 May 2024",
+    "source": "Official paper",
+    "sourceUrl": "https://asteriskclasses.com/notes/neet/biology/zoology/reproduction/",
+    "subject": "Zoology",
+    "topic": "Human Reproduction",
+    "questionEn": "Which of the following hormone levels is responsible for the release of ovum (ovulation) from the Graafian follicle?",
+    "questionHi": "निम्नलिखित में से कौन सा हार्मोन स्तर ग्राफियन पुटक से अंडाणु के निकलने (अंडोत्सर्ग) के लिए उत्तरदायी है?",
+    "optionsEn": [
+      "Low concentration of LH",
+      "High concentration of Estrogen & LH Surge",
+      "Low concentration of FSH",
+      "High concentration of Progesterone"
+    ],
+    "optionsHi": [
+      "LH की कम सांद्रता",
+      "एस्ट्रोजन की उच्च सांद्रता और LH सर्ज",
+      "FSH की कम सांद्रता",
+      "प्रोजेस्टेरोन की उच्च सांद्रता"
+    ],
+    "answer": 1,
+    "solutionEn": "Around day 14 of the menstrual cycle, the LH surge induces rupture of the mature Graafian follicle and release of the secondary oocyte.",
+    "solutionHi": "मासिक चक्र के लगभग 14वें दिन, LH सर्ज परिपक्व ग्राफियन पुटक के फटने और द्वितीयक अंडक के निकलने को प्रेरित करता है।"
+  },
+  {
+    "exam": "neet",
+    "year": 2024,
+    "shift": "5 May 2024",
+    "source": "Official paper",
+    "sourceUrl": "https://www.airgurukul.com/library/pyq/neet-ug?subject=Zoology",
+    "subject": "Zoology",
+    "topic": "Reproductive Health",
+    "questionEn": "Which of the following is not a natural/traditional contraceptive method?",
+    "questionHi": "निम्नलिखित में से कौन सी एक प्राकृतिक/पारंपरिक गर्भनिरोधक विधि नहीं है?",
+    "optionsEn": [
+      "Periodic abstinence",
+      "Lactational amenorrhea",
+      "Vaults",
+      "Coitus interruptus"
+    ],
+    "optionsHi": [
+      "आवधिक संयम",
+      "दुग्धस्रवण अनार्तव",
+      "वॉल्ट्स",
+      "सहवास अंतराल"
+    ],
+    "answer": 2,
+    "solutionEn": "Natural methods avoid the meeting of ovum and sperm without any device or chemical; vaults are barrier devices, not natural methods.",
+    "solutionHi": "प्राकृतिक विधियाँ बिना किसी युक्ति या रसायन के अंडाणु व शुक्राणु के मिलने से बचाती हैं; वॉल्ट्स रोध (बैरियर) युक्तियाँ हैं, प्राकृतिक विधियाँ नहीं।"
+  },
+  {
+    "exam": "neet",
+    "year": 2024,
+    "shift": "5 May 2024",
+    "source": "Official paper",
+    "sourceUrl": "https://www.neetprep.com/questions/56-Zoology/716-Human-Reproduction?source=NEET&type=MCQ-SO",
+    "subject": "Zoology",
+    "topic": "Human Reproduction",
+    "questionEn": "Which of the following is not a component of Fallopian tube?",
+    "questionHi": "निम्नलिखित में से कौन सा डिंबवाहिनी (फैलोपियन ट्यूब) का घटक नहीं है?",
+    "optionsEn": [
+      "Isthmus",
+      "Infundibulum",
+      "Ampulla",
+      "Uterine fundus"
+    ],
+    "optionsHi": [
+      "इस्थमस",
+      "इन्फंडिबुलम",
+      "ऐम्पुला",
+      "गर्भाशयी फंडस"
+    ],
+    "answer": 3,
+    "solutionEn": "Isthmus, infundibulum and ampulla are parts of the fallopian tube; the uterine fundus is a part of the uterus.",
+    "solutionHi": "इस्थमस, इन्फंडिबुलम और ऐम्पुला डिंबवाहिनी के भाग हैं; गर्भाशयी फंडस गर्भाशय का भाग है।"
+  },
+  {
+    "answer": 0,
+    "exam": "rrb-alp",
+    "optionsEn": [
+      "3",
+      "6",
+      "2",
+      "4"
+    ],
+    "optionsHi": [
+      "3",
+      "6",
+      "2",
+      "4"
+    ],
+    "questionEn": "If the mode of the following data is 7, then find the value of k. 2, 4, 6, 7, 5, 6, 10, 6, 7, 2k + 1, 9, 7, 13",
+    "questionHi": "यदि निम्नलिखित आँकड़ों का बहुलक 7 है, तो k का मान ज्ञात कीजिए: 2, 4, 6, 7, 5, 6, 10, 6, 7, 2k + 1, 9, 7, 13",
+    "shift": "26 Nov 2024 Shift 1",
+    "solutionEn": "7 occurs 3 times and 6 occurs 3 times. For 7 to be the unique mode, 2k + 1 must equal 7, so 2k = 6 and k = 3.",
+    "solutionHi": "7 तीन बार और 6 तीन बार आता है। 7 को एकमात्र बहुलक बनाने के लिए 2k + 1 = 7 होना चाहिए, इसलिए 2k = 6 और k = 3 है।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.yourmocktest.com/pyq/rpf-constable/rrb-alp-cbt-i-2024-official-paper-held-on-26-nov-2024-shift-1-previous-year-paper",
+    "subject": "Mathematics",
+    "topic": "Statistics - Mode",
+    "year": 2024
+  },
+  {
+    "answer": 1,
+    "exam": "rrb-alp",
+    "optionsEn": [
+      "₹10,000",
+      "₹7,500",
+      "₹8,000",
+      "₹9,000"
+    ],
+    "optionsHi": [
+      "₹10,000",
+      "₹7,500",
+      "₹8,000",
+      "₹9,000"
+    ],
+    "questionEn": "Out of his total income, Sanjay spends 20% on house rent and 70% of the rest on household expenses. If he saves ₹1,800, then his total income is:",
+    "questionHi": "संजय अपनी कुल आय में से 20% घर के किराए पर और शेष का 70% घर के खर्चों पर व्यय करता है। यदि वह ₹1,800 बचाता है, तो उसकी कुल आय है:",
+    "shift": "26 Nov 2024 Shift 1",
+    "solutionEn": "After rent, 80% remains; 70% of that is 56%, so total spending is 76% and savings are 24%. 24% of income = ₹1,800, so income = 1800 × 100/24 = ₹7,500.",
+    "solutionHi": "किराए के बाद 80% बचता है; इसका 70% अर्थात 56% खर्च होता है, कुल खर्च 76% और बचत 24% है। आय का 24% = ₹1,800, इसलिए आय = 1800 × 100/24 = ₹7,500 है।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.yourmocktest.com/pyq/rpf-constable/rrb-alp-cbt-i-2024-official-paper-held-on-26-nov-2024-shift-1-previous-year-paper",
+    "subject": "Mathematics",
+    "topic": "Percentage",
+    "year": 2024
+  },
+  {
+    "answer": 3,
+    "exam": "rrb-alp",
+    "optionsEn": [
+      "MOQ",
+      "LOR",
+      "LNP",
+      "MPS"
+    ],
+    "optionsHi": [
+      "MOQ",
+      "LOR",
+      "LNP",
+      "MPS"
+    ],
+    "questionEn": "Which of the following options should come in place of the question mark (?) in the given series based on the English alphabetical order? CFI, LOR, UXA, DGJ, ?",
+    "questionHi": "अंग्रेजी वर्णमाला के क्रम के आधार पर दी गई शृंखला में प्रश्न चिह्न (?) के स्थान पर निम्नलिखित में से कौन-सा विकल्प आना चाहिए? CFI, LOR, UXA, DGJ, ?",
+    "shift": "26 Nov 2024 Shift 1",
+    "solutionEn": "Each letter moves 9 places forward: C→L→U→D→M, F→O→X→G→P and I→R→A→J→S, giving MPS.",
+    "solutionHi": "प्रत्येक अक्षर 9 स्थान आगे बढ़ता है: C→L→U→D→M, F→O→X→G→P और I→R→A→J→S, जिससे MPS मिलता है।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.yourmocktest.com/pyq/rpf-constable/rrb-alp-cbt-i-2024-official-paper-held-on-26-nov-2024-shift-1-previous-year-paper",
+    "subject": "General Intelligence & Reasoning",
+    "topic": "Alphabet Series",
+    "year": 2024
+  },
+  {
+    "answer": 0,
+    "exam": "rrb-alp",
+    "optionsEn": [
+      "NaOH + Cl₂",
+      "NaHCO₃",
+      "Na₂CO₃",
+      "NaCl"
+    ],
+    "optionsHi": [
+      "NaOH + Cl₂",
+      "NaHCO₃",
+      "Na₂CO₃",
+      "NaCl"
+    ],
+    "questionEn": "For preparation of which of the following compounds is the chlor-alkali process used?",
+    "questionHi": "निम्नलिखित में से किस यौगिक के निर्माण के लिए क्लोर-क्षार प्रक्रिया का उपयोग किया जाता है?",
+    "shift": "26 Nov 2024 Shift 1",
+    "solutionEn": "Electrolysis of brine (NaCl solution) in the chlor-alkali process produces sodium hydroxide and chlorine gas.",
+    "solutionHi": "क्लोर-क्षार प्रक्रिया में नमक के विलयन (ब्राइन) के विद्युत अपघटन से सोडियम हाइड्रॉक्साइड और क्लोरीन गैस बनती है।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.yourmocktest.com/pyq/rpf-constable/rrb-alp-cbt-i-2024-official-paper-held-on-26-nov-2024-shift-1-previous-year-paper",
+    "subject": "General Science",
+    "topic": "Chemistry",
+    "year": 2024
+  },
+  {
+    "answer": 1,
+    "exam": "rrb-alp",
+    "optionsEn": [
+      "JMB",
+      "JNC",
+      "JMC",
+      "JNB"
+    ],
+    "optionsHi": [
+      "JMB",
+      "JNC",
+      "JMC",
+      "JNB"
+    ],
+    "questionEn": "Which of the following options should come in place of the question mark (?) in the given series based on the English alphabetical order? HLA, BFU, VZO, PTI, ?",
+    "questionHi": "अंग्रेजी वर्णमाला के क्रम के आधार पर दी गई शृंखला में प्रश्न चिह्न (?) के स्थान पर निम्नलिखित में से कौन-सा विकल्प आना चाहिए? HLA, BFU, VZO, PTI, ?",
+    "shift": "26 Nov 2024 Shift 1",
+    "solutionEn": "Each letter moves 6 places backward: H→B→V→P→J, L→F→Z→T→N and A→U→O→I→C, giving JNC.",
+    "solutionHi": "प्रत्येक अक्षर 6 स्थान पीछे जाता है: H→B→V→P→J, L→F→Z→T→N और A→U→O→I→C, जिससे JNC मिलता है।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.yourmocktest.com/pyq/rpf-constable/rrb-alp-cbt-i-2024-official-paper-held-on-26-nov-2024-shift-1-previous-year-paper",
+    "subject": "General Intelligence & Reasoning",
+    "topic": "Alphabet Series",
+    "year": 2024
+  },
+  {
+    "answer": 0,
+    "exam": "rrb-alp",
+    "optionsEn": [
+      "B",
+      "P",
+      "O",
+      "K"
+    ],
+    "optionsHi": [
+      "B",
+      "P",
+      "O",
+      "K"
+    ],
+    "questionEn": "In the word OPTICAL, each vowel is changed to the letter immediately succeeding it in the English alphabetical order and each consonant is changed to the letter immediately preceding it in the English alphabetical order. Which of the following letters is repeated twice in the new group of letters thus formed?",
+    "questionHi": "शब्द OPTICAL में, प्रत्येक स्वर को अंग्रेजी वर्णमाला क्रम में उसके अगले अक्षर से बदल दिया जाता है और प्रत्येक व्यंजन को अंग्रेजी वर्णमाला क्रम में उसके पिछले अक्षर से बदल दिया जाता है। इस प्रकार बने अक्षरों के नए समूह में निम्नलिखित में से कौन-सा अक्षर दो बार दोहराया गया है?",
+    "shift": "26 Nov 2024 Shift 1",
+    "solutionEn": "OPTICAL becomes P, O, S, J, B, B, K. The letter B appears twice.",
+    "solutionHi": "OPTICAL बदलकर P, O, S, J, B, B, K हो जाता है। अक्षर B दो बार आता है।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.yourmocktest.com/pyq/rpf-constable/rrb-alp-cbt-i-2024-official-paper-held-on-26-nov-2024-shift-1-previous-year-paper",
+    "subject": "General Intelligence & Reasoning",
+    "topic": "Coding - Letter Transformation",
+    "year": 2024
+  },
+  {
+    "answer": 0,
+    "exam": "rrb-alp",
+    "optionsEn": [
+      "89991",
+      "89091",
+      "90991",
+      "79991"
+    ],
+    "optionsHi": [
+      "89991",
+      "89091",
+      "90991",
+      "79991"
+    ],
+    "questionEn": "Evaluate 297 × 303.",
+    "questionHi": "297 × 303 का मान ज्ञात कीजिए।",
+    "shift": "26 Nov 2024 Shift 1",
+    "solutionEn": "297 × 303 = (300 − 3)(300 + 3) = 300² − 3² = 90000 − 9 = 89991.",
+    "solutionHi": "297 × 303 = (300 − 3)(300 + 3) = 300² − 3² = 90000 − 9 = 89991 है।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.yourmocktest.com/pyq/rpf-constable/rrb-alp-cbt-i-2024-official-paper-held-on-26-nov-2024-shift-1-previous-year-paper",
+    "subject": "Mathematics",
+    "topic": "Multiplication",
+    "year": 2024
+  },
+  {
+    "answer": 2,
+    "exam": "rrb-alp",
+    "optionsEn": [
+      "18 days",
+      "16 days",
+      "24 days",
+      "20 days"
+    ],
+    "optionsHi": [
+      "18 दिन",
+      "16 दिन",
+      "24 दिन",
+      "20 दिन"
+    ],
+    "questionEn": "Jaggu can make one wooden chair in 3 days and Rabbu can make the same chair in 4 days. If they work together, in how many days will they make 14 chairs of the same kind?",
+    "questionHi": "जग्गू एक लकड़ी की कुर्सी 3 दिनों में बना सकता है और रब्बू उसी कुर्सी को 4 दिनों में बना सकता है। यदि वे एक साथ कार्य करते हैं, तो वे उसी प्रकार की 14 कुर्सियाँ कितने दिनों में बनाएँगे?",
+    "shift": "26 Nov 2024 Shift 1",
+    "solutionEn": "Together they make 1/3 + 1/4 = 7/12 chair per day, so 14 chairs take 14 ÷ (7/12) = 24 days.",
+    "solutionHi": "दोनों मिलकर प्रतिदिन 1/3 + 1/4 = 7/12 कुर्सी बनाते हैं, इसलिए 14 कुर्सियाँ बनाने में 14 ÷ (7/12) = 24 दिन लगेंगे।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.yourmocktest.com/pyq/rpf-constable/rrb-alp-cbt-i-2024-official-paper-held-on-26-nov-2024-shift-1-previous-year-paper",
+    "subject": "Mathematics",
+    "topic": "Time and Work",
+    "year": 2024
+  },
+  {
+    "answer": 2,
+    "exam": "rrb-ntpc",
+    "optionsEn": [
+      "121/161",
+      "91/161",
+      "131/161",
+      "109/161"
+    ],
+    "optionsHi": [
+      "121/161",
+      "91/161",
+      "131/161",
+      "109/161"
+    ],
+    "questionEn": "The value of the expression 43 2/3 ÷ [35 + (3/4 of 24) + (42 ÷ 7 − 5 1/3)] is:",
+    "questionHi": "व्यंजक 43 2/3 ÷ [35 + (3/4 of 24) + (42 ÷ 7 − 5 1/3)] का मान है:",
+    "shift": "16 Jun 2022 Shift 1",
+    "solutionEn": "Inside the brackets: 35 + 18 + (6 − 16/3) = 161/3. Then (131/3) ÷ (161/3) = 131/161.",
+    "solutionHi": "कोष्ठक के अंदर: 35 + 18 + (6 − 16/3) = 161/3। तब (131/3) ÷ (161/3) = 131/161 है।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.yourmocktest.com/pyq/rrb-ntpc/rrb-ntpc-cbt-2-level-2-official-paper-held-on-16-june-2022-shift-1-previous-year-paper",
+    "subject": "Mathematics",
+    "topic": "Simplification",
+    "year": 2022
+  },
+  {
+    "answer": 1,
+    "exam": "rrb-ntpc",
+    "optionsEn": [
+      "1 hour 50 minutes",
+      "1 hour 44 minutes",
+      "1 hour 55 minutes",
+      "1 hour 40 minutes"
+    ],
+    "optionsHi": [
+      "1 घंटा 50 मिनट",
+      "1 घंटा 44 मिनट",
+      "1 घंटा 55 मिनट",
+      "1 घंटा 40 मिनट"
+    ],
+    "questionEn": "When the speed of a car is increased by 30%, it takes 24 minutes less to cover the same distance. What is the time taken by it to cover the same distance at its usual speed?",
+    "questionHi": "जब एक कार की गति 30% बढ़ा दी जाती है, तो वह उसी दूरी को तय करने में 24 मिनट कम समय लेती है। समान दूरी को अपनी सामान्य गति से तय करने में इसे कितना समय लगता है?",
+    "shift": "16 Jun 2022 Shift 1",
+    "solutionEn": "Let usual time be T. Then 1.3(T − 24) = T, so 0.3T = 31.2 and T = 104 minutes, i.e. 1 hour 44 minutes.",
+    "solutionHi": "मान लीजिए सामान्य समय T है। तब 1.3(T − 24) = T, इसलिए 0.3T = 31.2 और T = 104 मिनट, अर्थात 1 घंटा 44 मिनट है।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.yourmocktest.com/pyq/rrb-ntpc/rrb-ntpc-cbt-2-level-2-official-paper-held-on-16-june-2022-shift-1-previous-year-paper",
+    "subject": "Mathematics",
+    "topic": "Speed, Time and Distance",
+    "year": 2022
+  },
+  {
+    "answer": 0,
+    "exam": "rrb-ntpc",
+    "optionsEn": [
+      "Rs. 2,177 crores",
+      "Rs. 4,177 crores",
+      "Rs. 3,177 crores",
+      "Rs. 1,177 crores"
+    ],
+    "optionsHi": [
+      "रु. 2,177 करोड़",
+      "रु. 4,177 करोड़",
+      "रु. 3,177 करोड़",
+      "रु. 1,177 करोड़"
+    ],
+    "questionEn": "In November 2021, an overall cost of Rs. ______ was approved for the continuation of the umbrella scheme 'Ocean Services, Modelling, Application, Resources and Technology (O-SMART)' for the period 2021-26.",
+    "questionHi": "नवंबर 2021 में, कुल लागत रु ________ को 2021-26 की अवधि के लिए अम्ब्रेला योजना 'महासागर सेवा, मॉडलिंग, अनुप्रयोग, संसाधन और प्रौद्योगिकी (ओ-स्मार्ट)' की निरंतरता के लिए अनुमोदित किया गया था।",
+    "shift": "16 Jun 2022 Shift 1",
+    "solutionEn": "The Cabinet approved Rs. 2,177 crore for the continuation of the O-SMART umbrella scheme for 2021-26.",
+    "solutionHi": "कैबिनेट ने 2021-26 के लिए ओ-स्मार्ट अम्ब्रेला योजना की निरंतरता हेतु ₹2,177 करोड़ मंजूर किए थे।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.yourmocktest.com/pyq/rrb-ntpc/rrb-ntpc-cbt-2-level-2-official-paper-held-on-16-june-2022-shift-1-previous-year-paper",
+    "subject": "General Awareness",
+    "topic": "Government Schemes",
+    "year": 2022
+  },
+  {
+    "answer": 2,
+    "exam": "rrb-ntpc",
+    "optionsEn": [
+      "0",
+      "227",
+      "277",
+      "273"
+    ],
+    "optionsHi": [
+      "0",
+      "227",
+      "277",
+      "273"
+    ],
+    "questionEn": "Water has the highest density at nearly ______ Kelvin.",
+    "questionHi": "पानी का घनत्व लगभग ______ केल्विन पर सबसे अधिक है।",
+    "shift": "16 Jun 2022 Shift 1",
+    "solutionEn": "Water is densest at 4°C, which is 273 + 4 = 277 Kelvin.",
+    "solutionHi": "पानी 4°C पर सबसे घना होता है, जो 273 + 4 = 277 केल्विन है।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.yourmocktest.com/pyq/rrb-ntpc/rrb-ntpc-cbt-2-level-2-official-paper-held-on-16-june-2022-shift-1-previous-year-paper",
+    "subject": "General Awareness",
+    "topic": "Physics",
+    "year": 2022
+  },
+  {
+    "answer": 0,
+    "exam": "rrb-ntpc",
+    "optionsEn": [
+      "price elasticity of demand",
+      "production function",
+      "price elasticity of supply",
+      "perfect competition"
+    ],
+    "optionsHi": [
+      "माँग की कीमत लोच",
+      "उत्पादन फलन",
+      "आपूर्ति की कीमत लोच",
+      "पूर्ण प्रतियोगिता"
+    ],
+    "questionEn": "The percentage change in demand for a good, divided by the percentage change in its price is known as ________.",
+    "questionHi": "किसी वस्तु की मांग में प्रतिशत परिवर्तन, उसकी कीमत में प्रतिशत परिवर्तन से भाग देने पर _________ कहलाता है।",
+    "shift": "16 Jun 2022 Shift 1",
+    "solutionEn": "Price elasticity of demand is defined as the percentage change in quantity demanded divided by the percentage change in price.",
+    "solutionHi": "माँग की कीमत लोच, माँगी गई मात्रा में प्रतिशत परिवर्तन को कीमत में प्रतिशत परिवर्तन से भाग देकर परिभाषित की जाती है।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.yourmocktest.com/pyq/rrb-ntpc/rrb-ntpc-cbt-2-level-2-official-paper-held-on-16-june-2022-shift-1-previous-year-paper",
+    "subject": "General Awareness",
+    "topic": "Economics",
+    "year": 2022
+  },
+  {
+    "answer": 3,
+    "exam": "rrb-ntpc",
+    "optionsEn": [
+      "1320",
+      "1760",
+      "3080",
+      "5280"
+    ],
+    "optionsHi": [
+      "1320",
+      "1760",
+      "3080",
+      "5280"
+    ],
+    "questionEn": "A field is in the shape of a rhombus whose side is 122 m. The length of one of its diagonals is 240 m. What is the area (in m²) of the field?",
+    "questionHi": "एक मैदान एक समचतुर्भुज के आकार का है जिसकी भुजा 122 मीटर है। इसके एक विकर्ण की लंबाई 240 मीटर है। मैदान का क्षेत्रफल (मीटर² में) कितना है?",
+    "shift": "16 Jun 2022 Shift 1",
+    "solutionEn": "Half of the other diagonal is √(122² − 120²) = 22 m, so the other diagonal is 44 m. Area = ½ × 240 × 44 = 5280 m².",
+    "solutionHi": "दूसरे विकर्ण का आधा √(122² − 120²) = 22 मीटर है, इसलिए दूसरा विकर्ण 44 मीटर है। क्षेत्रफल = ½ × 240 × 44 = 5280 वर्ग मीटर है।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.yourmocktest.com/pyq/rrb-ntpc/rrb-ntpc-cbt-2-level-2-official-paper-held-on-16-june-2022-shift-1-previous-year-paper",
+    "subject": "Mathematics",
+    "topic": "Mensuration",
+    "year": 2022
+  },
+  {
+    "answer": 0,
+    "exam": "rrb-ntpc",
+    "optionsEn": [
+      "Haryana",
+      "Telangana",
+      "Sikkim",
+      "Rajasthan"
+    ],
+    "optionsHi": [
+      "हरियाणा",
+      "तेलंगाना",
+      "सिक्किम",
+      "राजस्थान"
+    ],
+    "questionEn": "As per the India State of Forest Report (ISFR) 2021, which of the following is the state with the least forest cover with respect to the total geographical area in India?",
+    "questionHi": "इंडिया स्टेट ऑफ फॉरेस्ट रिपोर्ट (ISFR) 2021 के अनुसार, भारत में कुल भौगोलिक क्षेत्र की तुलना में निम्न में से कौन सा राज्य सबसे कम वन क्षेत्र वाला है?",
+    "shift": "16 Jun 2022 Shift 1",
+    "solutionEn": "Haryana has the least forest cover as a share of its geographical area, only about 3.59% in ISFR 2021.",
+    "solutionHi": "ISFR 2021 में हरियाणा का वन क्षेत्र अपने भौगोलिक क्षेत्र के अनुपात में सबसे कम है, केवल लगभग 3.59%।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.yourmocktest.com/pyq/rrb-ntpc/rrb-ntpc-cbt-2-level-2-official-paper-held-on-16-june-2022-shift-1-previous-year-paper",
+    "subject": "General Awareness",
+    "topic": "Environment",
+    "year": 2022
+  },
+  {
+    "answer": 2,
+    "exam": "rrb-ntpc",
+    "optionsEn": [
+      "Dashratha",
+      "Vitashoka",
+      "Chandragupta Maurya",
+      "Bindusara"
+    ],
+    "optionsHi": [
+      "दशरथ",
+      "विटाशोक",
+      "चंद्रगुप्त मौर्य",
+      "बिंदुसार"
+    ],
+    "questionEn": "Who was the grandfather of King Ashoka?",
+    "questionHi": "सम्राट अशोक के दादा कौन थे?",
+    "shift": "16 Jun 2022 Shift 1",
+    "solutionEn": "Chandragupta Maurya founded the Maurya dynasty; his son Bindusara was Ashoka's father, so Chandragupta was Ashoka's grandfather.",
+    "solutionHi": "चंद्रगुप्त मौर्य ने मौर्य वंश की स्थापना की; उनके पुत्र बिंदुसार अशोक के पिता थे, इसलिए चंद्रगुप्त अशोक के दादा थे।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.yourmocktest.com/pyq/rrb-ntpc/rrb-ntpc-cbt-2-level-2-official-paper-held-on-16-june-2022-shift-1-previous-year-paper",
+    "subject": "General Awareness",
+    "topic": "History",
+    "year": 2022
+  },
+  {
+    "answer": 0,
+    "exam": "rrb-je",
+    "optionsEn": [
+      "Tripura",
+      "Assam",
+      "Mizoram",
+      "Meghalaya"
+    ],
+    "optionsHi": [
+      "त्रिपुरा",
+      "असम",
+      "मिजोरम",
+      "मेघालय"
+    ],
+    "questionEn": "Which of the following states is also known as the 'Molassis basin', which is made up of soft unconsolidated deposits?",
+    "questionHi": "निम्नलिखित में से कौन-सा राज्य 'मोलैसिस बेसिन' के रूप में भी जाना जाता है, जो मृदु असमेकित निक्षेपों से बना है?",
+    "shift": "16 Dec 2024 Shift 2",
+    "solutionEn": "Tripura is known as the Molassis basin because it is made up of soft, unconsolidated deposits.",
+    "solutionHi": "त्रिपुरा को मोलैसिस बेसिन कहा जाता है क्योंकि यह मृदु, असमेकित निक्षेपों से बना है।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.yourmocktest.com/pyq/rrb-je/rrb-je-cbt-i-2024-16-dec-2024-shift-2-official-paper-previous-year-paper",
+    "subject": "General Awareness",
+    "topic": "Geography",
+    "year": 2024
+  },
+  {
+    "answer": 1,
+    "exam": "rrb-je",
+    "optionsEn": [
+      "195",
+      "201",
+      "193",
+      "205"
+    ],
+    "optionsHi": [
+      "195",
+      "201",
+      "193",
+      "205"
+    ],
+    "questionEn": "If a 1352 m long train crosses a pole in 169 seconds, then find the time (in seconds) taken by the train to cross a 256 m long platform.",
+    "questionHi": "यदि 1352 मीटर लंबी एक ट्रेन एक खंभे को 169 सेकंड में पार करती है, तो 256 मीटर लंबे प्लेटफॉर्म को पार करने में ट्रेन द्वारा लिया गया समय (सेकंड में) ज्ञात कीजिए।",
+    "shift": "16 Dec 2024 Shift 2",
+    "solutionEn": "Speed = 1352 ÷ 169 = 8 m/s. Time to cross the platform = (1352 + 256) ÷ 8 = 1608 ÷ 8 = 201 seconds.",
+    "solutionHi": "गति = 1352 ÷ 169 = 8 मीटर/सेकंड। प्लेटफॉर्म पार करने में समय = (1352 + 256) ÷ 8 = 1608 ÷ 8 = 201 सेकंड है।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.yourmocktest.com/pyq/rrb-je/rrb-je-cbt-i-2024-16-dec-2024-shift-2-official-paper-previous-year-paper",
+    "subject": "Mathematics",
+    "topic": "Speed, Time and Distance",
+    "year": 2024
+  },
+  {
+    "answer": 1,
+    "exam": "rrb-je",
+    "optionsEn": [
+      "EHX",
+      "XEH",
+      "XHE",
+      "EXH"
+    ],
+    "optionsHi": [
+      "EHX",
+      "XEH",
+      "XHE",
+      "EXH"
+    ],
+    "questionEn": "What should come in place of the question mark (?) in the given series based on the English alphabetical order? VCF, PWZ, JQT, DKN, ?",
+    "questionHi": "अंग्रेजी वर्णमाला क्रम के आधार पर दी गई शृंखला में प्रश्न चिह्न (?) के स्थान पर क्या आना चाहिए? VCF, PWZ, JQT, DKN, ?",
+    "shift": "16 Dec 2024 Shift 2",
+    "solutionEn": "Each letter moves 6 places backward: V→P→J→D→X, C→W→Q→K→E and F→Z→T→N→H, giving XEH.",
+    "solutionHi": "प्रत्येक अक्षर 6 स्थान पीछे जाता है: V→P→J→D→X, C→W→Q→K→E और F→Z→T→N→H, जिससे XEH मिलता है।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.yourmocktest.com/pyq/rrb-je/rrb-je-cbt-i-2024-16-dec-2024-shift-2-official-paper-previous-year-paper",
+    "subject": "General Intelligence & Reasoning",
+    "topic": "Alphabet Series",
+    "year": 2024
+  },
+  {
+    "answer": 0,
+    "exam": "rrb-je",
+    "optionsEn": [
+      "Islamabad, Pakistan",
+      "Dhaka, Bangladesh",
+      "Sanghai, China",
+      "New Delhi, India"
+    ],
+    "optionsHi": [
+      "इस्लामाबाद, पाकिस्तान",
+      "ढाका, बांग्लादेश",
+      "शंघाई, चीन",
+      "नई दिल्ली, भारत"
+    ],
+    "questionEn": "What was the venue of the 23rd meeting of the Shanghai Cooperation Organisation (SCO) in 2024?",
+    "questionHi": "2024 में शंघाई सहयोग संगठन (SCO) की 23वीं बैठक का आयोजन स्थल क्या था?",
+    "shift": "16 Dec 2024 Shift 2",
+    "solutionEn": "The 23rd SCO Council of Heads of Government meeting in October 2024 was held in Islamabad, Pakistan.",
+    "solutionHi": "अक्टूबर 2024 में SCO की 23वीं शासनाध्यक्षों की परिषद की बैठक इस्लामाबाद, पाकिस्तान में हुई थी।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.yourmocktest.com/pyq/rrb-je/rrb-je-cbt-i-2024-16-dec-2024-shift-2-official-paper-previous-year-paper",
+    "subject": "General Awareness",
+    "topic": "Current Affairs",
+    "year": 2024
+  },
+  {
+    "answer": 1,
+    "exam": "rrb-je",
+    "optionsEn": [
+      "48",
+      "45",
+      "50",
+      "41"
+    ],
+    "optionsHi": [
+      "48",
+      "45",
+      "50",
+      "41"
+    ],
+    "questionEn": "A man sold an article for ₹390 by first giving a d% discount on its marked price, and then another discount having the same nominal value (in ₹). If the marked price of the article is ₹3900, then what is the value of d?",
+    "questionHi": "एक आदमी एक वस्तु को ₹390 में बेचता है, वह पहले उसके अंकित मूल्य पर d% छूट देता है, और फिर एक और छूट देता है जिसका वही नाममात्र मूल्य (₹ में) था। यदि वस्तु का अंकित मूल्य ₹3900 है, तो d का मान क्या है?",
+    "shift": "16 Dec 2024 Shift 2",
+    "solutionEn": "Each discount is 3900 × d/100 = 39d rupees. Two such discounts total 3900 − 390 = 3510, so 78d = 3510 and d = 45.",
+    "solutionHi": "प्रत्येक छूट 3900 × d/100 = 39d रुपये है। दो छूटों का कुल 3900 − 390 = 3510 है, इसलिए 78d = 3510 और d = 45 है।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.yourmocktest.com/pyq/rrb-je/rrb-je-cbt-i-2024-16-dec-2024-shift-2-official-paper-previous-year-paper",
+    "subject": "Mathematics",
+    "topic": "Discount",
+    "year": 2024
+  },
+  {
+    "answer": 2,
+    "exam": "rrb-je",
+    "optionsEn": [
+      "electron energy",
+      "magnetic energy",
+      "mechanical energy",
+      "nuclear energy"
+    ],
+    "optionsHi": [
+      "इलेक्ट्रॉन ऊर्जा",
+      "चुंबकीय ऊर्जा",
+      "यांत्रिक ऊर्जा",
+      "नाभिकीय ऊर्जा"
+    ],
+    "questionEn": "An electric motor converts electrical energy into:",
+    "questionHi": "एक विद्युत मोटर विद्युत ऊर्जा को किस में परिवर्तित करती है?",
+    "shift": "16 Dec 2024 Shift 2",
+    "solutionEn": "An electric motor converts electrical energy into mechanical (rotational) energy.",
+    "solutionHi": "विद्युत मोटर विद्युत ऊर्जा को यांत्रिक (घूर्णन) ऊर्जा में परिवर्तित करती है।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.yourmocktest.com/pyq/rrb-je/rrb-je-cbt-i-2024-16-dec-2024-shift-2-official-paper-previous-year-paper",
+    "subject": "General Science",
+    "topic": "Physics",
+    "year": 2024
+  },
+  {
+    "answer": 3,
+    "exam": "rrb-je",
+    "optionsEn": [
+      "19",
+      "15",
+      "18",
+      "17"
+    ],
+    "optionsHi": [
+      "19",
+      "15",
+      "18",
+      "17"
+    ],
+    "questionEn": "If 'A' stands for '÷', 'B' stands for '×', 'C' stands for '+' and 'D' stands for '−', then what will come in place of the question mark (?) in the following equation? 13 D 32 C 36 B 49 A 49 = ?",
+    "questionHi": "निम्नलिखित समीकरण में यदि 'A' का अर्थ '÷' है, 'B' का अर्थ '×' है, 'C' का अर्थ '+' है और 'D' का अर्थ '−' है, तो प्रश्नवाचक चिह्न (?) के स्थान पर क्या आएगा? 13 D 32 C 36 B 49 A 49 = ?",
+    "shift": "16 Dec 2024 Shift 2",
+    "solutionEn": "Substituting the signs: 13 − 32 + 36 × 49 ÷ 49 = 13 − 32 + 36 = 17.",
+    "solutionHi": "चिह्न बदलने पर: 13 − 32 + 36 × 49 ÷ 49 = 13 − 32 + 36 = 17 है।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.yourmocktest.com/pyq/rrb-je/rrb-je-cbt-i-2024-16-dec-2024-shift-2-official-paper-previous-year-paper",
+    "subject": "General Intelligence & Reasoning",
+    "topic": "Mathematical Operations",
+    "year": 2024
+  },
+  {
+    "answer": 2,
+    "exam": "rrb-je",
+    "optionsEn": [
+      "It promotes plant growth.",
+      "It leads to increased water pollution.",
+      "It protects us from harmful radiation.",
+      "It increases soil fertility."
+    ],
+    "optionsHi": [
+      "यह पौधों की वृद्धि को बढ़ावा देता है।",
+      "इससे जल प्रदूषण बढ़ता है।",
+      "यह हमें हानिकारक विकिरण से बचाता है।",
+      "यह मृदा उर्वरता बढ़ाता है।"
+    ],
+    "questionEn": "Why is the depletion of the ozone layer a concern for humans?",
+    "questionHi": "ओजोन परत का क्षरण मनुष्यों के लिए चिंता का विषय क्यों है?",
+    "shift": "16 Dec 2024 Shift 2",
+    "solutionEn": "The ozone layer absorbs harmful ultraviolet radiation from the Sun; its depletion lets more UV radiation reach the Earth.",
+    "solutionHi": "ओजोन परत सूर्य से आने वाले हानिकारक पराबैंगनी विकिरण को सोखती है; इसके क्षरण से अधिक UV विकिरण पृथ्वी तक पहुँचता है।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.yourmocktest.com/pyq/rrb-je/rrb-je-cbt-i-2024-16-dec-2024-shift-2-official-paper-previous-year-paper",
+    "subject": "General Science",
+    "topic": "Environment",
+    "year": 2024
+  },
+  {
+    "answer": 2,
+    "exam": "rrb-group-d",
+    "optionsEn": [
+      "x² + x + 6 = 0",
+      "x² – x – 6 = 0",
+      "x² + x – 6 = 0",
+      "x² – x + 6 = 0"
+    ],
+    "optionsHi": [
+      "x² + x + 6 = 0",
+      "x² – x – 6 = 0",
+      "x² + x – 6 = 0",
+      "x² – x + 6 = 0"
+    ],
+    "questionEn": "If 2 and –3 are the roots of a quadratic equation, then the quadratic equation is:",
+    "questionHi": "यदि 2 और -3 एक द्विघात समीकरण के मूल हैं, तो द्विघात समीकरण है:",
+    "shift": "29 Sep 2022 Shift 1",
+    "solutionEn": "Sum of roots = 2 + (−3) = −1 and product = 2 × (−3) = −6, so the equation is x² − (−1)x + (−6) = x² + x − 6 = 0.",
+    "solutionHi": "मूलों का योग = 2 + (−3) = −1 और गुणनफल = 2 × (−3) = −6 है, इसलिए समीकरण x² − (−1)x + (−6) = x² + x − 6 = 0 है।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.yourmocktest.com/pyq/rpf-constable/rrb-group-d-previous-year-paper-held-on-29-sept-2022-shift-1",
+    "subject": "Mathematics",
+    "topic": "Algebra - Quadratic Equations",
+    "year": 2022
+  },
+  {
+    "answer": 0,
+    "exam": "rrb-group-d",
+    "optionsEn": [
+      "go",
+      "bimb",
+      "ba",
+      "la"
+    ],
+    "optionsHi": [
+      "go",
+      "bimb",
+      "ba",
+      "la"
+    ],
+    "questionEn": "In a certain code language, 'Peaches were sweet' is written as 'go la ba'. 'Sour grapes and sweet apples' is written as 'bimb ko da go sa'. Which of the following codes represents the word 'Sweet'?",
+    "questionHi": "किसी कूट भाषा में, 'Peaches were sweet' को 'go la ba' के रूप में लिखा जाता है। 'Sour grapes and sweet apples' को 'bimb ko da go sa' के रूप में लिखा जाता है। निम्नलिखित में से कौन सा कूट 'Sweet' शब्द को दर्शाता है?",
+    "shift": "29 Sep 2022 Shift 1",
+    "solutionEn": "'Sweet' is the only word common to both sentences, and 'go' is the only code common to both, so 'Sweet' is coded as 'go'.",
+    "solutionHi": "'Sweet' दोनों वाक्यों में आने वाला एकमात्र सामान्य शब्द है, और 'go' दोनों में आने वाला एकमात्र सामान्य कूट है, इसलिए 'Sweet' का कूट 'go' है।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.yourmocktest.com/pyq/rpf-constable/rrb-group-d-previous-year-paper-held-on-29-sept-2022-shift-1",
+    "subject": "General Intelligence & Reasoning",
+    "topic": "Coding-Decoding",
+    "year": 2022
+  },
+  {
+    "answer": 2,
+    "exam": "rrb-group-d",
+    "optionsEn": [
+      "6.7 cm",
+      "7.5 cm",
+      "6.4 cm",
+      "7.2 cm"
+    ],
+    "optionsHi": [
+      "6.7 सेमी",
+      "7.5 सेमी",
+      "6.4 सेमी",
+      "7.2 सेमी"
+    ],
+    "questionEn": "The length of a rectangle is 20 cm and its breadth is 8 cm. When the length is increased to 25 cm, what will be the breadth of this rectangle if its area remains the same as before?",
+    "questionHi": "एक आयत की लंबाई 20 cm है और इसकी चौड़ाई 8 cm है। जब लंबाई बढ़ाकर 25 cm कर दी जाती है, तो इस आयत की चौड़ाई क्या होगी यदि इसका क्षेत्रफल पहले के समान रहता है?",
+    "shift": "29 Sep 2022 Shift 1",
+    "solutionEn": "Area = 20 × 8 = 160 cm². New breadth = 160 ÷ 25 = 6.4 cm.",
+    "solutionHi": "क्षेत्रफल = 20 × 8 = 160 वर्ग सेमी है। नई चौड़ाई = 160 ÷ 25 = 6.4 सेमी है।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.yourmocktest.com/pyq/rpf-constable/rrb-group-d-previous-year-paper-held-on-29-sept-2022-shift-1",
+    "subject": "Mathematics",
+    "topic": "Mensuration",
+    "year": 2022
+  },
+  {
+    "answer": 0,
+    "exam": "rrb-group-d",
+    "optionsEn": [
+      "1784",
+      "1782",
+      "1780",
+      "1788"
+    ],
+    "optionsHi": [
+      "1784",
+      "1782",
+      "1780",
+      "1788"
+    ],
+    "questionEn": "When was the Asiatic Society formed by Sir William Jones at Calcutta?",
+    "questionHi": "सर विलियम जोंस ने कलकत्ता में एशियाटिक सोसाइटी की स्थापना कब की थी?",
+    "shift": "29 Sep 2022 Shift 1",
+    "solutionEn": "Sir William Jones founded the Asiatic Society in Calcutta in 1784.",
+    "solutionHi": "सर विलियम जोंस ने 1784 में कलकत्ता में एशियाटिक सोसाइटी की स्थापना की थी।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.yourmocktest.com/pyq/rpf-constable/rrb-group-d-previous-year-paper-held-on-29-sept-2022-shift-1",
+    "subject": "General Awareness",
+    "topic": "History",
+    "year": 2022
+  },
+  {
+    "answer": 2,
+    "exam": "rrb-group-d",
+    "optionsEn": [
+      "15,543",
+      "15,534",
+      "15,435",
+      "15,345"
+    ],
+    "optionsHi": [
+      "15,543",
+      "15,534",
+      "15,435",
+      "15,345"
+    ],
+    "questionEn": "What annual equal payment (in ₹) will discharge a debt of ₹28,700 due in 2 years at 5% p.a., interest compounded annually?",
+    "questionHi": "वार्षिक रूप से संयोजित 5% वार्षिक ब्याज दर पर, 2 वर्षों में ₹28,700 के ऋण को चुकाने के लिए प्रति वर्ष समान किस्त (₹ में) कितनी होगी?",
+    "shift": "29 Sep 2022 Shift 1",
+    "solutionEn": "At 5%, the principal-to-instalment ratio over 2 years is 820 : 441, so 820 units = ₹28,700 gives 1 unit = ₹35 and the instalment = 441 × 35 = ₹15,435.",
+    "solutionHi": "5% पर 2 वर्षों में मूलधन-किस्त अनुपात 820 : 441 है, इसलिए 820 इकाई = ₹28,700 से 1 इकाई = ₹35 और किस्त = 441 × 35 = ₹15,435 है।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.yourmocktest.com/pyq/rpf-constable/rrb-group-d-previous-year-paper-held-on-29-sept-2022-shift-1",
+    "subject": "Mathematics",
+    "topic": "Compound Interest",
+    "year": 2022
+  },
+  {
+    "answer": 3,
+    "exam": "rrb-group-d",
+    "optionsEn": [
+      "Indira Gandhi",
+      "Morarji Desai",
+      "Rajiv Gandhi",
+      "Jawaharlal Nehru"
+    ],
+    "optionsHi": [
+      "इंदिरा गांधी",
+      "मोरारजी देसाई",
+      "राजीव गांधी",
+      "जवाहरलाल नेहरू"
+    ],
+    "questionEn": "Who was the Prime Minister of India when the Third Five-Year Plan was made?",
+    "questionHi": "तीसरी पंचवर्षीय योजना के समय भारत के प्रधानमंत्री कौन थे?",
+    "shift": "29 Sep 2022 Shift 1",
+    "solutionEn": "The Third Five-Year Plan ran from 1961 to 1966, when Jawaharlal Nehru was Prime Minister.",
+    "solutionHi": "तीसरी पंचवर्षीय योजना 1961 से 1966 तक चली, उस समय जवाहरलाल नेहरू प्रधानमंत्री थे।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.yourmocktest.com/pyq/rpf-constable/rrb-group-d-previous-year-paper-held-on-29-sept-2022-shift-1",
+    "subject": "General Awareness",
+    "topic": "History",
+    "year": 2022
+  },
+  {
+    "answer": 0,
+    "exam": "rrb-group-d",
+    "optionsEn": [
+      "Only assumption II is implicit.",
+      "Neither assumption I nor II is implicit.",
+      "Only assumption I is implicit.",
+      "Both assumptions I and II are implicit."
+    ],
+    "optionsHi": [
+      "केवल धारणा II निहित है।",
+      "न तो धारणा I और न ही II निहित है।",
+      "केवल धारणा I निहित है।",
+      "I और II दोनों धारणाएं निहित हैं।"
+    ],
+    "questionEn": "Consider the given statement and decide which of the given assumptions is/are implicit in the statement. Statement: Eating foods which have been heated in plastic containers causes cancer, therefore it should be avoided. Assumptions: (I) Only storing food in plastic containers is not harmful for health. (II) Non-plastic containers which can be used to heat food are available.",
+    "questionHi": "दिए गए कथन पर विचार कीजिए और तय कीजिए कि दी गई धारणाओं में से कौन-सी धारणा कथन में निहित है। कथन: प्लास्टिक के बर्तन में गर्म किया हुआ खाना खाने से कैंसर होता है, इसलिए इसके सेवन से बचना चाहिए। धारणाएं: (I) केवल प्लास्टिक के बर्तन में खाना रखना सेहत के लिए हानिकारक नहीं है। (II) गैर-प्लास्टिक बर्तन जिनका उपयोग भोजन को गर्म करने के लिए किया जा सकता है, वे उपलब्ध हैं।",
+    "shift": "29 Sep 2022 Shift 1",
+    "solutionEn": "Avoiding plastic containers for heating implies non-plastic alternatives are available, so only assumption II is implicit; nothing is said about merely storing food.",
+    "solutionHi": "गर्म करने के लिए प्लास्टिक के बर्तन से बचने का अर्थ है कि गैर-प्लास्टिक विकल्प उपलब्ध हैं, इसलिए केवल धारणा II निहित है; केवल खाना रखने के बारे में कुछ नहीं कहा गया है।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.yourmocktest.com/pyq/rpf-constable/rrb-group-d-previous-year-paper-held-on-29-sept-2022-shift-1",
+    "subject": "General Intelligence & Reasoning",
+    "topic": "Statement and Assumptions",
+    "year": 2022
+  },
+  {
+    "answer": 1,
+    "exam": "rrb-group-d",
+    "optionsEn": [
+      "8",
+      "6.8",
+      "8.6",
+      "7.8"
+    ],
+    "optionsHi": [
+      "8",
+      "6.8",
+      "8.6",
+      "7.8"
+    ],
+    "questionEn": "Eduardo, Abraham and Xavier can finish a certain piece of work in 12, 10 and 15 days, respectively. All three of them started the work together. Eduardo left the work after 2 days and Abraham left just three days before the work was completed. Find the total number of days taken for the work to be completed.",
+    "questionHi": "एडुआर्डो, अब्राहम और जेवियर एक निश्चित कार्य को क्रमशः 12, 10 और 15 दिनों में पूरा कर सकते हैं। उन तीनों ने एक साथ काम शुरू किया। एडुआर्डो ने 2 दिन बाद कार्य छोड़ दिया और अब्राहम ने कार्य पूरा होने से ठीक तीन दिन पहले कार्य छोड़ दिया। कार्य पूरा होने में लगे कुल दिनों की संख्या ज्ञात कीजिए।",
+    "shift": "29 Sep 2022 Shift 1",
+    "solutionEn": "Total work = 60 units; efficiencies are 5, 6 and 4. If total days are D: 5×2 + 6×(D−3) + 4D = 60, so 10D = 68 and D = 6.8 days.",
+    "solutionHi": "कुल कार्य = 60 इकाई; कार्यक्षमताएँ 5, 6 और 4 हैं। यदि कुल दिन D हों: 5×2 + 6×(D−3) + 4D = 60, इसलिए 10D = 68 और D = 6.8 दिन है।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.yourmocktest.com/pyq/rpf-constable/rrb-group-d-previous-year-paper-held-on-29-sept-2022-shift-1",
+    "subject": "Mathematics",
+    "topic": "Time and Work",
+    "year": 2022
+  },
+  {
+    "answer": 2,
+    "exam": "ssc-cgl",
+    "optionsEn": [
+      "100",
+      "121",
+      "99",
+      "96"
+    ],
+    "optionsHi": [
+      "100",
+      "121",
+      "99",
+      "96"
+    ],
+    "questionEn": "Which of the following numbers will replace the question mark (?) in the given series? 12, 25, 49, ?, 197, 395",
+    "questionHi": "दी गई श्रेणी में प्रश्नवाचक चिह्न (?) के स्थान पर निम्नलिखित में से कौन-सी संख्या आएगी? 12, 25, 49, ?, 197, 395",
+    "shift": "11 Sep 2024 Shift 3",
+    "solutionEn": "The pattern alternates ×2+1 and ×2−1: 12×2+1=25, 25×2−1=49, 49×2+1=99, 99×2−1=197.",
+    "solutionHi": "पैटर्न बारी-बारी से ×2+1 और ×2−1 है: 12×2+1=25, 25×2−1=49, 49×2+1=99, 99×2−1=197।",
+    "source": "Official paper",
+    "sourceUrl": "https://exambharo.com/ssc-cgl/previous-year-papers/ssc-cgl-2024-tier-1-11-sep-shift-3/questions/",
+    "subject": "General Intelligence & Reasoning",
+    "topic": "Number Series",
+    "year": 2024
+  },
+  {
+    "answer": 3,
+    "exam": "ssc-cgl",
+    "optionsEn": [
+      "5229179156",
+      "5228717156",
+      "5219717166",
+      "5229718156"
+    ],
+    "optionsHi": [
+      "5229179156",
+      "5228717156",
+      "5219717166",
+      "5229718156"
+    ],
+    "questionEn": "In a certain code language, BRING is coded as '7149182' and SMILE is coded as '51291319'. What will be the code for FORGIVE?",
+    "questionHi": "एक निश्चित कूट भाषा में, BRING को '7149182' और SMILE को '51291319' के रूप में कूटबद्ध किया जाता है। FORGIVE के लिए कूट क्या होगा?",
+    "shift": "11 Sep 2024 Shift 3",
+    "solutionEn": "The code writes the letters in reverse order using their alphabet positions: FORGIVE reversed is E-V-I-G-R-O-F = 5-22-9-7-18-15-6.",
+    "solutionHi": "कूट में अक्षरों को उल्टे क्रम में उनके वर्णमाला स्थानों से लिखा जाता है: FORGIVE को उल्टा करने पर E-V-I-G-R-O-F = 5-22-9-7-18-15-6 मिलता है।",
+    "source": "Official paper",
+    "sourceUrl": "https://exambharo.com/ssc-cgl/previous-year-papers/ssc-cgl-2024-tier-1-11-sep-shift-3/questions/",
+    "subject": "General Intelligence & Reasoning",
+    "topic": "Coding-Decoding",
+    "year": 2024
+  },
+  {
+    "answer": 2,
+    "exam": "ssc-cgl",
+    "optionsEn": [
+      "21",
+      "12",
+      "2",
+      "6"
+    ],
+    "optionsHi": [
+      "21",
+      "12",
+      "2",
+      "6"
+    ],
+    "questionEn": "What will come in place of the question mark (?) in the following equation, if '+' and '−' are interchanged and '×' and '÷' are interchanged? 304 × 19 − 101 + 23 ÷ 5 = ?",
+    "questionHi": "निम्नलिखित समीकरण में प्रश्नवाचक चिह्न (?) के स्थान पर क्या आएगा, यदि '+' और '−' को परस्पर बदल दिया जाए तथा '×' और '÷' को परस्पर बदल दिया जाए? 304 × 19 − 101 + 23 ÷ 5 = ?",
+    "shift": "11 Sep 2024 Shift 3",
+    "solutionEn": "After interchanging, the equation becomes 304 ÷ 19 + 101 − 23 × 5 = 16 + 101 − 115 = 2.",
+    "solutionHi": "परस्पर बदलने पर समीकरण 304 ÷ 19 + 101 − 23 × 5 = 16 + 101 − 115 = 2 हो जाता है।",
+    "source": "Official paper",
+    "sourceUrl": "https://exambharo.com/ssc-cgl/previous-year-papers/ssc-cgl-2024-tier-1-11-sep-shift-3/questions/",
+    "subject": "General Intelligence & Reasoning",
+    "topic": "Mathematical Operations",
+    "year": 2024
+  },
+  {
+    "answer": 2,
+    "exam": "ssc-cgl",
+    "optionsEn": [
+      "48",
+      "44",
+      "36",
+      "40"
+    ],
+    "optionsHi": [
+      "48",
+      "44",
+      "36",
+      "40"
+    ],
+    "questionEn": "Naman bought few apples for ₹720 from a shop. He negotiated the price and the shopkeeper reduced it by ₹2 per apple. Due to this Naman could buy four more apples than what he had bought earlier. How many apples did he originally buy?",
+    "questionHi": "नमन ने एक दुकान से ₹720 में कुछ सेब खरीदे। उसने मोल-भाव किया और दुकानदार ने प्रति सेब ₹2 कम कर दिए। इससे नमन पहले की तुलना में चार सेब अधिक खरीद सका। उसने मूल रूप से कितने सेब खरीदे थे?",
+    "shift": "11 Sep 2024 Shift 3",
+    "solutionEn": "Let the original number of apples be x. Then 720/x − 720/(x+4) = 2, which gives x = 36.",
+    "solutionHi": "माना मूल सेबों की संख्या x थी। तब 720/x − 720/(x+4) = 2, जिसे हल करने पर x = 36 मिलता है।",
+    "source": "Official paper",
+    "sourceUrl": "https://exambharo.com/ssc-cgl/previous-year-papers/ssc-cgl-2024-tier-1-11-sep-shift-3/questions/",
+    "subject": "Quantitative Aptitude",
+    "topic": "Linear Equations",
+    "year": 2024
+  },
+  {
+    "answer": 1,
+    "exam": "ssc-cgl",
+    "optionsEn": [
+      "20",
+      "15",
+      "18",
+      "16"
+    ],
+    "optionsHi": [
+      "20",
+      "15",
+      "18",
+      "16"
+    ],
+    "questionEn": "A boat can go 54 km upstream in 6 hours. If the speed of the stream is 4.8 km/h, then how much time (in hours) will the boat take to cover a distance of 279 km downstream?",
+    "questionHi": "एक नाव धारा के प्रतिकूल 54 किमी 6 घंटे में जा सकती है। यदि धारा की गति 4.8 किमी/घंटा है, तो नाव को धारा के अनुकूल 279 किमी की दूरी तय करने में कितना समय (घंटों में) लगेगा?",
+    "shift": "11 Sep 2024 Shift 3",
+    "solutionEn": "Upstream speed = 54/6 = 9 km/h, so boat speed = 9 + 4.8 = 13.8 km/h. Downstream speed = 13.8 + 4.8 = 18.6 km/h, so time = 279/18.6 = 15 hours.",
+    "solutionHi": "प्रतिकूल गति = 54/6 = 9 किमी/घंटा, इसलिए नाव की गति = 9 + 4.8 = 13.8 किमी/घंटा। अनुकूल गति = 13.8 + 4.8 = 18.6 किमी/घंटा, इसलिए समय = 279/18.6 = 15 घंटे।",
+    "source": "Official paper",
+    "sourceUrl": "https://exambharo.com/ssc-cgl/previous-year-papers/ssc-cgl-2024-tier-1-11-sep-shift-3/questions/",
+    "subject": "Quantitative Aptitude",
+    "topic": "Boats and Streams",
+    "year": 2024
+  },
+  {
+    "answer": 1,
+    "exam": "ssc-cgl",
+    "optionsEn": [
+      "70.2",
+      "69.2",
+      "68.2",
+      "67.2"
+    ],
+    "optionsHi": [
+      "70.2",
+      "69.2",
+      "68.2",
+      "67.2"
+    ],
+    "questionEn": "A class of 30 students appeared in a test. The average score of 12 students is 62, and that of the rest is 74. What is the average score of the class?",
+    "questionHi": "30 छात्रों की एक कक्षा ने एक परीक्षा दी। 12 छात्रों का औसत अंक 62 है, और शेष छात्रों का औसत अंक 74 है। कक्षा का औसत अंक क्या है?",
+    "shift": "11 Sep 2024 Shift 3",
+    "solutionEn": "Total score = 12×62 + 18×74 = 744 + 1332 = 2076. Average = 2076/30 = 69.2.",
+    "solutionHi": "कुल अंक = 12×62 + 18×74 = 744 + 1332 = 2076। औसत = 2076/30 = 69.2।",
+    "source": "Official paper",
+    "sourceUrl": "https://exambharo.com/ssc-cgl/previous-year-papers/ssc-cgl-2024-tier-1-11-sep-shift-3/questions/",
+    "subject": "Quantitative Aptitude",
+    "topic": "Average",
+    "year": 2024
+  },
+  {
+    "answer": 0,
+    "exam": "ssc-cgl",
+    "optionsEn": [
+      "Antoine Lavoisier",
+      "Robert Boyle",
+      "Friedrich Wöhler",
+      "Johann Becher"
+    ],
+    "optionsHi": [
+      "एंटोनी लवॉज़िए",
+      "रॉबर्ट बॉयल",
+      "फ्रेडरिक वोहलर",
+      "जोहान बेचर"
+    ],
+    "questionEn": "Who developed the theory of combustion as a chemical reaction with oxygen in the 18th century, that excluded phlogiston theory?",
+    "questionHi": "18वीं शताब्दी में ऑक्सीजन के साथ रासायनिक अभिक्रिया के रूप में दहन का सिद्धांत किसने विकसित किया, जिसने फ्लॉजिस्टन सिद्धांत को खारिज कर दिया?",
+    "shift": "11 Sep 2024 Shift 3",
+    "solutionEn": "Antoine Lavoisier showed that combustion is a chemical reaction with oxygen, rejecting the phlogiston theory.",
+    "solutionHi": "एंटोनी लवॉज़िए ने दिखाया कि दहन ऑक्सीजन के साथ एक रासायनिक अभिक्रिया है, जिससे फ्लॉजिस्टन सिद्धांत खारिज हो गया।",
+    "source": "Official paper",
+    "sourceUrl": "https://exambharo.com/ssc-cgl/previous-year-papers/ssc-cgl-2024-tier-1-11-sep-shift-3/questions/",
+    "subject": "General Awareness",
+    "topic": "Science",
+    "year": 2024
+  },
+  {
+    "answer": 2,
+    "exam": "ssc-cgl",
+    "optionsEn": [
+      "inferior",
+      "collateral",
+      "supreme",
+      "trivial"
+    ],
+    "optionsHi": [
+      "निम्न",
+      "संपार्श्विक",
+      "सर्वोच्च",
+      "तुच्छ"
+    ],
+    "questionEn": "Select the most appropriate synonym of the given word. Paramount",
+    "questionHi": "दिए गए शब्द का सबसे उपयुक्त पर्यायवाची चुनिए। Paramount",
+    "shift": "11 Sep 2024 Shift 3",
+    "solutionEn": "Paramount means supreme, or of the greatest importance.",
+    "solutionHi": "Paramount का अर्थ है सर्वोच्च, अर्थात सबसे अधिक महत्त्वपूर्ण।",
+    "source": "Official paper",
+    "sourceUrl": "https://exambharo.com/ssc-cgl/previous-year-papers/ssc-cgl-2024-tier-1-11-sep-shift-3/questions/",
+    "subject": "English Comprehension",
+    "topic": "Synonyms",
+    "year": 2024
+  },
+  {
+    "answer": 2,
+    "exam": "ssc-chsl",
+    "optionsEn": [
+      "to leave the bus station",
+      "Passengers started behaving",
+      "violent when",
+      "they were asked"
+    ],
+    "optionsHi": [
+      "to leave the bus station",
+      "Passengers started behaving",
+      "violent when",
+      "they were asked"
+    ],
+    "questionEn": "The following sentence has been divided into four segments. Identify the segment that contains a grammatical error. Passengers started behaving / violent when / they were asked / to leave the bus station.",
+    "questionHi": "निम्नलिखित वाक्य को चार खंडों में विभाजित किया गया है। उस खंड की पहचान कीजिए जिसमें व्याकरणिक त्रुटि है। Passengers started behaving / violent when / they were asked / to leave the bus station.",
+    "shift": "1 Jul 2024 Shift 1",
+    "solutionEn": "'Violent' is an adjective; the verb 'behaving' needs the adverb 'violently', so 'violent when' is wrong.",
+    "solutionHi": "'Violent' विशेषण है; क्रिया 'behaving' के लिए क्रियाविशेषण 'violently' चाहिए, इसलिए 'violent when' गलत है।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.practicemock.com/blog/ssc-chsl-2024-question-paper/",
+    "subject": "English Language",
+    "topic": "Grammar",
+    "year": 2024
+  },
+  {
+    "answer": 0,
+    "exam": "ssc-chsl",
+    "optionsEn": [
+      "I will be twenty five next Sunday.",
+      "I have been twenty five next Sunday.",
+      "I should be twenty five next Sunday.",
+      "I could be twenty five next Sunday."
+    ],
+    "optionsHi": [
+      "I will be twenty five next Sunday.",
+      "I have been twenty five next Sunday.",
+      "I should be twenty five next Sunday.",
+      "I could be twenty five next Sunday."
+    ],
+    "questionEn": "Select the sentence in the future tense.",
+    "questionHi": "भविष्य काल में लिखे वाक्य का चयन कीजिए।",
+    "shift": "1 Jul 2024 Shift 1",
+    "solutionEn": "Only 'I will be twenty five next Sunday' uses 'will' to talk about the future.",
+    "solutionHi": "केवल 'I will be twenty five next Sunday' में भविष्य के लिए 'will' का प्रयोग हुआ है।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.practicemock.com/blog/ssc-chsl-2024-question-paper/",
+    "subject": "English Language",
+    "topic": "Tenses",
+    "year": 2024
+  },
+  {
+    "answer": 1,
+    "exam": "ssc-chsl",
+    "optionsEn": [
+      "passed out with",
+      "fed up with",
+      "held down with",
+      "looked down with"
+    ],
+    "optionsHi": [
+      "passed out with",
+      "fed up with",
+      "held down with",
+      "looked down with"
+    ],
+    "questionEn": "The underlined phrase in the given sentence has been used incorrectly. Select the option that can correctly replace the underlined segment. I am down with her complaints.",
+    "questionHi": "दिए गए वाक्य में रेखांकित वाक्यांश का प्रयोग गलत हुआ है। उस विकल्प का चयन कीजिए जो रेखांकित खंड को सही ढंग से बदल सके। I am down with her complaints.",
+    "shift": "1 Jul 2024 Shift 1",
+    "solutionEn": "'Fed up with' means tired of something, which correctly expresses being tired of her complaints.",
+    "solutionHi": "'Fed up with' का अर्थ है किसी चीज़ से ऊब जाना, जो उसकी शिकायतों से ऊबने को सही ढंग से व्यक्त करता है।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.practicemock.com/blog/ssc-chsl-2024-question-paper/",
+    "subject": "English Language",
+    "topic": "Phrasal Verbs",
+    "year": 2024
+  },
+  {
+    "answer": 1,
+    "exam": "ssc-chsl",
+    "optionsEn": [
+      "Sold innovatively",
+      "Sold quickly and in large numbers",
+      "Sold illegally",
+      "Sold with great difficulty"
+    ],
+    "optionsHi": [
+      "नवाचार से बेचा",
+      "जल्दी और बड़ी संख्या में बेचा",
+      "अवैध रूप से बेचा",
+      "बड़ी कठिनाई से बेचा"
+    ],
+    "questionEn": "Select the most appropriate meaning of the underlined idiom. The realtors of the new venture sold plots like hot cakes.",
+    "questionHi": "रेखांकित मुहावरे का सबसे उपयुक्त अर्थ चुनिए। The realtors of the new venture sold plots like hot cakes.",
+    "shift": "1 Jul 2024 Shift 1",
+    "solutionEn": "'Like hot cakes' means selling very quickly and in large numbers.",
+    "solutionHi": "'Like hot cakes' का अर्थ है बहुत जल्दी और बड़ी संख्या में बिकना।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.practicemock.com/blog/ssc-chsl-2024-question-paper/",
+    "subject": "English Language",
+    "topic": "Idioms",
+    "year": 2024
+  },
+  {
+    "answer": 1,
+    "exam": "ssc-chsl",
+    "optionsEn": [
+      "₹15,938",
+      "₹18,938",
+      "₹18,738",
+      "₹11,938"
+    ],
+    "optionsHi": [
+      "₹15,938",
+      "₹18,938",
+      "₹18,738",
+      "₹11,938"
+    ],
+    "questionEn": "A person borrowed some money at the rate of 8% per annum for the first two years, at the rate of 11% per annum for the next three years, and at the rate of 16% per annum for the period beyond five years. If he pays a total interest of ₹21,400 at the end of nine years, how much money did he borrow (round to the nearest unit)?",
+    "questionHi": "एक व्यक्ति ने पहले दो वर्षों के लिए 8% प्रति वर्ष, अगले तीन वर्षों के लिए 11% प्रति वर्ष, और पाँच वर्षों के बाद की अवधि के लिए 16% प्रति वर्ष की दर से कुछ धन उधार लिया। यदि वह नौ वर्षों के अंत में कुल ₹21,400 ब्याज देता है, तो उसने कितना धन उधार लिया था (निकटतम इकाई तक)?",
+    "shift": "8 Jul 2024 Shift 1",
+    "solutionEn": "Total interest % = 2×8 + 3×11 + 4×16 = 113%. Principal = 21400 × 100/113 ≈ ₹18,938.",
+    "solutionHi": "कुल ब्याज % = 2×8 + 3×11 + 4×16 = 113%। मूलधन = 21400 × 100/113 ≈ ₹18,938।",
+    "source": "Official paper",
+    "sourceUrl": "https://testbook.com/question-answer/a-person-borrowed-some-money-at-the-rate-of--66a3973778a28d86161dae9f/amp",
+    "subject": "Quantitative Aptitude",
+    "topic": "Simple Interest",
+    "year": 2024
+  },
+  {
+    "answer": 2,
+    "exam": "ssc-chsl",
+    "optionsEn": [
+      "8.20%",
+      "9.12%",
+      "8.33%",
+      "7.25%"
+    ],
+    "optionsHi": [
+      "8.20%",
+      "9.12%",
+      "8.33%",
+      "7.25%"
+    ],
+    "questionEn": "Ram invested a certain sum of money at simple interest. It amounted to (5/4) of itself in 3 years. What will be its rate per cent per annum?",
+    "questionHi": "राम ने साधारण ब्याज पर कुछ धन निवेश किया। 3 वर्षों में वह स्वयं का (5/4) गुना हो गया। प्रति वर्ष ब्याज की दर कितने प्रतिशत होगी?",
+    "shift": "8 Jul 2024 Shift 4",
+    "solutionEn": "Interest = 1/4 of the principal in 3 years, so rate = (25/3)% = 8.33% per annum.",
+    "solutionHi": "3 वर्षों में ब्याज मूलधन का 1/4 है, इसलिए दर = (25/3)% = 8.33% प्रति वर्ष।",
+    "source": "Official paper",
+    "sourceUrl": "https://testbook.com/question-answer/ram-invested-a-certain-sum-of-money-at-simple-inte--66a2c3dfa060b898d41ea079/amp",
+    "subject": "Quantitative Aptitude",
+    "topic": "Simple Interest",
+    "year": 2024
+  },
+  {
+    "answer": 2,
+    "exam": "ssc-chsl",
+    "optionsEn": [
+      "Both conclusions I and II follow",
+      "None of the conclusions follow",
+      "Only conclusion II follows",
+      "Only conclusion I follows"
+    ],
+    "optionsHi": [
+      "निष्कर्ष I और II दोनों अनुसरण करते हैं",
+      "कोई भी निष्कर्ष अनुसरण नहीं करता",
+      "केवल निष्कर्ष II अनुसरण करता है",
+      "केवल निष्कर्ष I अनुसरण करता है"
+    ],
+    "questionEn": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements. Statements: All papers are charts. Some charts are notebooks. Some notebooks are files. Conclusions: (I) Some charts are files. (II) All papers being notebooks is a possibility.",
+    "questionHi": "दिए गए कथनों और निष्कर्षों को ध्यानपूर्वक पढ़िए। मान लीजिए कि कथनों में दी गई जानकारी सत्य है, भले ही वह सामान्यतः ज्ञात तथ्यों से भिन्न प्रतीत होती हो, निर्णय कीजिए कि कौन-सा/से निष्कर्ष तार्किक रूप से कथनों का अनुसरण करता/करते है/हैं। कथन: सभी पेपर चार्ट हैं। कुछ चार्ट नोटबुक हैं। कुछ नोटबुक फाइलें हैं। निष्कर्ष: (I) कुछ चार्ट फाइलें हैं। (II) सभी पेपरों का नोटबुक होना एक संभावना है।",
+    "shift": "9 Jul 2024 Shift 1",
+    "solutionEn": "Some charts being files is only possible, not definite, so I does not follow. All papers are charts and some charts are notebooks, so all papers being notebooks is possible, so II follows.",
+    "solutionHi": "कुछ चार्टों का फाइल होना केवल संभव है, निश्चित नहीं, इसलिए I अनुसरण नहीं करता। सभी पेपर चार्ट हैं और कुछ चार्ट नोटबुक हैं, इसलिए सभी पेपरों का नोटबुक होना संभव है, अतः II अनुसरण करता है।",
+    "source": "Official paper",
+    "sourceUrl": "https://testbook.com/question-answer/read-the-given-statements-and-conclusions-carefull--66a2cf0398ef5dee7242b333",
+    "subject": "General Intelligence & Reasoning",
+    "topic": "Syllogism",
+    "year": 2024
+  },
+  {
+    "answer": 1,
+    "exam": "ssc-chsl",
+    "optionsEn": [
+      "Fundamental rights",
+      "Fundamental duties",
+      "National anthem",
+      "Legislature"
+    ],
+    "optionsHi": [
+      "मौलिक अधिकार",
+      "मौलिक कर्तव्य",
+      "राष्ट्रगान",
+      "विधायिका"
+    ],
+    "questionEn": "The 42nd amendment of the Indian Constitution added ________.",
+    "questionHi": "भारतीय संविधान के 42वें संशोधन ने ________ जोड़ा।",
+    "shift": "5 Jul 2024 Shift 1",
+    "solutionEn": "The 42nd Amendment (1976) added Fundamental Duties under Part IVA (Article 51A) of the Constitution.",
+    "solutionHi": "42वें संशोधन (1976) ने संविधान के भाग IVA (अनुच्छेद 51A) के अंतर्गत मौलिक कर्तव्य जोड़े।",
+    "source": "Official paper",
+    "sourceUrl": "https://docs.aglasem.com/view/4461c7c2-88e0-11f1-bcd5-0aa932765c8b",
+    "subject": "General Awareness",
+    "topic": "Indian Constitution",
+    "year": 2024
+  },
+  {
+    "answer": 2,
+    "exam": "ssc-gd",
+    "optionsEn": [
+      "QKES",
+      "QJFT",
+      "QJES",
+      "QJET"
+    ],
+    "optionsHi": [
+      "QKES",
+      "QJFT",
+      "QJES",
+      "QJET"
+    ],
+    "questionEn": "In a certain code language, 'LAST' is coded as 'PFWY'. What is the code for 'MEAN' in that code language?",
+    "questionHi": "एक निश्चित कूट भाषा में, 'LAST' को 'PFWY' के रूप में कूटबद्ध किया जाता है। उस कूट भाषा में 'MEAN' के लिए कूट क्या है?",
+    "shift": "23 Feb 2024 Shift 1",
+    "solutionEn": "Each letter shifts by +4, +5, +4, +5: L+4=P, A+5=F, S+4=W, T+5=Y. So M+4=Q, E+5=J, A+4=E, N+5=S, giving QJES.",
+    "solutionHi": "प्रत्येक अक्षर +4, +5, +4, +5 से बदलता है: L+4=P, A+5=F, S+4=W, T+5=Y। इसलिए M+4=Q, E+5=J, A+4=E, N+5=S, जिससे QJES मिलता है।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.yourmocktest.com/pyq/ssc-gd-constable/ssc-gd-constable-2024-official-paper-held-on-23-feb-2024-shift-1-previous-year-paper",
+    "subject": "General Intelligence & Reasoning",
+    "topic": "Coding-Decoding",
+    "year": 2024
+  },
+  {
+    "answer": 1,
+    "exam": "ssc-gd",
+    "optionsEn": [
+      "538",
+      "535",
+      "534",
+      "530"
+    ],
+    "optionsHi": [
+      "538",
+      "535",
+      "534",
+      "530"
+    ],
+    "questionEn": "In the following question, select the missing number from the given series. 451, 472, 493, 514, ?, 556",
+    "questionHi": "निम्नलिखित प्रश्न में, दी गई श्रेणी से लुप्त संख्या का चयन कीजिए। 451, 472, 493, 514, ?, 556",
+    "shift": "23 Feb 2024 Shift 1",
+    "solutionEn": "Each term increases by 21: 451+21=472, 472+21=493, 493+21=514, so the next term is 514+21=535.",
+    "solutionHi": "प्रत्येक पद 21 से बढ़ता है: 451+21=472, 472+21=493, 493+21=514, इसलिए अगला पद 514+21=535 है।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.yourmocktest.com/pyq/ssc-gd-constable/ssc-gd-constable-2024-official-paper-held-on-23-feb-2024-shift-1-previous-year-paper",
+    "subject": "General Intelligence & Reasoning",
+    "topic": "Number Series",
+    "year": 2024
+  },
+  {
+    "answer": 1,
+    "exam": "ssc-gd",
+    "optionsEn": [
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "optionsHi": [
+      "केवल निष्कर्ष II अनुसरण करता है",
+      "केवल निष्कर्ष I अनुसरण करता है",
+      "निष्कर्ष I और II दोनों अनुसरण करते हैं",
+      "न तो निष्कर्ष I और न ही II अनुसरण करता है"
+    ],
+    "questionEn": "Three Statements are given followed by two conclusions numbered I and II. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements. Statement I: All cats are mammals. Statement II: All mammals are animals. Statement III: All animals are living beings. Conclusion I: Some cats are living beings. Conclusion II: All living beings are cats.",
+    "questionHi": "तीन कथन दिए गए हैं, जिनके बाद दो निष्कर्ष I और II दिए गए हैं। कथनों को सत्य मानते हुए, भले ही वे सामान्यतः ज्ञात तथ्यों से भिन्न प्रतीत होते हों, निर्णय कीजिए कि कौन-सा/से निष्कर्ष तार्किक रूप से कथनों का अनुसरण करता/करते है/हैं। कथन I: सभी बिल्लियाँ स्तनधारी हैं। कथन II: सभी स्तनधारी जंतु हैं। कथन III: सभी जंतु सजीव प्राणी हैं। निष्कर्ष I: कुछ बिल्लियाँ सजीव प्राणी हैं। निष्कर्ष II: सभी सजीव प्राणी बिल्लियाँ हैं।",
+    "shift": "23 Feb 2024 Shift 1",
+    "solutionEn": "All cats are mammals, all mammals are animals and all animals are living beings, so some cats are living beings (I follows). The reverse, that all living beings are cats, is false.",
+    "solutionHi": "सभी बिल्लियाँ स्तनधारी हैं, सभी स्तनधारी जंतु हैं और सभी जंतु सजीव प्राणी हैं, इसलिए कुछ बिल्लियाँ सजीव प्राणी हैं (I अनुसरण करता है)। इसका उल्टा, कि सभी सजीव प्राणी बिल्लियाँ हैं, गलत है।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.yourmocktest.com/pyq/ssc-gd-constable/ssc-gd-constable-2024-official-paper-held-on-23-feb-2024-shift-1-previous-year-paper",
+    "subject": "General Intelligence & Reasoning",
+    "topic": "Syllogism",
+    "year": 2024
+  },
+  {
+    "answer": 1,
+    "exam": "ssc-gd",
+    "optionsEn": [
+      "1st October to 30th September",
+      "1st April to 31st March",
+      "1st Jan to 31st December",
+      "1st July to 30th June"
+    ],
+    "optionsHi": [
+      "1 अक्टूबर से 30 सितंबर",
+      "1 अप्रैल से 31 मार्च",
+      "1 जनवरी से 31 दिसंबर",
+      "1 जुलाई से 30 जून"
+    ],
+    "questionEn": "In India the financial/fiscal year is taken from _______.",
+    "questionHi": "भारत में वित्तीय/वित्त वर्ष _______ से लिया जाता है।",
+    "shift": "23 Feb 2024 Shift 1",
+    "solutionEn": "In India, the financial/fiscal year runs from 1st April to 31st March.",
+    "solutionHi": "भारत में वित्तीय/वित्त वर्ष 1 अप्रैल से 31 मार्च तक चलता है।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.yourmocktest.com/pyq/ssc-gd-constable/ssc-gd-constable-2024-official-paper-held-on-23-feb-2024-shift-1-previous-year-paper",
+    "subject": "General Knowledge & Awareness",
+    "topic": "Economics",
+    "year": 2024
+  },
+  {
+    "answer": 2,
+    "exam": "ssc-gd",
+    "optionsEn": [
+      "Article 60-65",
+      "Article 21-24",
+      "Article 25-28",
+      "Article 30-35"
+    ],
+    "optionsHi": [
+      "अनुच्छेद 60-65",
+      "अनुच्छेद 21-24",
+      "अनुच्छेद 25-28",
+      "अनुच्छेद 30-35"
+    ],
+    "questionEn": "Which among the following Articles of the Indian Constitution deal with 'Right to Freedom of Religion'?",
+    "questionHi": "भारतीय संविधान के निम्नलिखित अनुच्छेदों में से कौन से अनुच्छेद 'धर्म की स्वतंत्रता का अधिकार' से संबंधित हैं?",
+    "shift": "23 Feb 2024 Shift 1",
+    "solutionEn": "Articles 25-28 of the Indian Constitution deal with the Right to Freedom of Religion.",
+    "solutionHi": "भारतीय संविधान के अनुच्छेद 25-28 धर्म की स्वतंत्रता के अधिकार से संबंधित हैं।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.yourmocktest.com/pyq/ssc-gd-constable/ssc-gd-constable-2024-official-paper-held-on-23-feb-2024-shift-1-previous-year-paper",
+    "subject": "General Knowledge & Awareness",
+    "topic": "Indian Constitution",
+    "year": 2024
+  },
+  {
+    "answer": 3,
+    "exam": "ssc-gd",
+    "optionsEn": [
+      "21/2",
+      "2/63",
+      "85/7",
+      "63/2"
+    ],
+    "optionsHi": [
+      "21/2",
+      "2/63",
+      "85/7",
+      "63/2"
+    ],
+    "questionEn": "Find LCM of 9/4, 21/10, 63/20.",
+    "questionHi": "9/4, 21/10, 63/20 का LCM ज्ञात कीजिए।",
+    "shift": "23 Feb 2024 Shift 1",
+    "solutionEn": "LCM of fractions = LCM of numerators / HCF of denominators = 63/2, since LCM(9,21,63)=63 and HCF(4,10,20)=2.",
+    "solutionHi": "भिन्नों का LCM = अंशों का LCM / हरों का HCF = 63/2, क्योंकि LCM(9,21,63)=63 और HCF(4,10,20)=2 है।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.yourmocktest.com/pyq/ssc-gd-constable/ssc-gd-constable-2024-official-paper-held-on-23-feb-2024-shift-1-previous-year-paper",
+    "subject": "Elementary Mathematics",
+    "topic": "LCM",
+    "year": 2024
+  },
+  {
+    "answer": 1,
+    "exam": "ssc-gd",
+    "optionsEn": [
+      "7510",
+      "7308",
+      "7010",
+      "7101"
+    ],
+    "optionsHi": [
+      "7510",
+      "7308",
+      "7010",
+      "7101"
+    ],
+    "questionEn": "If a number R1 is 13 percent less than another number R2 and R2 is 50 percent more than 5600, then what is the value of R1?",
+    "questionHi": "यदि एक संख्या R1 दूसरी संख्या R2 से 13 प्रतिशत कम है और R2, 5600 से 50 प्रतिशत अधिक है, तो R1 का मान क्या है?",
+    "shift": "23 Feb 2024 Shift 1",
+    "solutionEn": "R2 = 5600 × 150/100 = 8400. R1 = 8400 × 87/100 = 7308.",
+    "solutionHi": "R2 = 5600 × 150/100 = 8400। R1 = 8400 × 87/100 = 7308।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.yourmocktest.com/pyq/ssc-gd-constable/ssc-gd-constable-2024-official-paper-held-on-23-feb-2024-shift-1-previous-year-paper",
+    "subject": "Elementary Mathematics",
+    "topic": "Percentage",
+    "year": 2024
+  },
+  {
+    "answer": 3,
+    "exam": "ssc-gd",
+    "optionsEn": [
+      "petite",
+      "attractive",
+      "laborious",
+      "crude"
+    ],
+    "optionsHi": [
+      "छोटा",
+      "आकर्षक",
+      "मेहनती",
+      "अपरिष्कृत"
+    ],
+    "questionEn": "Choose the most appropriate antonym of the underlined word. Raw cut leather coats, and ruffles in all shapes and sizes provided a delicate edge.",
+    "questionHi": "रेखांकित शब्द का सबसे उपयुक्त विलोम चुनिए। Raw cut leather coats, and ruffles in all shapes and sizes provided a delicate edge.",
+    "shift": "23 Feb 2024 Shift 1",
+    "solutionEn": "'Delicate' means fine and fragile; its opposite is 'crude', meaning rough and unrefined.",
+    "solutionHi": "'Delicate' का अर्थ है नाज़ुक और भंगुर; इसका विलोम 'crude' है, जिसका अर्थ है खुरदरा और अपरिष्कृत।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.yourmocktest.com/pyq/ssc-gd-constable/ssc-gd-constable-2024-official-paper-held-on-23-feb-2024-shift-1-previous-year-paper",
+    "subject": "English Language",
+    "topic": "Antonyms",
+    "year": 2024
+  },
+  {
+    "answer": 1,
+    "exam": "ssc-mts",
+    "optionsEn": [
+      "₹1,234",
+      "₹1,232",
+      "₹1,230",
+      "₹1,236"
+    ],
+    "optionsHi": [
+      "₹1,234",
+      "₹1,232",
+      "₹1,230",
+      "₹1,236"
+    ],
+    "questionEn": "A wooden toy is in the form of a sphere with diameter 28 cm. Find the cost of polishing its surface at the rate of 50 paise per cm². (Take π = 22/7)",
+    "questionHi": "एक लकड़ी का खिलौना 28 सेमी व्यास वाले गोले के रूप में है। इसकी सतह को 50 पैसे प्रति सेमी² की दर से पॉलिश करने की लागत ज्ञात कीजिए। (π = 22/7 लीजिए)",
+    "shift": "8 Oct 2024 Shift 1",
+    "solutionEn": "Radius = 14 cm. Surface area = 4 × (22/7) × 14 × 14 = 2,464 cm². Cost = 2,464 × ₹0.50 = ₹1,232.",
+    "solutionHi": "त्रिज्या = 14 सेमी। पृष्ठीय क्षेत्रफल = 4 × (22/7) × 14 × 14 = 2,464 सेमी²। लागत = 2,464 × ₹0.50 = ₹1,232।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.bookofexams.in/pyp/ssc-mts/ssc-mts-2024-question-paper-8-october-shift-1/",
+    "subject": "Numerical & Mathematical Ability",
+    "topic": "Mensuration",
+    "year": 2024
+  },
+  {
+    "answer": 2,
+    "exam": "ssc-mts",
+    "optionsEn": [
+      "400",
+      "320",
+      "360",
+      "300"
+    ],
+    "optionsHi": [
+      "400",
+      "320",
+      "360",
+      "300"
+    ],
+    "questionEn": "Find the simple interest (in ₹) on ₹3000 as a sum borrowed at 3% per year rate of interest for 4 years.",
+    "questionHi": "₹3000 की राशि पर 3% प्रति वर्ष की दर से 4 वर्षों का साधारण ब्याज (₹ में) ज्ञात कीजिए।",
+    "shift": "8 Oct 2024 Shift 1",
+    "solutionEn": "Simple interest = 3000 × 3 × 4 ÷ 100 = ₹360.",
+    "solutionHi": "साधारण ब्याज = 3000 × 3 × 4 ÷ 100 = ₹360।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.bookofexams.in/pyp/ssc-mts/ssc-mts-2024-question-paper-8-october-shift-1/",
+    "subject": "Numerical & Mathematical Ability",
+    "topic": "Simple Interest",
+    "year": 2024
+  },
+  {
+    "answer": 2,
+    "exam": "ssc-mts",
+    "optionsEn": [
+      "142",
+      "140",
+      "138",
+      "136"
+    ],
+    "optionsHi": [
+      "142",
+      "140",
+      "138",
+      "136"
+    ],
+    "questionEn": "What should come in place of the question mark (?) in the given series? 7, 12, 16, 30, 34, 66, 70, ?",
+    "questionHi": "दी गई श्रेणी में प्रश्नवाचक चिह्न (?) के स्थान पर क्या आना चाहिए? 7, 12, 16, 30, 34, 66, 70, ?",
+    "shift": "8 Oct 2024 Shift 1",
+    "solutionEn": "The steps alternate ×2−2 and +4: 7×2−2=12, 12+4=16, 16×2−2=30, 30+4=34, 34×2−2=66, 66+4=70, so the next term is 70×2−2=138.",
+    "solutionHi": "चरण बारी-बारी से ×2−2 और +4 हैं: 7×2−2=12, 12+4=16, 16×2−2=30, 30+4=34, 34×2−2=66, 66+4=70, इसलिए अगला पद 70×2−2=138 है।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.bookofexams.in/pyp/ssc-mts/ssc-mts-2024-question-paper-8-october-shift-1/",
+    "subject": "Reasoning Ability & Problem Solving",
+    "topic": "Number Series",
+    "year": 2024
+  },
+  {
+    "answer": 2,
+    "exam": "ssc-mts",
+    "optionsEn": [
+      "485",
+      "515",
+      "455",
+      "545"
+    ],
+    "optionsHi": [
+      "485",
+      "515",
+      "455",
+      "545"
+    ],
+    "questionEn": "What will come in place of '?' in the following equation, if '×' and '÷' are interchanged and '–' and '+' are interchanged? 23 ÷ 18 + 150 × 50 – 44 = ?",
+    "questionHi": "निम्नलिखित समीकरण में '?' के स्थान पर क्या आएगा, यदि '×' और '÷' को परस्पर बदल दिया जाए तथा '–' और '+' को परस्पर बदल दिया जाए? 23 ÷ 18 + 150 × 50 – 44 = ?",
+    "shift": "8 Oct 2024 Shift 1",
+    "solutionEn": "After the swaps: 23 × 18 − 150 ÷ 50 + 44 = 414 − 3 + 44 = 455.",
+    "solutionHi": "परस्पर बदलने पर: 23 × 18 − 150 ÷ 50 + 44 = 414 − 3 + 44 = 455।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.bookofexams.in/pyp/ssc-mts/ssc-mts-2024-question-paper-8-october-shift-1/",
+    "subject": "Reasoning Ability & Problem Solving",
+    "topic": "Mathematical Operations",
+    "year": 2024
+  },
+  {
+    "answer": 1,
+    "exam": "ssc-mts",
+    "optionsEn": [
+      "Precipitation",
+      "Evaporation",
+      "Condensation",
+      "Melting"
+    ],
+    "optionsHi": [
+      "वर्षण",
+      "वाष्पीकरण",
+      "संघनन",
+      "गलन"
+    ],
+    "questionEn": "The liquid water present in oceans, lakes and rivers gets converted to the gaseous form in the presence of sunlight in the water cycle. This step is called:",
+    "questionHi": "जल चक्र में सूर्य के प्रकाश की उपस्थिति में महासागरों, झीलों और नदियों में मौजूद तरल जल गैसीय रूप में परिवर्तित हो जाता है। इस चरण को कहा जाता है:",
+    "shift": "8 Oct 2024 Shift 1",
+    "solutionEn": "Evaporation turns liquid water into water vapour using the sun's heat.",
+    "solutionHi": "वाष्पीकरण में सूर्य की गर्मी से तरल जल जलवाष्प में बदल जाता है।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.bookofexams.in/pyp/ssc-mts/ssc-mts-2024-question-paper-8-october-shift-1/",
+    "subject": "General Awareness",
+    "topic": "Science",
+    "year": 2024
+  },
+  {
+    "answer": 3,
+    "exam": "ssc-mts",
+    "optionsEn": [
+      "Subhash Chandra Bose",
+      "Chandrashekhar Azad",
+      "Bhagat Singh",
+      "Mahatma Gandhi"
+    ],
+    "optionsHi": [
+      "सुभाष चंद्र बोस",
+      "चंद्रशेखर आज़ाद",
+      "भगत सिंह",
+      "महात्मा गांधी"
+    ],
+    "questionEn": "Swachh Bharat Mission was launched on the birth anniversary of which of the following freedom fighters?",
+    "questionHi": "स्वच्छ भारत मिशन निम्नलिखित में से किस स्वतंत्रता सेनानी की जयंती पर शुरू किया गया था?",
+    "shift": "8 Oct 2024 Shift 1",
+    "solutionEn": "Swachh Bharat Mission was launched on 2 October 2014, Mahatma Gandhi's birth anniversary.",
+    "solutionHi": "स्वच्छ भारत मिशन 2 अक्टूबर 2014 को महात्मा गांधी की जयंती पर शुरू किया गया था।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.bookofexams.in/pyp/ssc-mts/ssc-mts-2024-question-paper-8-october-shift-1/",
+    "subject": "General Awareness",
+    "topic": "Government Schemes",
+    "year": 2024
+  },
+  {
+    "answer": 3,
+    "exam": "ssc-mts",
+    "optionsEn": [
+      "Swelling",
+      "Hanging",
+      "Weeping",
+      "Contracting"
+    ],
+    "optionsHi": [
+      "सूजन",
+      "लटकना",
+      "रोना",
+      "सिकुड़ना"
+    ],
+    "questionEn": "Select the most appropriate ANTONYM of the given word. Bulging",
+    "questionHi": "दिए गए शब्द का सबसे उपयुक्त विलोम चुनिए। Bulging",
+    "shift": "8 Oct 2024 Shift 1",
+    "solutionEn": "Bulging means swelling outward; the opposite is contracting.",
+    "solutionHi": "Bulging का अर्थ है बाहर की ओर फूलना; इसका विलोम है सिकुड़ना (contracting)।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.bookofexams.in/pyp/ssc-mts/ssc-mts-2024-question-paper-8-october-shift-1/",
+    "subject": "English Language",
+    "topic": "Antonyms",
+    "year": 2024
+  },
+  {
+    "answer": 3,
+    "exam": "ssc-mts",
+    "optionsEn": [
+      "Disperse",
+      "Boil",
+      "Divide",
+      "Mix"
+    ],
+    "optionsHi": [
+      "बिखेरना",
+      "उबालना",
+      "विभाजित करना",
+      "मिलाना"
+    ],
+    "questionEn": "Select the most appropriate synonym of the given word. Blend",
+    "questionHi": "दिए गए शब्द का सबसे उपयुक्त पर्यायवाची चुनिए। Blend",
+    "shift": "8 Oct 2024 Shift 1",
+    "solutionEn": "Blend means to mix things together.",
+    "solutionHi": "Blend का अर्थ है चीज़ों को एक साथ मिलाना।",
+    "source": "Official paper",
+    "sourceUrl": "https://www.bookofexams.in/pyp/ssc-mts/ssc-mts-2024-question-paper-8-october-shift-1/",
+    "subject": "English Language",
+    "topic": "Synonyms",
+    "year": 2024
+  }
+]

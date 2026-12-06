@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="MockMantra owl mascot">
+  <!-- Cute owl mascot: navy body, gold belly, big eyes -->
+  <circle cx="60" cy="60" r="58" fill="#1e2a4a"/>
+  <circle cx="60" cy="60" r="58" fill="none" stroke="#f5b301" stroke-width="3"/>
+  <!-- Ear tufts -->
+  <path d="M28 42 L22 18 L44 30 Z" fill="#1e2a4a" stroke="#f5b301" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M92 42 L98 18 L76 30 Z" fill="#1e2a4a" stroke="#f5b301" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Body -->
+  <ellipse cx="60" cy="66" rx="36" ry="34" fill="#1e2a4a"/>
+  <!-- Belly -->
+  <ellipse cx="60" cy="78" rx="22" ry="18" fill="#f5b301" opacity="0.92"/>
+  <path d="M46 74 q4 4 8 0 M58 78 q4 4 8 0 M50 84 q4 4 8 0" stroke="#1e2a4a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+  <!-- Wings -->
+  <ellipse cx="26" cy="68" rx="8" ry="16" fill="#16233f" transform="rotate(12 26 68)"/>
+  <ellipse cx="94" cy="68" rx="8" ry="16" fill="#16233f" transform="rotate(-12 94 68)"/>
+  <!-- Eyes -->
+  <circle cx="45" cy="52" r="13" fill="#ffffff"/>
+  <circle cx="75" cy="52" r="13" fill="#ffffff"/>
+  <circle cx="46" cy="53" r="6" fill="#16233f"/>
+  <circle cx="74" cy="53" r="6" fill="#16233f"/>
+  <circle cx="48" cy="51" r="2" fill="#ffffff"/>
+  <circle cx="76" cy="51" r="2" fill="#ffffff"/>
+  <!-- Beak -->
+  <path d="M54 62 L66 62 L60 71 Z" fill="#f5b301" stroke="#d99a00" stroke-width="1" stroke-linejoin="round"/>
+  <!-- Feet -->
+  <path d="M48 99 l-3 5 M52 99 l0 5 M56 99 l3 5" stroke="#f5b301" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M64 99 l-3 5 M68 99 l0 5 M72 99 l3 5" stroke="#f5b301" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- Graduation cap -->
+  <path d="M60 8 L92 22 L60 36 L28 22 Z" fill="#f5b301"/>
+  <path d="M44 30 v10 q16 10 32 0 v-10 L60 36 Z" fill="#d99a00"/>
+  <line x1="92" y1="22" x2="92" y2="42" stroke="#f5b301" stroke-width="2"/>
+  <circle cx="92" cy="45" r="3.5" fill="#f5b301"/>
+</svg>

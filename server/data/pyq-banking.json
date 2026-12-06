@@ -1,0 +1,1042 @@
+[
+  {
+    "exam": "ibps-po",
+    "year": 2026,
+    "shift": "Main Examination 04 Oct 2026",
+    "source": "Official paper",
+    "sourceUrl": "https://ibps.in/wp-content/uploads/IBPS-MAIN-PO-MT-XV-IH-Eng-2026.pdf",
+    "subject": "Reasoning Ability",
+    "topic": "Odd One Out",
+    "questionEn": "In the following question, four of the words are alike in some way, while one is different. Find the one which is different.",
+    "questionHi": "निम्नलिखित प्रश्न में चार शब्द किसी प्रकार से एक समान हैं, जबकि एक भिन्न है। वह भिन्न शब्द ज्ञात कीजिए।",
+    "optionsEn": [
+      "black",
+      "red",
+      "green",
+      "paint"
+    ],
+    "optionsHi": [
+      "काला",
+      "लाल",
+      "हरा",
+      "पेंट"
+    ],
+    "answer": 3,
+    "solutionEn": "Black, red, green and yellow are all names of colours, while paint is not the name of a colour.",
+    "solutionHi": "काला, लाल, हरा और पीला सभी रंगों के नाम हैं, जबकि पेंट किसी रंग का नाम नहीं है।"
+  },
+  {
+    "exam": "ibps-po",
+    "year": 2026,
+    "shift": "Main Examination 04 Oct 2026",
+    "source": "Official paper",
+    "sourceUrl": "https://ibps.in/wp-content/uploads/IBPS-MAIN-PO-MT-XV-IH-Eng-2026.pdf",
+    "subject": "Reasoning Ability",
+    "topic": "Analogy",
+    "questionEn": "Foot : man :: hoof : ?",
+    "questionHi": "पैर : मनुष्य :: खुर : ?",
+    "optionsEn": [
+      "leg",
+      "dog",
+      "horse",
+      "boy"
+    ],
+    "optionsHi": [
+      "टाँग",
+      "कुत्ता",
+      "घोड़ा",
+      "लड़का"
+    ],
+    "answer": 2,
+    "solutionEn": "Just as a man walks on his foot, a horse walks on its hoof.",
+    "solutionHi": "जैसे मनुष्य अपने पैर से चलता है, वैसे ही घोड़ा अपने खुर से चलता है।"
+  },
+  {
+    "exam": "ibps-po",
+    "year": 2026,
+    "shift": "Main Examination 04 Oct 2026",
+    "source": "Official paper",
+    "sourceUrl": "https://ibps.in/wp-content/uploads/IBPS-MAIN-PO-MT-XV-IH-Eng-2026.pdf",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism",
+    "questionEn": "Statements: All machines are windows. All windows are clouds. Conclusions: I. All machines are clouds. II. All clouds are machines. Which conclusion(s) follow?",
+    "questionHi": "कथन: सभी मशीनें खिड़कियाँ हैं। सभी खिड़कियाँ बादल हैं। निष्कर्ष: I. सभी मशीनें बादल हैं। II. सभी बादल मशीनें हैं। कौन-सा/से निष्कर्ष अनुसरण करता/करते है/हैं?",
+    "optionsEn": [
+      "None follows",
+      "Only I follows",
+      "Both I and II follow",
+      "Only II follows"
+    ],
+    "optionsHi": [
+      "कोई अनुसरण नहीं करता",
+      "केवल I अनुसरण करता है",
+      "I और II दोनों अनुसरण करते हैं",
+      "केवल II अनुसरण करता है"
+    ],
+    "answer": 1,
+    "solutionEn": "Since all machines are windows and all windows are clouds, all machines must be clouds. But the statements do not say that all clouds are machines, so conclusion II does not follow.",
+    "solutionHi": "चूँकि सभी मशीनें खिड़कियाँ हैं और सभी खिड़कियाँ बादल हैं, इसलिए सभी मशीनें बादल अवश्य हैं। लेकिन कथनों से यह नहीं निकलता कि सभी बादल मशीनें हैं, इसलिए निष्कर्ष II अनुसरण नहीं करता।"
+  },
+  {
+    "exam": "ibps-po",
+    "year": 2026,
+    "shift": "Main Examination 04 Oct 2026",
+    "source": "Official paper",
+    "sourceUrl": "https://ibps.in/wp-content/uploads/IBPS-MAIN-PO-MT-XV-IH-Eng-2026.pdf",
+    "subject": "Quantitative Aptitude",
+    "topic": "Unitary Method",
+    "questionEn": "At 10 paise each, how many paise will 6 lemons cost?",
+    "questionHi": "10 पैसे प्रति नींबू की दर से 6 नींबुओं की कीमत कितने पैसे होगी?",
+    "optionsEn": [
+      "6",
+      "10",
+      "60",
+      "610"
+    ],
+    "optionsHi": [
+      "6",
+      "10",
+      "60",
+      "610"
+    ],
+    "answer": 2,
+    "solutionEn": "6 lemons at 10 paise each cost 6 × 10 = 60 paise.",
+    "solutionHi": "10 पैसे प्रति नींबू की दर से 6 नींबुओं की कीमत 6 × 10 = 60 पैसे होगी।"
+  },
+  {
+    "exam": "ibps-po",
+    "year": 2026,
+    "shift": "Main Examination 04 Oct 2026",
+    "source": "Official paper",
+    "sourceUrl": "https://ibps.in/wp-content/uploads/IBPS-MAIN-PO-MT-XV-IH-Eng-2026.pdf",
+    "subject": "Quantitative Aptitude",
+    "topic": "Profit and Loss",
+    "questionEn": "If the profit made by selling a pen for Rs. 10 is as much as its cost, what is the cost price of the pen?",
+    "questionHi": "यदि एक पेन को 10 रुपये में बेचने पर होने वाला लाभ उसके लागत मूल्य के बराबर है, तो पेन का लागत मूल्य क्या है?",
+    "optionsEn": [
+      "Rs. 3",
+      "Rs. 5",
+      "Rs. 10",
+      "Rs. 20"
+    ],
+    "optionsHi": [
+      "3 रुपये",
+      "5 रुपये",
+      "10 रुपये",
+      "20 रुपये"
+    ],
+    "answer": 1,
+    "solutionEn": "Let the cost price be x. Profit equals cost price, so selling price = x + x = 2x = Rs. 10, giving x = Rs. 5.",
+    "solutionHi": "माना लागत मूल्य x है। लाभ लागत मूल्य के बराबर है, इसलिए विक्रय मूल्य = x + x = 2x = 10 रुपये, अतः x = 5 रुपये।"
+  },
+  {
+    "exam": "ibps-po",
+    "year": 2026,
+    "shift": "Main Examination 04 Oct 2026",
+    "source": "Official paper",
+    "sourceUrl": "https://ibps.in/wp-content/uploads/IBPS-MAIN-PO-MT-XV-IH-Eng-2026.pdf",
+    "subject": "English Language",
+    "topic": "Fill in the Blank",
+    "questionEn": "He quickly glanced ____ the book to find what it said about the Indian economy.",
+    "questionHi": "भारतीय अर्थव्यवस्था के बारे में क्या लिखा है, यह जानने के लिए उसने किताब पर जल्दी से ____ नज़र डाली।",
+    "optionsEn": [
+      "at",
+      "through",
+      "in",
+      "to"
+    ],
+    "optionsHi": [
+      "at (पर)",
+      "through (पूरी तरह)",
+      "in (में)",
+      "to (की ओर)"
+    ],
+    "answer": 1,
+    "solutionEn": "'Glance through' means to read something quickly, which fits the sentence.",
+    "solutionHi": "'Glance through' का अर्थ है किसी चीज़ को जल्दी से पढ़ना, जो इस वाक्य में उपयुक्त है।"
+  },
+  {
+    "exam": "ibps-po",
+    "year": 2026,
+    "shift": "Main Examination 04 Oct 2026",
+    "source": "Official paper",
+    "sourceUrl": "https://ibps.in/wp-content/uploads/IBPS-MAIN-PO-MT-XV-IH-Eng-2026.pdf",
+    "subject": "English Language",
+    "topic": "Synonyms",
+    "questionEn": "Select the word nearest in meaning to the word given in capitals: LETHAL",
+    "questionHi": "बड़े अक्षरों में दिए गए शब्द के निकटतम अर्थ वाला शब्द चुनिए: LETHAL",
+    "optionsEn": [
+      "light",
+      "dangerous",
+      "deadly",
+      "cruel"
+    ],
+    "optionsHi": [
+      "light (हल्का)",
+      "dangerous (खतरनाक)",
+      "deadly (घातक)",
+      "cruel (क्रूर)"
+    ],
+    "answer": 2,
+    "solutionEn": "Lethal means deadly, that is, capable of causing death.",
+    "solutionHi": "Lethal का अर्थ है घातक, अर्थात् मृत्यु का कारण बनने में सक्षम।"
+  },
+  {
+    "exam": "ibps-po",
+    "year": 2026,
+    "shift": "Main Examination 04 Oct 2026",
+    "source": "Official paper",
+    "sourceUrl": "https://ibps.in/wp-content/uploads/IBPS-MAIN-PO-MT-XV-IH-Eng-2026.pdf",
+    "subject": "General Awareness",
+    "topic": "Banking Awareness",
+    "questionEn": "To combat money laundering, which financial institution introduced the 'Know Your Customer' Scheme?",
+    "questionHi": "धन शोधन (मनी लॉन्ड्रिंग) से निपटने के लिए किस वित्तीय संस्था ने 'अपने ग्राहक को जानिए' (Know Your Customer) योजना शुरू की?",
+    "optionsEn": [
+      "IDBI",
+      "RBI",
+      "NABARD",
+      "SIDBI"
+    ],
+    "optionsHi": [
+      "आईडीबीआई",
+      "आरबीआई",
+      "नाबार्ड",
+      "सिडबी"
+    ],
+    "answer": 1,
+    "solutionEn": "The Reserve Bank of India introduced the Know Your Customer norms to prevent money laundering.",
+    "solutionHi": "भारतीय रिज़र्व बैंक ने धन शोधन (मनी लॉन्ड्रिंग) को रोकने के लिए 'अपने ग्राहक को जानिए' (KYC) मानदंड लागू किए।"
+  },
+  {
+    "exam": "ibps-clerk",
+    "year": 2024,
+    "shift": "Main Examination 13 Oct 2024",
+    "source": "Official paper",
+    "sourceUrl": "https://ibps.in/wp-content/uploads/IBPS-CLERKS-XIV-IH-Eng-2024.pdf",
+    "subject": "Reasoning Ability",
+    "topic": "Analogy",
+    "questionEn": "Day : Night :: Kind : ?",
+    "questionHi": "दिन : रात :: दयालु : ?",
+    "optionsEn": [
+      "Dark",
+      "Bright",
+      "Cruel",
+      "Generous"
+    ],
+    "optionsHi": [
+      "अंधेरा",
+      "उज्ज्वल",
+      "क्रूर",
+      "उदार"
+    ],
+    "answer": 2,
+    "solutionEn": "Day is the opposite of night, just as kind is the opposite of cruel.",
+    "solutionHi": "दिन रात का विलोम है, वैसे ही दयालु का विलोम क्रूर है।"
+  },
+  {
+    "exam": "ibps-clerk",
+    "year": 2024,
+    "shift": "Main Examination 13 Oct 2024",
+    "source": "Official paper",
+    "sourceUrl": "https://ibps.in/wp-content/uploads/IBPS-CLERKS-XIV-IH-Eng-2024.pdf",
+    "subject": "Reasoning Ability",
+    "topic": "Word Formation",
+    "questionEn": "If the letters in the word TOPS can be rearranged to form a meaningful word beginning with O, the last letter of that word is your answer. If more than one such word can be formed, M is the answer and if no such word can be formed, X is the answer.",
+    "questionHi": "यदि TOPS शब्द के अक्षरों को पुनर्व्यवस्थित करके O से शुरू होने वाला एक सार्थक शब्द बनाया जा सके, तो उस शब्द का अंतिम अक्षर आपका उत्तर है। यदि एक से अधिक ऐसे शब्द बन सकते हैं, तो उत्तर M है और यदि कोई ऐसा शब्द नहीं बन सकता, तो उत्तर X है।",
+    "optionsEn": [
+      "T",
+      "P",
+      "M",
+      "S"
+    ],
+    "optionsHi": [
+      "T",
+      "P",
+      "M",
+      "S"
+    ],
+    "answer": 3,
+    "solutionEn": "The letters of TOPS can be rearranged to form the word OPTS, which begins with O and ends with S.",
+    "solutionHi": "TOPS के अक्षरों को पुनर्व्यवस्थित करके OPTS शब्द बनाया जा सकता है, जो O से शुरू होता है और S पर समाप्त होता है।"
+  },
+  {
+    "exam": "ibps-clerk",
+    "year": 2024,
+    "shift": "Main Examination 13 Oct 2024",
+    "source": "Official paper",
+    "sourceUrl": "https://ibps.in/wp-content/uploads/IBPS-CLERKS-XIV-IH-Eng-2024.pdf",
+    "subject": "Reasoning Ability",
+    "topic": "Logical Reasoning",
+    "questionEn": "Every person above eighteen years of age who is registered as a voter, can vote. To find out whether Madhu, who was born twenty years ago, can vote, which of the following further information is needed? (I) Madhu's date of birth (II) Whether Madhu is registered as a voter",
+    "questionHi": "अठारह वर्ष से अधिक आयु का प्रत्येक व्यक्ति जो मतदाता के रूप में पंजीकृत है, मतदान कर सकता है। यह जानने के लिए कि बीस वर्ष पहले जन्मी मधु मतदान कर सकती है या नहीं, निम्नलिखित में से कौन-सी अतिरिक्त जानकारी आवश्यक है? (I) मधु की जन्म तिथि (II) क्या मधु मतदाता के रूप में पंजीकृत है",
+    "optionsEn": [
+      "Only I",
+      "Only II",
+      "Either I or II",
+      "Both I and II"
+    ],
+    "optionsHi": [
+      "केवल I",
+      "केवल II",
+      "I या II में से कोई एक",
+      "I और II दोनों"
+    ],
+    "answer": 1,
+    "solutionEn": "Madhu was born twenty years ago, so she is above eighteen. The only fact still needed is whether she is registered as a voter.",
+    "solutionHi": "मधु का जन्म बीस वर्ष पहले हुआ था, इसलिए वह अठारह वर्ष से अधिक आयु की है। अब केवल यह जानना बाकी है कि क्या वह मतदाता के रूप में पंजीकृत है।"
+  },
+  {
+    "exam": "ibps-clerk",
+    "year": 2024,
+    "shift": "Main Examination 13 Oct 2024",
+    "source": "Official paper",
+    "sourceUrl": "https://ibps.in/wp-content/uploads/IBPS-CLERKS-XIV-IH-Eng-2024.pdf",
+    "subject": "Quantitative Aptitude",
+    "topic": "Divisibility",
+    "questionEn": "Which of the following can be an exact multiple of 4?",
+    "questionHi": "निम्नलिखित में से कौन-सी संख्या 4 की पूर्ण गुणज हो सकती है?",
+    "optionsEn": [
+      "27114",
+      "58204",
+      "48402",
+      "32286"
+    ],
+    "optionsHi": [
+      "27114",
+      "58204",
+      "48402",
+      "32286"
+    ],
+    "answer": 1,
+    "solutionEn": "A number is divisible by 4 if its last two digits form a number divisible by 4. Only 58204 ends in 04, which is divisible by 4.",
+    "solutionHi": "कोई संख्या 4 से तभी विभाज्य होती है जब उसके अंतिम दो अंक 4 से विभाज्य हों। केवल 58204 के अंतिम दो अंक 04 हैं, जो 4 से विभाज्य हैं।"
+  },
+  {
+    "exam": "ibps-clerk",
+    "year": 2024,
+    "shift": "Main Examination 13 Oct 2024",
+    "source": "Official paper",
+    "sourceUrl": "https://ibps.in/wp-content/uploads/IBPS-CLERKS-XIV-IH-Eng-2024.pdf",
+    "subject": "English Language",
+    "topic": "Fill in the Blank",
+    "questionEn": "The counsel urged the court to ____ down the obnoxious law.",
+    "questionHi": "वकील ने न्यायालय से आग्रह किया कि वह आपत्तिजनक कानून को ____ कर दे।",
+    "optionsEn": [
+      "enact",
+      "enforce",
+      "cancel",
+      "strike"
+    ],
+    "optionsHi": [
+      "enact (बनाना)",
+      "enforce (लागू करना)",
+      "cancel (रद्द करना)",
+      "strike (निरस्त करना)"
+    ],
+    "answer": 3,
+    "solutionEn": "A court 'strikes down' a law, meaning it declares the law invalid.",
+    "solutionHi": "न्यायालय किसी कानून को 'strike down' करता है, अर्थात् उसे अमान्य घोषित करता है।"
+  },
+  {
+    "exam": "ibps-clerk",
+    "year": 2024,
+    "shift": "Main Examination 13 Oct 2024",
+    "source": "Official paper",
+    "sourceUrl": "https://ibps.in/wp-content/uploads/IBPS-CLERKS-XIV-IH-Eng-2024.pdf",
+    "subject": "English Language",
+    "topic": "Antonyms",
+    "questionEn": "Select the word most opposite in meaning to the word given in capitals: LIVELY",
+    "questionHi": "बड़े अक्षरों में दिए गए शब्द के सबसे विपरीत अर्थ वाला शब्द चुनिए: LIVELY",
+    "optionsEn": [
+      "simple",
+      "weak",
+      "dull",
+      "angry"
+    ],
+    "optionsHi": [
+      "simple (सरल)",
+      "weak (कमज़ोर)",
+      "dull (नीरस)",
+      "angry (क्रोधित)"
+    ],
+    "answer": 2,
+    "solutionEn": "Lively means full of life and energy; its opposite is dull.",
+    "solutionHi": "Lively का अर्थ है जीवन और ऊर्जा से भरपूर; इसका विलोम dull (नीरस) है।"
+  },
+  {
+    "exam": "ibps-clerk",
+    "year": 2024,
+    "shift": "Main Examination 13 Oct 2024",
+    "source": "Official paper",
+    "sourceUrl": "https://ibps.in/wp-content/uploads/IBPS-CLERKS-XIV-IH-Eng-2024.pdf",
+    "subject": "English Language",
+    "topic": "Error Spotting",
+    "questionEn": "Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. 'Of all the teachers / in our school / our class teacher / were very strict.' Which part has the error?",
+    "questionHi": "वाक्य में व्याकरण संबंधी त्रुटि ज्ञात कीजिए: 'Of all the teachers / in our school / our class teacher / were very strict.' किस भाग में त्रुटि है?",
+    "optionsEn": [
+      "Part (1)",
+      "Part (2)",
+      "Part (3)",
+      "Part (4)"
+    ],
+    "optionsHi": [
+      "भाग (1)",
+      "भाग (2)",
+      "भाग (3)",
+      "भाग (4)"
+    ],
+    "answer": 3,
+    "solutionEn": "The subject 'our class teacher' is singular, so the verb should be 'was', not 'were'. The error is in part (4).",
+    "solutionHi": "कर्ता 'our class teacher' एकवचन है, इसलिए क्रिया 'was' होनी चाहिए, 'were' नहीं। त्रुटि भाग (4) में है।"
+  },
+  {
+    "exam": "ibps-clerk",
+    "year": 2024,
+    "shift": "Main Examination 13 Oct 2024",
+    "source": "Official paper",
+    "sourceUrl": "https://ibps.in/wp-content/uploads/IBPS-CLERKS-XIV-IH-Eng-2024.pdf",
+    "subject": "General Awareness",
+    "topic": "Economics",
+    "questionEn": "Monetary policy is concerned with _______.",
+    "questionHi": "मौद्रिक नीति का संबंध _______ से है।",
+    "optionsEn": [
+      "changes in supply of money",
+      "buying and selling of financial instruments",
+      "reducing unemployment",
+      "All (1), (2) & (3)"
+    ],
+    "optionsHi": [
+      "मुद्रा की आपूर्ति में परिवर्तन",
+      "वित्तीय साधनों की खरीद-बिक्री",
+      "बेरोज़गारी कम करना",
+      "उपरोक्त सभी (1), (2) और (3)"
+    ],
+    "answer": 3,
+    "solutionEn": "Monetary policy covers the supply of money, buying and selling of financial instruments, and reducing unemployment — all three.",
+    "solutionHi": "मौद्रिक नीति में मुद्रा की आपूर्ति, वित्तीय साधनों की खरीद-बिक्री और बेरोज़गारी कम करना — तीनों शामिल हैं।"
+  },
+  {
+    "exam": "sbi-po",
+    "year": 2022,
+    "shift": "Main Examination 02 Jan 2022",
+    "source": "Official paper",
+    "sourceUrl": "https://sbi.co.in/documents/77530/11154687/16122021-SBI+PO+%28MAIN%29+IH+2021+EN.pdf/01514a80-af56-87d0-6193-1b68f3545d0b?t=1639658222924",
+    "subject": "Reasoning Ability",
+    "topic": "Odd One Out",
+    "questionEn": "In the following question, four of the words are alike in some way, while one is different. Find the one which is different.",
+    "questionHi": "निम्नलिखित प्रश्न में चार शब्द किसी प्रकार से एक समान हैं, जबकि एक भिन्न है। वह भिन्न शब्द ज्ञात कीजिए।",
+    "optionsEn": [
+      "black",
+      "red",
+      "green",
+      "paint"
+    ],
+    "optionsHi": [
+      "काला",
+      "लाल",
+      "हरा",
+      "पेंट"
+    ],
+    "answer": 3,
+    "solutionEn": "Black, red, green and yellow are all names of colours, while paint is not the name of a colour.",
+    "solutionHi": "काला, लाल, हरा और पीला सभी रंगों के नाम हैं, जबकि पेंट किसी रंग का नाम नहीं है।"
+  },
+  {
+    "exam": "sbi-po",
+    "year": 2022,
+    "shift": "Main Examination 02 Jan 2022",
+    "source": "Official paper",
+    "sourceUrl": "https://sbi.co.in/documents/77530/11154687/16122021-SBI+PO+%28MAIN%29+IH+2021+EN.pdf/01514a80-af56-87d0-6193-1b68f3545d0b?t=1639658222924",
+    "subject": "Reasoning Ability",
+    "topic": "Analogy",
+    "questionEn": "Foot : man :: hoof : ?",
+    "questionHi": "पैर : मनुष्य :: खुर : ?",
+    "optionsEn": [
+      "leg",
+      "dog",
+      "horse",
+      "boy"
+    ],
+    "optionsHi": [
+      "टाँग",
+      "कुत्ता",
+      "घोड़ा",
+      "लड़का"
+    ],
+    "answer": 2,
+    "solutionEn": "Just as a man walks on his foot, a horse walks on its hoof.",
+    "solutionHi": "जैसे मनुष्य अपने पैर से चलता है, वैसे ही घोड़ा अपने खुर से चलता है।"
+  },
+  {
+    "exam": "sbi-po",
+    "year": 2022,
+    "shift": "Main Examination 02 Jan 2022",
+    "source": "Official paper",
+    "sourceUrl": "https://sbi.co.in/documents/77530/11154687/16122021-SBI+PO+%28MAIN%29+IH+2021+EN.pdf/01514a80-af56-87d0-6193-1b68f3545d0b?t=1639658222924",
+    "subject": "Quantitative Aptitude",
+    "topic": "Unitary Method",
+    "questionEn": "At 10 paise each, how many paise will 6 lemons cost?",
+    "questionHi": "10 पैसे प्रति नींबू की दर से 6 नींबुओं की कीमत कितने पैसे होगी?",
+    "optionsEn": [
+      "6",
+      "10",
+      "60",
+      "610"
+    ],
+    "optionsHi": [
+      "6",
+      "10",
+      "60",
+      "610"
+    ],
+    "answer": 2,
+    "solutionEn": "6 lemons at 10 paise each cost 6 × 10 = 60 paise.",
+    "solutionHi": "10 पैसे प्रति नींबू की दर से 6 नींबुओं की कीमत 6 × 10 = 60 पैसे होगी।"
+  },
+  {
+    "exam": "sbi-po",
+    "year": 2022,
+    "shift": "Main Examination 02 Jan 2022",
+    "source": "Official paper",
+    "sourceUrl": "https://sbi.co.in/documents/77530/11154687/16122021-SBI+PO+%28MAIN%29+IH+2021+EN.pdf/01514a80-af56-87d0-6193-1b68f3545d0b?t=1639658222924",
+    "subject": "Quantitative Aptitude",
+    "topic": "Profit and Loss",
+    "questionEn": "If the profit made by selling a pen for Rs. 10 is as much as its cost, what is the cost price of the pen?",
+    "questionHi": "यदि एक पेन को 10 रुपये में बेचने पर होने वाला लाभ उसके लागत मूल्य के बराबर है, तो पेन का लागत मूल्य क्या है?",
+    "optionsEn": [
+      "Rs. 3",
+      "Rs. 5",
+      "Rs. 10",
+      "Rs. 20"
+    ],
+    "optionsHi": [
+      "3 रुपये",
+      "5 रुपये",
+      "10 रुपये",
+      "20 रुपये"
+    ],
+    "answer": 1,
+    "solutionEn": "Let the cost price be x. Profit equals cost price, so selling price = x + x = 2x = Rs. 10, giving x = Rs. 5.",
+    "solutionHi": "माना लागत मूल्य x है। लाभ लागत मूल्य के बराबर है, इसलिए विक्रय मूल्य = x + x = 2x = 10 रुपये, अतः x = 5 रुपये।"
+  },
+  {
+    "exam": "sbi-po",
+    "year": 2022,
+    "shift": "Main Examination 02 Jan 2022",
+    "source": "Official paper",
+    "sourceUrl": "https://sbi.co.in/documents/77530/11154687/16122021-SBI+PO+%28MAIN%29+IH+2021+EN.pdf/01514a80-af56-87d0-6193-1b68f3545d0b?t=1639658222924",
+    "subject": "English Language",
+    "topic": "Fill in the Blank",
+    "questionEn": "The local official ____ the Minister of the situation.",
+    "questionHi": "स्थानीय अधिकारी ने मंत्री को स्थिति से ____ कराया।",
+    "optionsEn": [
+      "explained",
+      "warned",
+      "apprised",
+      "told"
+    ],
+    "optionsHi": [
+      "explained (समझाया)",
+      "warned (चेतावनी दी)",
+      "apprised (अवगत)",
+      "told (बताया)"
+    ],
+    "answer": 2,
+    "solutionEn": "The correct idiom is 'apprised the Minister of the situation', meaning informed him about it.",
+    "solutionHi": "'Apprised' का अर्थ है अवगत कराना — अधिकारी ने मंत्री को स्थिति से अवगत कराया।"
+  },
+  {
+    "exam": "sbi-po",
+    "year": 2022,
+    "shift": "Main Examination 02 Jan 2022",
+    "source": "Official paper",
+    "sourceUrl": "https://sbi.co.in/documents/77530/11154687/16122021-SBI+PO+%28MAIN%29+IH+2021+EN.pdf/01514a80-af56-87d0-6193-1b68f3545d0b?t=1639658222924",
+    "subject": "English Language",
+    "topic": "Synonyms",
+    "questionEn": "Select the word nearest in meaning to the word given in capitals: CENTENARY",
+    "questionHi": "बड़े अक्षरों में दिए गए शब्द के निकटतम अर्थ वाला शब्द चुनिए: CENTENARY",
+    "optionsEn": [
+      "a guard",
+      "a hundred years",
+      "a very old man",
+      "hundred runs"
+    ],
+    "optionsHi": [
+      "a guard (एक पहरेदार)",
+      "a hundred years (सौ वर्ष)",
+      "a very old man (एक बहुत बूढ़ा आदमी)",
+      "hundred runs (सौ रन)"
+    ],
+    "answer": 1,
+    "solutionEn": "Centenary means a period of a hundred years.",
+    "solutionHi": "Centenary का अर्थ है सौ वर्षों की अवधि।"
+  },
+  {
+    "exam": "sbi-po",
+    "year": 2022,
+    "shift": "Main Examination 02 Jan 2022",
+    "source": "Official paper",
+    "sourceUrl": "https://sbi.co.in/documents/77530/11154687/16122021-SBI+PO+%28MAIN%29+IH+2021+EN.pdf/01514a80-af56-87d0-6193-1b68f3545d0b?t=1639658222924",
+    "subject": "English Language",
+    "topic": "Error Spotting",
+    "questionEn": "Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. 'I am twenty / two years old / when I first / joined the bank.' Which part has the error?",
+    "questionHi": "वाक्य में व्याकरण संबंधी त्रुटि ज्ञात कीजिए: 'I am twenty / two years old / when I first / joined the bank.' किस भाग में त्रुटि है?",
+    "optionsEn": [
+      "Part (1)",
+      "Part (2)",
+      "Part (3)",
+      "Part (4)"
+    ],
+    "optionsHi": [
+      "भाग (1)",
+      "भाग (2)",
+      "भाग (3)",
+      "भाग (4)"
+    ],
+    "answer": 0,
+    "solutionEn": "The sentence describes a past event, so 'I am twenty' should be 'I was twenty'. The error is in part (1).",
+    "solutionHi": "वाक्य भूतकाल की घटना का वर्णन करता है, इसलिए 'I am twenty' के स्थान पर 'I was twenty' होना चाहिए। त्रुटि भाग (1) में है।"
+  },
+  {
+    "exam": "sbi-po",
+    "year": 2022,
+    "shift": "Main Examination 02 Jan 2022",
+    "source": "Official paper",
+    "sourceUrl": "https://sbi.co.in/documents/77530/11154687/16122021-SBI+PO+%28MAIN%29+IH+2021+EN.pdf/01514a80-af56-87d0-6193-1b68f3545d0b?t=1639658222924",
+    "subject": "General Awareness",
+    "topic": "Important Personalities",
+    "questionEn": "Who is closely associated with Operation Flood and was honoured by the Padma Vibhushan?",
+    "questionHi": "ऑपरेशन फ्लड से निकट रूप से जुड़े और पद्म विभूषण से सम्मानित व्यक्ति कौन हैं?",
+    "optionsEn": [
+      "Dr. V. Kurien",
+      "Dr. M. S. Swaminathan",
+      "Dr. Amartya Sen",
+      "Shri L. K. Advani"
+    ],
+    "optionsHi": [
+      "डॉ. वी. कुरियन",
+      "डॉ. एम. एस. स्वामीनाथन",
+      "डॉ. अमर्त्य सेन",
+      "श्री एल. के. आडवाणी"
+    ],
+    "answer": 0,
+    "solutionEn": "Dr. Verghese Kurien, the father of the White Revolution, led Operation Flood and was honoured with the Padma Vibhushan.",
+    "solutionHi": "श्वेत क्रांति के जनक डॉ. वर्गीज़ कुरियन ने ऑपरेशन फ्लड का नेतृत्व किया और उन्हें पद्म विभूषण से सम्मानित किया गया।"
+  },
+  {
+    "exam": "sbi-clerk",
+    "year": 2016,
+    "shift": "Main Examination 2016",
+    "source": "Official paper",
+    "sourceUrl": "https://www.sbi.co.in/webfiles/uploads/files/1462876103614_ACQUAINT_YOURSELF_BOOKLET_ENGLISH.pdf",
+    "subject": "Reasoning Ability",
+    "topic": "Coding-Decoding",
+    "questionEn": "In the following questions a group of numbers and symbols is to be coded by the letter code as per the given scheme and conditions. Number/Symbol: 2 $ @ 7 6 # 8. Letter Code: Q B H L F M T. Conditions: 1. If the first as well as the last element is a symbol, both are to be coded as 'A'. 2. If the first element is an even digit and the last element is a symbol, their codes are to be interchanged. What is the correct code for 67@2#?",
+    "questionHi": "निम्नलिखित प्रश्नों में संख्याओं और प्रतीकों के एक समूह को दी गई योजना और शर्तों के अनुसार अक्षर कोड द्वारा कोडित किया जाना है। संख्या/प्रतीक: 2 $ @ 7 6 # 8। अक्षर कोड: Q B H L F M T। शर्तें: 1. यदि पहला और अंतिम दोनों तत्व प्रतीक हों, तो दोनों को 'A' के रूप में कोडित किया जाएगा। 2. यदि पहला तत्व सम अंक हो और अंतिम तत्व प्रतीक हो, तो उनके कोड आपस में बदल दिए जाएँगे। 67@2# का सही कोड क्या है?",
+    "optionsEn": [
+      "FLHQM",
+      "MLHQF",
+      "MLQHE",
+      "FLQHM"
+    ],
+    "optionsHi": [
+      "FLHQM",
+      "MLHQF",
+      "MLQHE",
+      "FLQHM"
+    ],
+    "answer": 1,
+    "solutionEn": "Codes are 6=F, 7=L, @=H, 2=Q, #=M. The first element 6 is an even digit and the last element # is a symbol, so their codes interchange, giving M L H Q F.",
+    "solutionHi": "कोड हैं: 6=F, 7=L, @=H, 2=Q, #=M। पहला तत्व 6 सम अंक है और अंतिम तत्व # प्रतीक है, इसलिए उनके कोड आपस में बदल जाते हैं, जिससे M L H Q F प्राप्त होता है।"
+  },
+  {
+    "exam": "sbi-clerk",
+    "year": 2016,
+    "shift": "Main Examination 2016",
+    "source": "Official paper",
+    "sourceUrl": "https://www.sbi.co.in/webfiles/uploads/files/1462876103614_ACQUAINT_YOURSELF_BOOKLET_ENGLISH.pdf",
+    "subject": "Reasoning Ability",
+    "topic": "Coding-Decoding",
+    "questionEn": "In the following questions a group of numbers and symbols is to be coded by the letter code as per the given scheme and conditions. Number/Symbol: 2 $ @ 7 6 # 8. Letter Code: Q B H L F M T. Conditions: 1. If the first as well as the last element is a symbol, both are to be coded as 'A'. 2. If the first element is an even digit and the last element is a symbol, their codes are to be interchanged. What is the correct code for $687#?",
+    "questionHi": "निम्नलिखित प्रश्नों में संख्याओं और प्रतीकों के एक समूह को दी गई योजना और शर्तों के अनुसार अक्षर कोड द्वारा कोडित किया जाना है। संख्या/प्रतीक: 2 $ @ 7 6 # 8। अक्षर कोड: Q B H L F M T। शर्तें: 1. यदि पहला और अंतिम दोनों तत्व प्रतीक हों, तो दोनों को 'A' के रूप में कोडित किया जाएगा। 2. यदि पहला तत्व सम अंक हो और अंतिम तत्व प्रतीक हो, तो उनके कोड आपस में बदल दिए जाएँगे। $687# का सही कोड क्या है?",
+    "optionsEn": [
+      "AFTLA",
+      "AFTLM",
+      "BFTLA",
+      "BFTLM"
+    ],
+    "optionsHi": [
+      "AFTLA",
+      "AFTLM",
+      "BFTLA",
+      "BFTLM"
+    ],
+    "answer": 0,
+    "solutionEn": "Codes are $=B, 6=F, 8=T, 7=L, #=M. Both the first and last elements are symbols, so both are coded as A, giving A F T L A.",
+    "solutionHi": "कोड हैं: $=B, 6=F, 8=T, 7=L, #=M। पहला और अंतिम दोनों तत्व प्रतीक हैं, इसलिए दोनों को A के रूप में कोडित किया जाता है, जिससे A F T L A प्राप्त होता है।"
+  },
+  {
+    "exam": "sbi-clerk",
+    "year": 2016,
+    "shift": "Main Examination 2016",
+    "source": "Official paper",
+    "sourceUrl": "https://www.sbi.co.in/webfiles/uploads/files/1462876103614_ACQUAINT_YOURSELF_BOOKLET_ENGLISH.pdf",
+    "subject": "Reasoning Ability",
+    "topic": "Odd One Out",
+    "questionEn": "In the following question, there are five letter groups. Four of these letter groups are alike in some way, while one is different. Find the one which is different.",
+    "questionHi": "निम्नलिखित प्रश्न में पाँच अक्षर-समूह दिए गए हैं। चार अक्षर-समूह किसी प्रकार से एक समान हैं, जबकि एक भिन्न है। वह भिन्न अक्षर-समूह ज्ञात कीजिए।",
+    "optionsEn": [
+      "BC",
+      "MN",
+      "PQ",
+      "XZ"
+    ],
+    "optionsHi": [
+      "BC",
+      "MN",
+      "PQ",
+      "XZ"
+    ],
+    "answer": 3,
+    "solutionEn": "BC, MN and PQ are pairs of consecutive letters of the alphabet, but X and Z are not consecutive.",
+    "solutionHi": "BC, MN और PQ वर्णमाला के क्रमागत अक्षरों के जोड़े हैं, लेकिन X और Z क्रमागत नहीं हैं।"
+  },
+  {
+    "exam": "sbi-clerk",
+    "year": 2016,
+    "shift": "Main Examination 2016",
+    "source": "Official paper",
+    "sourceUrl": "https://www.sbi.co.in/webfiles/uploads/files/1462876103614_ACQUAINT_YOURSELF_BOOKLET_ENGLISH.pdf",
+    "subject": "Quantitative Aptitude",
+    "topic": "Data Interpretation",
+    "questionEn": "Study the following table carefully and answer the question. The table shows percentages out of a total of 700 employees ranking six attributes that help promotion. Rank I is the highest. Percent of employees giving ranks I, II, III, IV, V, VI: Seniority: 32, 17, 22, 19, 5, 5; Perseverance: 14, 19, 17, 9, 27, 14; Efficiency: 15, 19, 21, 14, 14, 17; Intelligence: 10, 14, 10, 14, 17, 35; Honesty: 24, 17, 7, 9, 27, 16; Sociability: 5, 14, 23, 35, 10, 13. Which attribute for promotion has received the highest rank?",
+    "questionHi": "निम्नलिखित तालिका का ध्यानपूर्वक अध्ययन करें और प्रश्न का उत्तर दें। तालिका में कुल 700 कर्मचारियों द्वारा पदोन्नति में सहायक छह गुणों को दी गई रैंक का प्रतिशत दर्शाया गया है। रैंक I सर्वोच्च है। रैंक I, II, III, IV, V, VI देने वाले कर्मचारियों का प्रतिशत: वरिष्ठता: 32, 17, 22, 19, 5, 5; दृढ़ता: 14, 19, 17, 9, 27, 14; दक्षता: 15, 19, 21, 14, 14, 17; बुद्धिमत्ता: 10, 14, 10, 14, 17, 35; ईमानदारी: 24, 17, 7, 9, 27, 16; मिलनसारिता: 5, 14, 23, 35, 10, 13। पदोन्नति के लिए किस गुण को सर्वोच्च रैंक मिली है?",
+    "optionsEn": [
+      "Perseverance",
+      "Seniority",
+      "Honesty",
+      "Sociability"
+    ],
+    "optionsHi": [
+      "दृढ़ता",
+      "वरिष्ठता",
+      "ईमानदारी",
+      "मिलनसारिता"
+    ],
+    "answer": 1,
+    "solutionEn": "The highest percentage under Rank I is 32%, which belongs to Seniority.",
+    "solutionHi": "रैंक I के अंतर्गत सबसे अधिक प्रतिशत 32% है, जो वरिष्ठता (Seniority) का है।"
+  },
+  {
+    "exam": "sbi-clerk",
+    "year": 2016,
+    "shift": "Main Examination 2016",
+    "source": "Official paper",
+    "sourceUrl": "https://www.sbi.co.in/webfiles/uploads/files/1462876103614_ACQUAINT_YOURSELF_BOOKLET_ENGLISH.pdf",
+    "subject": "Quantitative Aptitude",
+    "topic": "Data Interpretation",
+    "questionEn": "Study the following table carefully and answer the question. The table shows percentages out of a total of 700 employees ranking six attributes that help promotion. Rank I is the highest. Percent of employees giving ranks I, II, III, IV, V, VI: Seniority: 32, 17, 22, 19, 5, 5; Perseverance: 14, 19, 17, 9, 27, 14; Efficiency: 15, 19, 21, 14, 14, 17; Intelligence: 10, 14, 10, 14, 17, 35; Honesty: 24, 17, 7, 9, 27, 16; Sociability: 5, 14, 23, 35, 10, 13. How many employees gave rank III to intelligence?",
+    "questionHi": "निम्नलिखित तालिका का ध्यानपूर्वक अध्ययन करें और प्रश्न का उत्तर दें। तालिका में कुल 700 कर्मचारियों द्वारा पदोन्नति में सहायक छह गुणों को दी गई रैंक का प्रतिशत दर्शाया गया है। रैंक I सर्वोच्च है। रैंक I, II, III, IV, V, VI देने वाले कर्मचारियों का प्रतिशत: वरिष्ठता: 32, 17, 22, 19, 5, 5; दृढ़ता: 14, 19, 17, 9, 27, 14; दक्षता: 15, 19, 21, 14, 14, 17; बुद्धिमत्ता: 10, 14, 10, 14, 17, 35; ईमानदारी: 24, 17, 7, 9, 27, 16; मिलनसारिता: 5, 14, 23, 35, 10, 13। कितने कर्मचारियों ने बुद्धिमत्ता को रैंक III दी?",
+    "optionsEn": [
+      "119",
+      "98",
+      "77",
+      "70"
+    ],
+    "optionsHi": [
+      "119",
+      "98",
+      "77",
+      "70"
+    ],
+    "answer": 3,
+    "solutionEn": "10% of the 700 employees gave rank III to intelligence, and 10% of 700 is 70.",
+    "solutionHi": "700 कर्मचारियों में से 10% ने बुद्धिमत्ता को रैंक III दी, और 700 का 10% = 70 है।"
+  },
+  {
+    "exam": "sbi-clerk",
+    "year": 2016,
+    "shift": "Main Examination 2016",
+    "source": "Official paper",
+    "sourceUrl": "https://www.sbi.co.in/webfiles/uploads/files/1462876103614_ACQUAINT_YOURSELF_BOOKLET_ENGLISH.pdf",
+    "subject": "English Language",
+    "topic": "Antonyms",
+    "questionEn": "Select the word most opposite in meaning to the word given in capitals: INEPT",
+    "questionHi": "बड़े अक्षरों में दिए गए शब्द के सबसे विपरीत अर्थ वाला शब्द चुनिए: INEPT",
+    "optionsEn": [
+      "accurate",
+      "skilful",
+      "sensible",
+      "artistic"
+    ],
+    "optionsHi": [
+      "accurate (सटीक)",
+      "skilful (कुशल)",
+      "sensible (समझदार)",
+      "artistic (कलात्मक)"
+    ],
+    "answer": 1,
+    "solutionEn": "Inept means lacking skill; its opposite is skilful.",
+    "solutionHi": "Inept का अर्थ है अकुशल; इसका विलोम skilful (कुशल) है।"
+  },
+  {
+    "exam": "sbi-clerk",
+    "year": 2016,
+    "shift": "Main Examination 2016",
+    "source": "Official paper",
+    "sourceUrl": "https://www.sbi.co.in/webfiles/uploads/files/1462876103614_ACQUAINT_YOURSELF_BOOKLET_ENGLISH.pdf",
+    "subject": "General Awareness",
+    "topic": "Important Personalities",
+    "questionEn": "Who is closely associated with Operation Flood and was honoured by the Padma Vibhushan?",
+    "questionHi": "ऑपरेशन फ्लड से निकट रूप से जुड़े और पद्म विभूषण से सम्मानित व्यक्ति कौन हैं?",
+    "optionsEn": [
+      "Dr. V. Kurien",
+      "Dr. M. S. Swaminathan",
+      "Dr. Amartya Sen",
+      "Dr. A. P. J. Abdul Kalam"
+    ],
+    "optionsHi": [
+      "डॉ. वी. कुरियन",
+      "डॉ. एम. एस. स्वामीनाथन",
+      "डॉ. अमर्त्य सेन",
+      "डॉ. ए. पी. जे. अब्दुल कलाम"
+    ],
+    "answer": 0,
+    "solutionEn": "Dr. Verghese Kurien, the father of the White Revolution, led Operation Flood and was honoured with the Padma Vibhushan.",
+    "solutionHi": "श्वेत क्रांति के जनक डॉ. वर्गीज़ कुरियन ने ऑपरेशन फ्लड का नेतृत्व किया और उन्हें पद्म विभूषण से सम्मानित किया गया।"
+  },
+  {
+    "exam": "sbi-clerk",
+    "year": 2016,
+    "shift": "Main Examination 2016",
+    "source": "Official paper",
+    "sourceUrl": "https://www.sbi.co.in/webfiles/uploads/files/1462876103614_ACQUAINT_YOURSELF_BOOKLET_ENGLISH.pdf",
+    "subject": "General Awareness",
+    "topic": "Banking Awareness",
+    "questionEn": "To combat money laundering, which financial institution introduced the 'Know Your Customer' Scheme?",
+    "questionHi": "धन शोधन (मनी लॉन्ड्रिंग) से निपटने के लिए किस वित्तीय संस्था ने 'अपने ग्राहक को जानिए' (Know Your Customer) योजना शुरू की?",
+    "optionsEn": [
+      "IDBI",
+      "RBI",
+      "NABARD",
+      "SIDBI"
+    ],
+    "optionsHi": [
+      "आईडीबीआई",
+      "आरबीआई",
+      "नाबार्ड",
+      "सिडबी"
+    ],
+    "answer": 1,
+    "solutionEn": "The Reserve Bank of India introduced the Know Your Customer norms to prevent money laundering.",
+    "solutionHi": "भारतीय रिज़र्व बैंक ने धन शोधन (मनी लॉन्ड्रिंग) को रोकने के लिए 'अपने ग्राहक को जानिए' (KYC) मानदंड लागू किए।"
+  },
+  {
+    "exam": "rbi-assistant",
+    "year": 2020,
+    "shift": "Main Examination 29 Mar 2020",
+    "source": "Official paper",
+    "sourceUrl": "https://blogmedia.testbook.com/blog/wp-content/uploads/2021/08/rbi-assistant-information-handout-for-mains-cdb896ce.pdf",
+    "subject": "Reasoning Ability",
+    "topic": "Puzzle",
+    "questionEn": "Six plays A, B, C, D, E and F of a famous playwright are to be staged one on each day from Monday to Saturday. The schedule of the plays is to be in accordance with the following. (1) A must be on the previous day of the day on which E is staged. (2) C must not be staged on Tuesday. (3) B must be on a day which follows the day on which F is staged. (4) D must be staged on Friday only and should not be immediately preceded by B. (5) E must not be staged on the last day of the schedule. Play C cannot definitely be staged on which of the following days in addition to Tuesday?",
+    "questionHi": "एक प्रसिद्ध नाटककार के छह नाटक A, B, C, D, E और F सोमवार से शनिवार तक प्रत्येक दिन एक-एक करके मंचित किए जाने हैं। नाटकों की समय-सारणी निम्नलिखित के अनुसार होगी। (1) A उस दिन से पहले वाले दिन मंचित होना चाहिए जिस दिन E मंचित होता है। (2) C मंगलवार को मंचित नहीं होना चाहिए। (3) B उस दिन के बाद वाले दिन मंचित होना चाहिए जिस दिन F मंचित होता है। (4) D केवल शुक्रवार को ही मंचित होना चाहिए और उसके ठीक पहले B नहीं होना चाहिए। (5) E समय-सारणी के अंतिम दिन मंचित नहीं होना चाहिए। नाटक C मंगलवार के अलावा निम्नलिखित में से किस दिन निश्चित रूप से मंचित नहीं किया जा सकता?",
+    "optionsEn": [
+      "Monday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "optionsHi": [
+      "सोमवार",
+      "बुधवार",
+      "गुरुवार",
+      "शुक्रवार"
+    ],
+    "answer": 3,
+    "solutionEn": "D must be staged on Friday only, so no other play, including C, can be staged on Friday. Tuesday is already ruled out for C.",
+    "solutionHi": "D केवल शुक्रवार को ही मंचित होना है, इसलिए C सहित कोई अन्य नाटक शुक्रवार को मंचित नहीं हो सकता। C के लिए मंगलवार पहले से ही वर्जित है।"
+  },
+  {
+    "exam": "rbi-assistant",
+    "year": 2020,
+    "shift": "Main Examination 29 Mar 2020",
+    "source": "Official paper",
+    "sourceUrl": "https://blogmedia.testbook.com/blog/wp-content/uploads/2021/08/rbi-assistant-information-handout-for-mains-cdb896ce.pdf",
+    "subject": "Quantitative Aptitude",
+    "topic": "Data Interpretation",
+    "questionEn": "Study the following table carefully and answer the question. Distribution of 1000 candidates as regards their marks in written examination out of 300 and interview out of 100 in a selection examination. Interview marks columns: Below 30, 30-39, 40-49, 50-59, 60-69, 70 & above. Written examination marks rows: 260 & above: 8, 18, 26, 18, 26, 4; 210 to 259: 5, 4, 30, 22, 10, 9; 160 to 209: 16, 10, 45, 56, 18, 9; 110 to 159: 28, 42, 100, 190, 15, 5; 60 to 109: 35, 115, 20, 8, 7, 5; Below 60: 32, 32, 20, 4, 6, 2. How many candidates did obtain more than 69 percent marks and above in both written examination and interview?",
+    "questionHi": "निम्नलिखित तालिका का ध्यानपूर्वक अध्ययन करें और प्रश्न का उत्तर दें। एक चयन परीक्षा में लिखित परीक्षा (300 में से) और साक्षात्कार (100 में से) के अंकों के अनुसार 1000 उम्मीदवारों का वितरण। साक्षात्कार अंकों के स्तंभ: 30 से कम, 30-39, 40-49, 50-59, 60-69, 70 और अधिक। लिखित परीक्षा अंकों की पंक्तियाँ: 260 और अधिक: 8, 18, 26, 18, 26, 4; 210 से 259: 5, 4, 30, 22, 10, 9; 160 से 209: 16, 10, 45, 56, 18, 9; 110 से 159: 28, 42, 100, 190, 15, 5; 60 से 109: 35, 115, 20, 8, 7, 5; 60 से कम: 32, 32, 20, 4, 6, 2। कितने उम्मीदवारों ने लिखित परीक्षा और साक्षात्कार दोनों में 69 प्रतिशत से अधिक अंक प्राप्त किए?",
+    "optionsEn": [
+      "22",
+      "49",
+      "13",
+      "9"
+    ],
+    "optionsHi": [
+      "22",
+      "49",
+      "13",
+      "9"
+    ],
+    "answer": 2,
+    "solutionEn": "More than 69% in the written exam (out of 300) means above 207 marks. In the '70 & above' interview column, the rows 260 & above and 210-259 give 4 + 9 = 13 candidates.",
+    "solutionHi": "लिखित परीक्षा (300 में से) में 69% से अधिक का अर्थ है 207 से अधिक अंक। साक्षात्कार के '70 और अधिक' स्तंभ में 260 और अधिक तथा 210–259 वाली पंक्तियों से 4 + 9 = 13 उम्मीदवार मिलते हैं।"
+  },
+  {
+    "exam": "rbi-assistant",
+    "year": 2020,
+    "shift": "Main Examination 29 Mar 2020",
+    "source": "Official paper",
+    "sourceUrl": "https://blogmedia.testbook.com/blog/wp-content/uploads/2021/08/rbi-assistant-information-handout-for-mains-cdb896ce.pdf",
+    "subject": "Quantitative Aptitude",
+    "topic": "Profit and Loss",
+    "questionEn": "Sohanlal purchased 120 reams of paper at Rs. 100 per ream. The expenditure on transport was Rs. 480. He had to pay an octroi duty of 50 paise per ream and the coolie charges were Rs. 60. What should be the selling price of each ream if he wants a profit of 20%?",
+    "questionHi": "सोहनलाल ने 100 रुपये प्रति रीम की दर से 120 रीम कागज़ खरीदे। परिवहन पर खर्च 480 रुपये था। उसे प्रति रीम 50 पैसे चुंगी देनी पड़ी और कुली का खर्च 60 रुपये था। यदि वह 20% लाभ चाहता है, तो प्रत्येक रीम का विक्रय मूल्य क्या होना चाहिए?",
+    "optionsEn": [
+      "Rs. 126",
+      "Rs. 115.50",
+      "Rs. 105",
+      "Rs. 120"
+    ],
+    "optionsHi": [
+      "126 रुपये",
+      "115.50 रुपये",
+      "105 रुपये",
+      "120 रुपये"
+    ],
+    "answer": 0,
+    "solutionEn": "Total cost = 120 × 100 + 480 + 120 × 0.50 + 60 = Rs. 12,600, i.e. Rs. 105 per ream. With 20% profit, the selling price is 105 × 1.20 = Rs. 126.",
+    "solutionHi": "कुल लागत = 120 × 100 + 480 + 120 × 0.50 + 60 = 12,600 रुपये, अर्थात् प्रति रीम 105 रुपये। 20% लाभ के साथ विक्रय मूल्य 105 × 1.20 = 126 रुपये होगा।"
+  },
+  {
+    "exam": "rbi-assistant",
+    "year": 2020,
+    "shift": "Main Examination 29 Mar 2020",
+    "source": "Official paper",
+    "sourceUrl": "https://blogmedia.testbook.com/blog/wp-content/uploads/2021/08/rbi-assistant-information-handout-for-mains-cdb896ce.pdf",
+    "subject": "English Language",
+    "topic": "Fill in the Blank",
+    "questionEn": "Pick out the word which would complete the sentence correctly and meaningfully: Continuous unemployment has induced in the people a kind of _____ which is most depressing.",
+    "questionHi": "वाक्य को सही और सार्थक रूप से पूरा करने वाला शब्द चुनिए: लगातार बेरोज़गारी ने लोगों में एक प्रकार की _____ पैदा कर दी है, जो अत्यंत निराशाजनक है।",
+    "optionsEn": [
+      "laziness",
+      "encouragement",
+      "satisfaction",
+      "anger"
+    ],
+    "optionsHi": [
+      "laziness (सुस्ती)",
+      "encouragement (प्रोत्साहन)",
+      "satisfaction (संतुष्टि)",
+      "anger (क्रोध)"
+    ],
+    "answer": 0,
+    "solutionEn": "Continuous unemployment creates a depressing kind of laziness in people.",
+    "solutionHi": "लगातार बेरोज़गारी लोगों में एक निराशाजनक प्रकार की सुस्ती पैदा कर देती है।"
+  },
+  {
+    "exam": "rbi-assistant",
+    "year": 2020,
+    "shift": "Main Examination 29 Mar 2020",
+    "source": "Official paper",
+    "sourceUrl": "https://blogmedia.testbook.com/blog/wp-content/uploads/2021/08/rbi-assistant-information-handout-for-mains-cdb896ce.pdf",
+    "subject": "English Language",
+    "topic": "Cloze Test",
+    "questionEn": "In the following passage there are blanks, each of which has been numbered. Find out the appropriate word in each case. The true source of rights is duty. If we all (3) our duties, rights will not be (4) to seek. If leaving duties unperformed we run (5) rights, they will escape us like an elusive person. Which word fits blank (3)?",
+    "questionHi": "निम्नलिखित गद्यांश में रिक्त स्थानों को क्रमांक दिया गया है। प्रत्येक स्थिति में उपयुक्त शब्द ज्ञात कीजिए। The true source of rights is duty. If we all (3) our duties, rights will not be (4) to seek. If leaving duties unperformed we run (5) rights, they will escape us like an elusive person. रिक्त स्थान (3) के लिए कौन-सा शब्द उपयुक्त है?",
+    "optionsEn": [
+      "deny",
+      "devote",
+      "discharge",
+      "imagine"
+    ],
+    "optionsHi": [
+      "deny (इनकार करना)",
+      "devote (समर्पित करना)",
+      "discharge (पालन करना)",
+      "imagine (कल्पना करना)"
+    ],
+    "answer": 2,
+    "solutionEn": "'Discharge our duties' means to perform or carry out our duties.",
+    "solutionHi": "'Discharge our duties' का अर्थ है अपने कर्तव्यों का पालन करना।"
+  },
+  {
+    "exam": "rbi-assistant",
+    "year": 2020,
+    "shift": "Main Examination 29 Mar 2020",
+    "source": "Official paper",
+    "sourceUrl": "https://blogmedia.testbook.com/blog/wp-content/uploads/2021/08/rbi-assistant-information-handout-for-mains-cdb896ce.pdf",
+    "subject": "English Language",
+    "topic": "Cloze Test",
+    "questionEn": "In the following passage there are blanks, each of which has been numbered. Find out the appropriate word in each case. The true source of rights is duty. If we all (3) our duties, rights will not be (4) to seek. If leaving duties unperformed we run (5) rights, they will escape us like an elusive person. Which word fits blank (5)?",
+    "questionHi": "निम्नलिखित गद्यांश में रिक्त स्थानों को क्रमांक दिया गया है। प्रत्येक स्थिति में उपयुक्त शब्द ज्ञात कीजिए। The true source of rights is duty. If we all (3) our duties, rights will not be (4) to seek. If leaving duties unperformed we run (5) rights, they will escape us like an elusive person. रिक्त स्थान (5) के लिए कौन-सा शब्द उपयुक्त है?",
+    "optionsEn": [
+      "as",
+      "after",
+      "at",
+      "from"
+    ],
+    "optionsHi": [
+      "as (जैसे)",
+      "after (के पीछे)",
+      "at (पर)",
+      "from (से)"
+    ],
+    "answer": 1,
+    "solutionEn": "The correct idiom is 'run after rights', meaning to chase after rights.",
+    "solutionHi": "यहाँ सही मुहावरा 'run after rights' है, अर्थात् अधिकारों के पीछे भागना।"
+  },
+  {
+    "exam": "rbi-assistant",
+    "year": 2020,
+    "shift": "Main Examination 29 Mar 2020",
+    "source": "Official paper",
+    "sourceUrl": "https://blogmedia.testbook.com/blog/wp-content/uploads/2021/08/rbi-assistant-information-handout-for-mains-cdb896ce.pdf",
+    "subject": "General Awareness",
+    "topic": "General Awareness",
+    "questionEn": "R. K. Laxman is famous for ______.",
+    "questionHi": "आर. के. लक्ष्मण किसके लिए प्रसिद्ध हैं?",
+    "optionsEn": [
+      "Painting",
+      "Cartoons",
+      "Screenplay Writing",
+      "Film Direction"
+    ],
+    "optionsHi": [
+      "चित्रकला",
+      "कार्टून",
+      "पटकथा लेखन",
+      "फिल्म निर्देशन"
+    ],
+    "answer": 1,
+    "solutionEn": "R. K. Laxman was India's famous cartoonist, the creator of the Common Man.",
+    "solutionHi": "आर. के. लक्ष्मण भारत के प्रसिद्ध कार्टूनिस्ट थे, 'कॉमन मैन' के निर्माता।"
+  },
+  {
+    "exam": "rbi-assistant",
+    "year": 2020,
+    "shift": "Main Examination 29 Mar 2020",
+    "source": "Official paper",
+    "sourceUrl": "https://blogmedia.testbook.com/blog/wp-content/uploads/2021/08/rbi-assistant-information-handout-for-mains-cdb896ce.pdf",
+    "subject": "General Awareness",
+    "topic": "General Awareness",
+    "questionEn": "'Kumbh-Mela' is held in our country after every ______.",
+    "questionHi": "हमारे देश में 'कुंभ मेला' हर ______ आयोजित किया जाता है।",
+    "optionsEn": [
+      "6 years",
+      "10 years",
+      "12 years",
+      "14 years"
+    ],
+    "optionsHi": [
+      "6 वर्ष",
+      "10 वर्ष",
+      "12 वर्ष",
+      "14 वर्ष"
+    ],
+    "answer": 2,
+    "solutionEn": "The Kumbh Mela is held every 12 years.",
+    "solutionHi": "कुंभ मेला हर 12 वर्ष में आयोजित होता है।"
+  }
+]

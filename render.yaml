@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: mockmantra
+    runtime: node
+    plan: free
+    buildCommand: npm run install:all && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      # Demo OTP/pass stay on until MSG91 + Razorpay keys are added in
+      # the Render dashboard (see .env.example). Never commit real keys.
