@@ -310,6 +310,10 @@ export default function App() {
   const footer = (
     <footer className="footer">
       MockMantra — Previous Year Papers &amp; Mock Tests • JEE • NEET • Railways • SSC • Banking
+      <br />
+      <span className="small">
+        MockMantra is an independent practice app and is not affiliated with, endorsed by, or connected to NTA, RRB, SSC, IBPS, SBI or RBI. Logos are shown only to identify the exam.
+      </span>
     </footer>
   );
 

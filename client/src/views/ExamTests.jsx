@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { getWeightage } from '../api.js';
+import { getExamLogo } from '../logos.js';
 
 // Test list for one exam, from GET /api/catalog data.
 // Props: exam (catalog entry with tests[]), passActive, onStartTest(exam, test), onBack, onNeedPass
@@ -25,14 +26,23 @@ export default function ExamTests({ exam, passActive, onStartTest, onBack, onNee
     onStartTest(exam, t);
   };
 
+  const logo = getExamLogo(exam?.id);
+
   return (
     <div className="container" data-cat={exam?.category}>
       <div className="row space-between mb">
-        <div>
-          <h2 style={{ margin: 0, color: 'var(--navy-dark)' }}>{exam?.name}</h2>
-          <p className="muted" style={{ margin: '2px 0 0' }}>
-            {exam?.category} • {exam?.totalQ} questions • {exam?.durationMin} min per test
-          </p>
+        <div className="row" style={{ gap: 12 }}>
+          {logo && (
+            <span className="exam-logo exam-logo-sm">
+              <img src={logo.src} alt={logo.alt} loading="lazy" />
+            </span>
+          )}
+          <div>
+            <h2 style={{ margin: 0, color: 'var(--navy-dark)' }}>{exam?.name}</h2>
+            <p className="muted" style={{ margin: '2px 0 0' }}>
+              {exam?.category} • {exam?.totalQ} questions • {exam?.durationMin} min per test
+            </p>
+          </div>
         </div>
         <button className="btn btn-outline btn-sm" onClick={onBack}>← Saare Exams</button>
       </div>

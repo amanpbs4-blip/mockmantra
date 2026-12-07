@@ -532,3 +532,135 @@ input, select, textarea { font-family: inherit; font-size: 1rem; }
     transition-duration: 0.01ms !important;
   }
 }
+
+/* ---------- Home redesign: hero journey, stats, test-series cards, why ----------
+   Layout patterns adapted from Testbook's homepage (structure only — no copied
+   text, images or brand assets). MockMantra's own warm cream / plum-charcoal
+   themes, amber→orange CTA, per-family colours and owl mascot are untouched. */
+
+/* Hero headline + 4-step journey + stats strip */
+.hero-headline {
+  font-size: 1.55rem;
+  font-weight: 800;
+  color: #fff;
+  margin: 10px 0 2px;
+  line-height: 1.25;
+}
+.journey {
+  display: flex;
+  gap: 8px;
+  margin-top: 14px;
+  flex-wrap: wrap;
+}
+.journey-step {
+  flex: 1;
+  min-width: 120px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+.journey-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--gold);
+  color: var(--on-gold);
+  font-weight: 800;
+  font-size: 0.8rem;
+  margin-bottom: 6px;
+}
+.journey-step b { display: block; color: #fff; font-size: 0.95rem; }
+.journey-step span { font-size: 0.8rem; color: var(--hero-sub); line-height: 1.35; display: block; margin-top: 2px; }
+.stats-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin-top: 14px;
+}
+.stat {
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 10px;
+  padding: 10px 6px;
+  text-align: center;
+}
+.stat b { display: block; font-size: 1.15rem; color: #fff; }
+.stat span { font-size: 0.78rem; color: var(--hero-sub); }
+@media (max-width: 560px) {
+  .stats-strip { grid-template-columns: repeat(2, 1fr); }
+  .hero-headline { font-size: 1.35rem; }
+}
+
+/* Section headings on the home page */
+.series-head { margin: 22px 0 12px; }
+.series-head h2 { margin: 0; color: var(--heading); font-size: 1.25rem; }
+
+/* Official exam-body logo chip — white chip so logos read cleanly on both
+   the warm-cream light theme and the plum-charcoal dark theme. */
+.exam-logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 4px 8px;
+  height: 44px;
+  min-width: 56px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.14);
+  flex-shrink: 0;
+}
+.exam-logo img {
+  max-height: 36px;
+  max-width: 110px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+.exam-logo-sm { height: 40px; }
+.exam-logo-sm img { max-height: 32px; }
+
+/* Test-series card layout (inside the existing .exam-tile button) */
+.tile-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: space-between;
+}
+.tile-breakdown {
+  margin: 8px 0 4px;
+  font-size: 0.85rem;
+  color: var(--text);
+}
+.tile-breakdown div { margin: 2px 0; }
+.tile-cta {
+  margin-top: 10px;
+  font-weight: 800;
+  color: var(--cat-text);
+  font-size: 0.9rem;
+}
+
+/* Why MockMantra */
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-bottom: 8px;
+}
+@media (min-width: 640px) {
+  .why-grid { grid-template-columns: repeat(4, 1fr); }
+}
+.why-item {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px;
+  box-shadow: var(--shadow);
+}
+.why-item .why-icon { font-size: 1.4rem; }
+.why-item h4 { margin: 6px 0 4px; color: var(--heading); font-size: 0.95rem; }
+.why-item p { margin: 0; font-size: 0.85rem; color: var(--muted); }

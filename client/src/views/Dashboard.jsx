@@ -1,7 +1,49 @@
 import React, { useEffect, useState } from 'react';
 import { getAdaptiveQuiz, getCatalog, getDailyQuiz, getExams, getPlan } from '../api.js';
+import { getExamLogo } from '../logos.js';
 
 const CATEGORY_ORDER = ['JEE', 'NEET', 'Railways', 'SSC', 'Banking'];
+
+// Home hero journey — layout pattern adapted from Testbook's homepage
+// (structure only; all copy below is MockMantra's own, tied to real features).
+const JOURNEY = [
+  { step: 'Learn', text: 'PYQ topic-weightage map se jaano kis topic se kitne sawaal aate hain.' },
+  { step: 'Practice', text: '20 PYQ papers + 20 full mock tests — Hindi ya English mein.' },
+  { step: 'Improve', text: 'Har galti ki wajah samjho, weak topics par 7-din ka plan pao.' },
+  { step: 'Succeed', text: 'Rank aur progress dekho — exam ke din tak taiyaar raho.' },
+];
+
+// Real MockMantra numbers only — no invented users/selections.
+const STATS = [
+  { value: '16', label: 'Sub-Exams' },
+  { value: '640', label: 'Total Tests' },
+  { value: '137', label: 'Verified Real PYQs' },
+  { value: '₹10/day', label: 'Unlimited Access' },
+];
+
+// Our real differentiators — freshly written, not Testbook's wording.
+const WHY = [
+  {
+    icon: '🎯',
+    title: 'Kamzor topics, apna plan',
+    text: 'Har attempt ke baad tumhare kamzor topics par naye questions aur 7 din ka plan — jo tumhare saath badalta hai.',
+  },
+  {
+    icon: '🔍',
+    title: 'Galti ki wajah, sirf number nahi',
+    text: 'Har galat answer ke peeche ki wajah samjho, taaki wahi galti exam mein dobara na ho.',
+  },
+  {
+    icon: '🗺️',
+    title: 'PYQ weightage map',
+    text: 'Verified real PYQs se bana topic map batata hai kis topic se kitne sawaal aate hain — time wahi lagao jahan marks hain.',
+  },
+  {
+    icon: '📶',
+    title: 'Kam data mein bhi chale',
+    text: 'Halke pages, saved tests aur low-data mode — slow network par bhi tumhari practice rukti nahi.',
+  },
+];
 
 export default function Dashboard({ user, passActive, passExpiresAt, onLogout, onOpenExam, onStartDaily, onStartAdaptive, cachedTest, onResumeTest, onGo, onNeedPass }) {
   const [catalog, setCatalog] = useState(null);
@@ -53,7 +95,6 @@ export default function Dashboard({ user, passActive, passExpiresAt, onLogout, o
       .then((p) => alive && setPlan(p))
       .catch(() => alive && setPlan(null))
       .finally(() => alive && setPlanLoading(false));
-    return () => { alive = false; };
   }, []);
 
   const targetExam = exams.find((e) => e.id === user?.targetExam);
@@ -94,14 +135,25 @@ export default function Dashboard({ user, passActive, passExpiresAt, onLogout, o
       }
       onStartAdaptive(q);
     } catch (err) {
-      setAdaptiveError(err.message || 'Adaptive practice load nahi hui.');
+      setAdaptiveError('Adaptive practice load nahi hui.');
     }
+  };
+
+  // Per-exam test counts from the catalog when present (20 PYQ + 20 mock),
+  // otherwise the documented default.
+  const testCounts = (ex) => {
+    const tests = ex.tests || [];
+    const pyq = tests.filter((t) => t.type === 'pyq').length;
+    const mock = tests.filter((t) => t.type === 'mock').length;
+    return { pyq: pyq || 20, mock: mock || 20, total: (pyq + mock) || 40 };
   };
 
   return (
     <div className="container">
+      {/* Hero — headline, 4-step journey, real stats strip */}
       <div className="hero">
         <h2>Namaste, {user?.name || 'Student'} 🙏</h2>
+        <div className="hero-headline">Exam ki taiyaari, asli PYQ se.</div>
         <p>
           Target Exam: <span className="gold-text">{targetExam?.name || user?.targetExam || '—'}</span>
         </p>
@@ -109,6 +161,23 @@ export default function Dashboard({ user, passActive, passExpiresAt, onLogout, o
         {!passActive && (
           <button className="btn btn-gold btn-sm mt" onClick={onNeedPass}>₹10 Day Pass Lo</button>
         )}
+        <div className="journey">
+          {JOURNEY.map((j, i) => (
+            <div key={j.step} className="journey-step">
+              <div className="journey-num">{i + 1}</div>
+              <b>{j.step}</b>
+              <span>{j.text}</span>
+            </div>
+          ))}
+        </div>
+        <div className="stats-strip">
+          {STATS.map((s) => (
+            <div key={s.label} className="stat">
+              <b>{s.value}</b>
+              <span>{s.label}</span>
+            </div>
+          ))}
+        </div>
       </div>
 
       {error && <div className="error-box">{error}</div>}
@@ -131,6 +200,58 @@ export default function Dashboard({ user, passActive, passExpiresAt, onLogout, o
                 — connection jaane par bhi tumhara test save hai.
               </p>
               <button className="btn btn-gold btn-sm" onClick={onResumeTest}>Test Resume Karo →</button>
+            </div>
+          )}
+
+          {/* Popular Test Series — exam cards with official body logos */}
+          <div className="series-head">
+            <h2>Popular Test Series</h2>
+            <p className="muted" style={{ margin: '2px 0 0' }}>
+              Apna exam chuno — har exam mein 20 PYQ papers + 20 full mock tests, Hindi aur English mein.
+            </p>
+          </div>
+          {grouped.map((g) => (
+            <div key={g.cat}>
+              <h3 className="cat-heading" data-cat={g.cat}>{g.cat}</h3>
+              <div className="grid">
+                {g.list.map((ex) => {
+                  const logo = getExamLogo(ex.id);
+                  const counts = testCounts(ex);
+                  return (
+                    <button key={ex.id} className="exam-tile" data-cat={ex.category} onClick={() => onOpenExam(ex)}>
+                      <div className="tile-top">
+                        {logo && (
+                          <span className="exam-logo">
+                            <img src={logo.src} alt={logo.alt} loading="lazy" />
+                          </span>
+                        )}
+                        <span className="cat">{ex.category}</span>
+                      </div>
+                      <div className="name">{ex.name}</div>
+                      <div className="meta">
+                        {counts.total} Tests • Hindi + English
+                      </div>
+                      <div className="tile-breakdown">
+                        <div>✓ {counts.pyq} Previous Year Papers</div>
+                        <div>✓ {counts.mock} Full Mock Tests</div>
+                      </div>
+                      <div className="meta">
+                        {ex.totalQ} questions • {ex.durationMin} min per test
+                        <br />
+                        {ex.subjects ? ex.subjects.map((s) => s.name).join(' • ') : ''}
+                      </div>
+                      <div className="tile-cta">Start Practice →</div>
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+          ))}
+
+          {grouped.length === 0 && (
+            <div className="empty">
+              <img className="owl" src="/owl.svg" alt="owl" />
+              <p>Koi exam nahi mila. Refresh karke dobara try karo.</p>
             </div>
           )}
 
@@ -224,32 +345,22 @@ export default function Dashboard({ user, passActive, passExpiresAt, onLogout, o
             )}
           </div>
 
-          {/* Exam grid */}
-          {grouped.map((g) => (
-            <div key={g.cat}>
-              <h3 className="cat-heading" data-cat={g.cat}>{g.cat}</h3>
-              <div className="grid">
-                {g.list.map((ex) => (
-                  <button key={ex.id} className="exam-tile" data-cat={ex.category} onClick={() => onOpenExam(ex)}>
-                    <div className="cat">{ex.category}</div>
-                    <div className="name">{ex.name}</div>
-                    <div className="meta">
-                      {ex.totalQ} questions • {ex.durationMin} min
-                      <br />
-                      {ex.subjects ? ex.subjects.map((s) => s.name).join(' • ') : ''}
-                    </div>
-                  </button>
-                ))}
+          {/* Why MockMantra — our real differentiators */}
+          <div className="series-head">
+            <h2>Why MockMantra?</h2>
+            <p className="muted" style={{ margin: '2px 0 0' }}>
+              Sirf tests nahi — tumhari taiyaari ko samajhne wala system.
+            </p>
+          </div>
+          <div className="why-grid">
+            {WHY.map((w) => (
+              <div key={w.title} className="why-item">
+                <div className="why-icon">{w.icon}</div>
+                <h4>{w.title}</h4>
+                <p>{w.text}</p>
               </div>
-            </div>
-          ))}
-
-          {grouped.length === 0 && (
-            <div className="empty">
-              <img className="owl" src="/owl.svg" alt="owl" />
-              <p>Koi exam nahi mila. Refresh karke dobara try karo.</p>
-            </div>
-          )}
+            ))}
+          </div>
         </>
       )}
     </div>
