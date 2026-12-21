@@ -155,6 +155,78 @@ export const EXAMS = [
       { name: 'Reasoning Ability', count: 35 },
       { name: 'English Language', count: 30 }
     ]
+  },
+  {
+    id: 'upsc-prelims', name: 'UPSC Prelims (GS Paper I)', category: 'UPSC',
+    totalQ: 100, durationMin: 120, marksPerQ: 2, negativeMark: 0.66, totalMarks: 200,
+    subjects: [
+      { name: 'History', count: 15 },
+      { name: 'Polity', count: 20 },
+      { name: 'Geography', count: 15 },
+      { name: 'Economy', count: 15 },
+      { name: 'Environment & Science', count: 15 },
+      { name: 'Current Affairs', count: 20 }
+    ]
+  },
+  {
+    id: 'upsc-mains', name: 'UPSC Mains (MCQ Practice)', category: 'UPSC',
+    totalQ: 100, durationMin: 180, marksPerQ: 2, negativeMark: 0, totalMarks: 200,
+    subjects: [
+      { name: 'History', count: 20 },
+      { name: 'Polity', count: 20 },
+      { name: 'Geography', count: 15 },
+      { name: 'Economy', count: 15 },
+      { name: 'Ethics', count: 15 },
+      { name: 'Current Affairs', count: 15 }
+    ]
+  },
+  {
+    id: 'state-pcs-prelims', name: 'State PCS Prelims', category: 'State PCS',
+    totalQ: 100, durationMin: 120, marksPerQ: 2, negativeMark: 0.66, totalMarks: 200,
+    subjects: [
+      { name: 'History', count: 20 },
+      { name: 'Polity', count: 20 },
+      { name: 'Geography', count: 20 },
+      { name: 'Economy', count: 15 },
+      { name: 'General Science', count: 15 },
+      { name: 'Current Affairs', count: 10 }
+    ]
+  },
+  {
+    id: 'state-pcs-mains', name: 'State PCS Mains (MCQ Practice)', category: 'State PCS',
+    totalQ: 100, durationMin: 180, marksPerQ: 2, negativeMark: 0, totalMarks: 200,
+    subjects: [
+      { name: 'History', count: 20 },
+      { name: 'Polity', count: 20 },
+      { name: 'Geography', count: 20 },
+      { name: 'Economy', count: 15 },
+      { name: 'Ethics', count: 10 },
+      { name: 'Current Affairs', count: 15 }
+    ]
+  },
+  {
+    id: 'bpsc-prelims', name: 'BPSC Prelims', category: 'BPSC',
+    totalQ: 150, durationMin: 120, marksPerQ: 1, negativeMark: 0.25, totalMarks: 150,
+    subjects: [
+      { name: 'History', count: 25 },
+      { name: 'Polity', count: 25 },
+      { name: 'Geography', count: 25 },
+      { name: 'Economy', count: 20 },
+      { name: 'General Science', count: 35 },
+      { name: 'Bihar Special', count: 20 }
+    ]
+  },
+  {
+    id: 'bpsc-mains', name: 'BPSC Mains (MCQ Practice)', category: 'BPSC',
+    totalQ: 100, durationMin: 180, marksPerQ: 2, negativeMark: 0, totalMarks: 200,
+    subjects: [
+      { name: 'History', count: 20 },
+      { name: 'Polity', count: 20 },
+      { name: 'Geography', count: 15 },
+      { name: 'Economy', count: 15 },
+      { name: 'Ethics', count: 10 },
+      { name: 'Bihar Special', count: 20 }
+    ]
   }
 ];
 
@@ -162,7 +234,8 @@ export function getExam(id) {
   return EXAMS.find((e) => e.id === id) || null;
 }
 
-export const CATEGORIES = [...new Set(EXAMS.map((e) => e.category))];
+export const CATEGORY_ORDER = ['JEE', 'NEET', 'UPSC', 'State PCS', 'BPSC', 'SSC', 'Railways', 'Banking'];
+export const CATEGORIES = CATEGORY_ORDER.filter((c) => EXAMS.some((e) => e.category === c));
 
 // A test paper id: `${examId}:${type}:${num}` where type is 'pyq' | 'mock', num 1..20.
 export function testId(examId, type, num) {

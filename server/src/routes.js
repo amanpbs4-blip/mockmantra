@@ -2,22 +2,24 @@
 import express from 'express';
 import crypto from 'node:crypto';
 import { db, getUserById, getUserByPhone, publicUser } from './db.js';
-import { EXAMS, getExam, testId, parseTestId } from './exams.js';
+import { EXAMS, CATEGORIES, getExam, testId, parseTestId } from './exams.js';
 import {
-  buildPaper, buildTopicQuiz, buildDailyQuiz, buildAdaptiveQuiz,
+  buildPaper, buildTopicQuiz, buildDailyQuiz, buildAdaptiveQuiz, buildCurrentAffairsQuiz,
   getQuestionsByTestId, gradeQuestions, publicQuestion, pyqCountFor,
   realPyqByExam, istDateStr, subjectForTopic
 } from './questions.js';
 import { topicListForSubject } from './generator.js';
 import { sendOtpSms, demoMode } from './sms.js';
-import { createOrder, verifyRazorpayPayment, PASS_DURATION_MS } from './payments.js';
+import { createOrder, verifyRazorpayPayment, PASS_PLANS, getPlan } from './payments.js';
+import { CURRENT_AFFAIRS, EXAM_NOTES } from './content.js';
+import { buildNotesPdf } from './pdf.js';
 
 export const router = express.Router();
 
 const OTP_TTL_MS = 5 * 60 * 1000;
 // Login sessions last 30 calendar months. They are refreshed on every
 // authenticated request (sliding expiry), so a user who keeps using the app
-// is never logged out. The Rs 10 day pass is SEPARATE from the login
+// is never logged out. The pass is SEPARATE from the login
 // session — it still lasts 24 hours (see PASS_DURATION_MS in payments.js)
 // and only gates tests, never the login itself.
 function sessionExpiresAt(fromMs = Date.now()) {
@@ -26,11 +28,20 @@ function sessionExpiresAt(fromMs = Date.now()) {
   return d.getTime();
 }
 const REASONS = {
-  concept: 'Concept nahi aata',
+  concept: 'Concept not clear',
   silly: 'Silly mistake',
-  time: 'Time khatam',
-  guess: 'Guess kiya tha'
+  time: 'Ran out of time',
+  guess: 'Guessed the answer'
 };
+
+// Freemium rule (21 Dec 2026): without a pass, exactly ONE test per exam
+// stays open (Mock Test 1) so students can explore the app. Everything
+// else unlocks with any pass plan. Payment is asked only when a locked
+// test is opened — never right after login.
+export const FREE_TEST = { type: 'mock', num: 1 };
+export function isFreeTest(type, num) {
+  return type === FREE_TEST.type && Number(num) === FREE_TEST.num;
+}
 
 function err(res, status, message) {
   return res.status(status).json({ ok: false, error: message });
@@ -43,10 +54,18 @@ function normalizePhone(raw) {
 }
 
 function passStatus(userId) {
-  const row = db.prepare('SELECT expires_at FROM passes WHERE user_id = ?').get(userId);
-  if (!row) return { active: false, expiresAt: null };
+  const row = db.prepare('SELECT * FROM passes WHERE user_id = ?').get(userId);
+  if (!row) return { active: false, expiresAt: null, planId: null, priceRupees: null, durationDays: null, activatedAt: null, daysLeft: 0 };
   const active = row.expires_at > Date.now();
-  return { active, expiresAt: active ? new Date(row.expires_at).toISOString() : null };
+  return {
+    active,
+    expiresAt: new Date(row.expires_at).toISOString(),
+    planId: row.plan_id || null,
+    priceRupees: row.price_rupees ?? null,
+    durationDays: row.duration_days ?? null,
+    activatedAt: row.activated_at ? new Date(row.activated_at).toISOString() : null,
+    daysLeft: active ? Math.ceil((row.expires_at - Date.now()) / 86400000) : 0
+  };
 }
 
 function auth(req, res, next) {
@@ -103,7 +122,7 @@ router.post('/auth/verify-otp', (req, res) => {
   }
   if (row.code !== otp) {
     db.prepare('UPDATE otps SET attempts = attempts + 1 WHERE phone = ?').run(phone);
-    return err(res, 401, 'Galat OTP. Please try again.');
+    return err(res, 401, 'Incorrect OTP. Please try again.');
   }
   db.prepare('DELETE FROM otps WHERE phone = ?').run(phone);
   let user = getUserByPhone(phone);
@@ -125,6 +144,8 @@ router.get('/auth/session', auth, (req, res) => {
     user: publicUser(req.user),
     passActive: pass.active,
     passExpiresAt: pass.expiresAt,
+    pass,
+    plans: PASS_PLANS,
     // Login session expiry (30 months, refreshed on every authenticated
     // request). The client shows the payment step only when passActive is
     // false — never just because the user reopened the app.
@@ -145,19 +166,56 @@ router.post('/profile', auth, (req, res) => {
   const name = String(req.body?.name || '').trim();
   const email = String(req.body?.email || '').trim();
   const targetExam = String(req.body?.targetExam || '').trim();
+  const dob = String(req.body?.dob || '').trim() || null;
+  let selectedExams = Array.isArray(req.body?.selectedExams)
+    ? req.body.selectedExams.filter((id) => getExam(id))
+    : [];
   if (name.length < 2) return err(res, 400, 'Please enter your name');
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return err(res, 400, 'Please enter a valid email address');
   if (!getExam(targetExam)) return err(res, 400, 'Please choose the exam you are preparing for');
-  db.prepare('UPDATE users SET name = ?, email = ?, target_exam = ? WHERE id = ?')
-    .run(name, email, targetExam, req.user.id);
+  if (dob && !/^\d{4}-\d{2}-\d{2}$/.test(dob)) return err(res, 400, 'Please enter a valid date of birth');
+  if (!selectedExams.includes(targetExam)) selectedExams = [targetExam, ...selectedExams];
+  db.prepare('UPDATE users SET name = ?, email = ?, target_exam = ?, dob = ?, selected_exams = ? WHERE id = ?')
+    .run(name, email, targetExam, dob, JSON.stringify(selectedExams), req.user.id);
   res.json({ ok: true, user: publicUser(getUserById(req.user.id)) });
+});
+
+// Full profile: personal details + performance + pass details.
+router.get('/profile/me', auth, (req, res) => {
+  const rows = db.prepare('SELECT * FROM attempts WHERE user_id = ? ORDER BY created_at ASC').all(req.user.id);
+  const totalAttempts = rows.length;
+  const avgAccuracy = totalAttempts ? Math.round((rows.reduce((a, r) => a + r.accuracy, 0) / totalAttempts) * 10) / 10 : 0;
+  const avgScorePct = totalAttempts
+    ? Math.round((rows.reduce((a, r) => a + (r.max_score ? (r.score / r.max_score) * 100 : 0), 0) / totalAttempts) * 10) / 10
+    : 0;
+  const byExamMap = {};
+  for (const r of rows) {
+    byExamMap[r.exam] = byExamMap[r.exam] || { exam: r.exam, attempts: 0, totalAcc: 0 };
+    byExamMap[r.exam].attempts++;
+    byExamMap[r.exam].totalAcc += r.accuracy;
+  }
+  res.json({
+    user: publicUser(req.user),
+    pass: passStatus(req.user.id),
+    plans: PASS_PLANS,
+    performance: {
+      totalAttempts,
+      avgAccuracy,
+      avgScorePct,
+      streak: getStreak(req.user.id),
+      byExam: Object.values(byExamMap).map((e) => ({
+        exam: e.exam, examName: getExam(e.exam)?.name || e.exam,
+        attempts: e.attempts, avgAccuracy: Math.round((e.totalAcc / e.attempts) * 10) / 10
+      }))
+    }
+  });
 });
 
 // ---------------------------------------------------------------------------
 // Exams & catalogue
 // ---------------------------------------------------------------------------
 router.get('/exams', (req, res) => {
-  res.json({ exams: EXAMS });
+  res.json({ exams: EXAMS, categories: CATEGORIES, plans: PASS_PLANS });
 });
 
 router.get('/catalog', auth, (req, res) => {
@@ -173,19 +231,23 @@ router.get('/catalog', auth, (req, res) => {
           totalQ: exam.totalQ,
           durationMin: exam.durationMin,
           pyqCount: type === 'pyq' ? pyqCountFor(exam.id, num) : 0,
-          locked: !pass.active
+          free: isFreeTest(type, num),
+          locked: !pass.active && !isFreeTest(type, num)
         });
       }
     }
     return { ...exam, tests };
   });
-  res.json({ passActive: pass.active, passExpiresAt: pass.expiresAt, streak: getStreak(req.user.id), exams });
+  res.json({ passActive: pass.active, passExpiresAt: pass.expiresAt, pass, plans: PASS_PLANS, categories: CATEGORIES, streak: getStreak(req.user.id), exams });
 });
 
 // ---------------------------------------------------------------------------
 // Tests
 // ---------------------------------------------------------------------------
-router.get('/tests/:exam/:type/:num', auth, requirePass, (req, res) => {
+router.get('/tests/:exam/:type/:num', auth, (req, res) => {
+  if (!passStatus(req.user.id).active && !isFreeTest(req.params.type, req.params.num)) {
+    return err(res, 403, 'pass_required');
+  }
   const paper = buildPaper(req.params.exam, req.params.type, Number(req.params.num));
   if (!paper) return err(res, 404, 'Test not found');
   res.json({ test: paper.test, questions: paper.questions.map(publicQuestion) });
@@ -197,7 +259,7 @@ router.get('/tests/:exam/:type/:num', auth, requirePass, (req, res) => {
 function attemptAnalysis(row) {
   const built = getQuestionsByTestId(row.test_id);
   if (!built) return null;
-  const exam = getExam(built.exam) || getExam(row.exam);
+  const exam = getExam(built.exam) || getExam(row.exam) || { totalQ: built.questions.length, marksPerQ: 1, negativeMark: 0 };
   const answers = JSON.parse(row.answers_json || '{}');
   let questions = built.questions;
   let examForGrade = exam;
@@ -227,7 +289,9 @@ router.post('/attempts/submit', auth, (req, res) => {
   const { testId: testIdStr, kind = 'test', answers = {}, timeTakenSec = 0, parentAttemptId = null } = req.body || {};
   const built = getQuestionsByTestId(String(testIdStr || ''));
   if (!built) return err(res, 404, 'Test not found');
-  const exam = getExam(built.exam);
+  const exam = getExam(built.exam) || (built.exam === 'current-affairs'
+    ? { id: 'current-affairs', name: 'Current Affairs', totalQ: built.questions.length, marksPerQ: 1, negativeMark: 0 }
+    : null);
   if (!exam) return err(res, 404, 'Exam not found');
   let questions = built.questions;
   let examForGrade = exam;
@@ -433,7 +497,7 @@ function weakestTopics(userId, examId, count = 3) {
     const fam = s.name.toLowerCase().includes('english') ? 'english'
       : s.name.toLowerCase().includes('reason') ? 'reasoning'
       : s.name.toLowerCase().includes('science') ? 'science'
-      : s.name.toLowerCase().includes('awareness') || s.name.toLowerCase().includes('knowledge') ? 'ga'
+      : ['awareness', 'knowledge', 'history', 'polity', 'geography', 'economy', 'ethics', 'bihar', 'current'].some((k) => s.name.toLowerCase().includes(k)) ? 'ga'
       : 'quant';
     for (const t of FALLBACK_TOPICS[fam]) {
       if (!picked.includes(t) && !fallbacks.includes(t)) fallbacks.push(t);
@@ -584,11 +648,52 @@ router.get('/exams/:id/weightage', auth, (req, res) => {
 });
 
 // ---------------------------------------------------------------------------
-// Payments / day pass
+// Current affairs + revision notes (PDF)
 // ---------------------------------------------------------------------------
+router.get('/current-affairs', auth, (req, res) => {
+  const tag = String(req.query.tag || '');
+  const items = tag ? CURRENT_AFFAIRS.filter((i) => (i.tags || []).includes(tag)) : CURRENT_AFFAIRS;
+  res.json({ items, passActive: passStatus(req.user.id).active });
+});
+
+router.get('/quiz/current-affairs', auth, requirePass, (req, res) => {
+  const quiz = buildCurrentAffairsQuiz();
+  const attempted = db.prepare("SELECT id FROM attempts WHERE user_id = ? AND kind = 'current-affairs' AND test_id = ?").get(req.user.id, quiz.quizId);
+  res.json({
+    quizId: quiz.quizId, date: quiz.date, exam: quiz.exam,
+    questions: quiz.questions.map(publicQuestion),
+    attempted: Boolean(attempted)
+  });
+});
+
+router.get('/notes', auth, (req, res) => {
+  res.json({
+    notes: Object.entries(EXAM_NOTES).map(([category, n]) => ({
+      category, title: n.title, sections: (n.sections || []).map((s) => s.heading)
+    }))
+  });
+});
+
+router.get('/notes/:category/pdf', auth, (req, res) => {
+  const category = decodeURIComponent(req.params.category);
+  const notes = EXAM_NOTES[category];
+  if (!notes) return err(res, 404, 'Notes not found for this exam');
+  const pdf = buildNotesPdf({ title: notes.title, subtitle: `${category} - Key Revision Notes`, sections: notes.sections });
+  res.setHeader('Content-Type', 'application/pdf');
+  res.setHeader('Content-Disposition', `attachment; filename="MockMantra-${category.replace(/[^A-Za-z0-9]+/g, '-')}-Notes.pdf"`);
+  res.send(pdf);
+});
+
+// ---------------------------------------------------------------------------
+// Payments / pass plans
+// ---------------------------------------------------------------------------
+router.get('/payments/plans', (req, res) => {
+  res.json({ plans: PASS_PLANS });
+});
+
 router.post('/payments/create-order', auth, async (req, res) => {
   try {
-    const order = await createOrder();
+    const order = await createOrder(req.body?.planId);
     res.json(order);
   } catch (e) {
     console.error('[payments]', e);
@@ -597,20 +702,27 @@ router.post('/payments/create-order', auth, async (req, res) => {
 });
 
 router.post('/pass/activate', auth, (req, res) => {
-  const { method, paymentId, orderId, signature } = req.body || {};
+  const { method, paymentId, orderId, signature, planId } = req.body || {};
+  const plan = getPlan(planId);
   if (method === 'razorpay') {
     if (!paymentId || !orderId || !signature) return err(res, 400, 'Payment details missing');
     if (!verifyRazorpayPayment(orderId, paymentId, signature)) return err(res, 400, 'Payment verification failed');
   } else if (method !== 'demo') {
     return err(res, 400, 'Unknown payment method');
   }
-  const expiresAt = Date.now() + PASS_DURATION_MS;
-  db.prepare('INSERT INTO passes (user_id, expires_at) VALUES (?, ?) ON CONFLICT(user_id) DO UPDATE SET expires_at = excluded.expires_at')
-    .run(req.user.id, expiresAt);
-  res.json({ ok: true, passExpiresAt: new Date(expiresAt).toISOString() });
+  // Stack on top of any remaining pass time instead of wasting it.
+  const current = passStatus(req.user.id);
+  const base = current.active ? new Date(current.expiresAt).getTime() : Date.now();
+  const expiresAt = base + plan.durationDays * 86400000;
+  db.prepare(`INSERT INTO passes (user_id, expires_at, plan_id, price_rupees, duration_days, activated_at)
+    VALUES (?, ?, ?, ?, ?, ?)
+    ON CONFLICT(user_id) DO UPDATE SET expires_at = excluded.expires_at, plan_id = excluded.plan_id,
+      price_rupees = excluded.price_rupees, duration_days = excluded.duration_days, activated_at = excluded.activated_at`)
+    .run(req.user.id, expiresAt, plan.id, plan.priceRupees, plan.durationDays, Date.now());
+  res.json({ ok: true, passExpiresAt: new Date(expiresAt).toISOString(), pass: passStatus(req.user.id) });
 });
 
 router.get('/pass/status', auth, (req, res) => {
   const pass = passStatus(req.user.id);
-  res.json({ active: pass.active, expiresAt: pass.expiresAt });
+  res.json({ active: pass.active, expiresAt: pass.expiresAt, pass, plans: PASS_PLANS });
 });

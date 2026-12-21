@@ -58,5 +58,5 @@ const PORT = Number(process.env.PORT || 5000);
 app.listen(PORT, () => {
   console.log(`[mockmantra] API listening on http://localhost:${PORT}`);
   console.log(`[mockmantra] OTP mode: ${process.env.DEMO_OTP === 'false' ? 'REAL SMS' : 'DEMO (code shown on screen)'}`);
-  console.log(`[mockmantra] Payments: ${process.env.RAZORPAY_KEY_ID ? 'Razorpay live' : 'DEMO (Rs 10 pass activates instantly)'}`);
+  console.log(`[mockmantra] Payments: ${process.env.RAZORPAY_KEY_ID ? 'Razorpay live' : 'DEMO (pass activates instantly)'}`);
 });

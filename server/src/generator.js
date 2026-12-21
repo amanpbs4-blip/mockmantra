@@ -422,6 +422,47 @@ const IDIOMS = [
   ['A piece of cake', 'Very easy', 'A sweet dish', 'A hard task', 'A big cake', 'बहुत आसान', 'बहुत आसान काम', 'मीठा व्यंजन', 'कठिन काम', 'बड़ा केक']
 ];
 
+
+// Extra English vocabulary (freshly written) so a 25-30 question English
+// section can be built without repeating a question.
+SYNONYMS.push(
+  ['Ancient', 'Very old', 'Modern', 'New', 'Recent', 'प्राचीन', 'बहुत पुराना', 'आधुनिक', 'नया', 'हाल का'],
+  ['Victory', 'Win', 'Defeat', 'Loss', 'Failure', 'जीत', 'विजय', 'हार', 'हानि', 'असफलता'],
+  ['Difficult', 'Hard', 'Easy', 'Simple', 'Light', 'कठिन', 'मुश्किल', 'आसान', 'सरल', 'हल्का'],
+  ['Famous', 'Well-known', 'Unknown', 'Hidden', 'Ordinary', 'प्रसिद्ध', 'जाना-पहचाना', 'अज्ञात', 'छिपा', 'साधारण'],
+  ['Dangerous', 'Risky', 'Safe', 'Harmless', 'Calm', 'खतरनाक', 'जोखिमभरा', 'सुरक्षित', 'हानिरहित', 'शांत'],
+  ['Intelligent', 'Smart', 'Foolish', 'Dull', 'Slow', 'बुद्धिमान', 'चतुर', 'मूर्ख', 'मंद', 'धीमा'],
+  ['Angry', 'Furious', 'Calm', 'Happy', 'Pleased', 'क्रोधित', 'गुस्सैल', 'शांत', 'खुश', 'प्रसन्न'],
+  ['Silent', 'Quiet', 'Noisy', 'Loud', 'Busy', 'मौन', 'शांत', 'शोरगुल', 'तेज़ आवाज़', 'व्यस्त'],
+  ['Victorious', 'Successful', 'Defeated', 'Weak', 'Tired', 'विजयी', 'सफल', 'पराजित', 'कमजोर', 'थका'],
+  ['Essential', 'Necessary', 'Useless', 'Optional', 'Extra', 'आवश्यक', 'ज़रूरी', 'बेकार', 'वैकल्पिक', 'अतिरिक्त']
+);
+ANTONYMS.push(
+  ['Brave', 'Cowardly', 'Bold', 'Fearless', 'Heroic', 'वीर', 'कायर', 'साहसी', 'निर्भय', 'वीरतापूर्ण'],
+  ['Rich', 'Poor', 'Wealthy', 'Prosperous', 'Affluent', 'अमीर', 'गरीब', 'धनी', 'समृद्ध', 'संपन्न'],
+  ['Early', 'Late', 'Soon', 'Quick', 'Prompt', 'जल्दी', 'देर', 'शीघ्र', 'तेज़', 'तुरंत'],
+  ['Accept', 'Reject', 'Take', 'Receive', 'Agree', 'स्वीकार करना', 'अस्वीकार करना', 'लेना', 'प्राप्त करना', 'सहमत होना'],
+  ['Expand', 'Contract', 'Grow', 'Extend', 'Spread', 'फैलाना', 'सिकोड़ना', 'बढ़ना', 'विस्तार करना', 'फैलना'],
+  ['Permanent', 'Temporary', 'Lasting', 'Stable', 'Fixed', 'स्थायी', 'अस्थायी', 'टिकाऊ', 'स्थिर', 'निश्चित'],
+  ['Victory', 'Defeat', 'Triumph', 'Success', 'Glory', 'विजय', 'पराजय', 'जीत', 'सफलता', 'महिमा'],
+  ['Transparent', 'Opaque', 'Clear', 'Visible', 'Bright', 'पारदर्शी', 'अपारदर्शी', 'स्पष्ट', 'दिखने वाला', 'चमकीला']
+);
+ONE_WORD.push(
+  ['One who does not believe in God', 'Atheist', 'Theist', 'Saint', 'Priest', 'जो ईश्वर में विश्वास नहीं करता', 'नास्तिक', 'आस्तिक', 'संत', 'पुजारी'],
+  ['A place where dead bodies are kept', 'Mortuary', 'Cemetery', 'Hospital', 'Museum', 'जहाँ शव रखे जाते हैं', 'शवगृह', 'कब्रिस्तान', 'अस्पताल', 'संग्रहालय'],
+  ['One who loves mankind', 'Philanthropist', 'Misanthrope', 'Patriot', 'Artist', 'जो मानवता से प्रेम करता है', 'मानवप्रेमी', 'मानवद्वेषी', 'देशभक्त', 'कलाकार'],
+  ['A speech made without preparation', 'Extempore', 'Lecture', 'Debate', 'Sermon', 'बिना तैयारी का भाषण', 'आशुभाषण', 'व्याख्यान', 'वाद-विवाद', 'प्रवचन'],
+  ['One who can speak many languages', 'Polyglot', 'Linguist', 'Orator', 'Translator', 'जो कई भाषाएँ बोल सके', 'बहुभाषी', 'भाषाविद', 'वक्ता', 'अनुवादक'],
+  ['A government by the people', 'Democracy', 'Monarchy', 'Dictatorship', 'Oligarchy', 'जनता द्वारा शासन', 'लोकतंत्र', 'राजतंत्र', 'तानाशाही', 'अल्पतंत्र']
+);
+IDIOMS.push(
+  ['To burn the midnight oil', 'To work late into the night', 'To waste oil', 'To sleep early', 'To light a lamp', 'रात भर मेहनत करना', 'देर रात तक काम करना', 'तेल बर्बाद करना', 'जल्दी सोना', 'दीया जलाना'],
+  ['Under the weather', 'Feeling ill', 'In the rain', 'Very happy', 'Outdoors', 'तबीयत खराब होना', 'बीमार महसूस करना', 'बारिश में', 'बहुत खुश', 'बाहर'],
+  ['To hit the books', 'To start studying', 'To throw books', 'To buy books', 'To close books', 'पढ़ाई शुरू करना', 'अध्ययन शुरू करना', 'किताबें फेंकना', 'किताबें खरीदना', 'किताबें बंद करना'],
+  ['Break the ice', 'To start a conversation', 'To break frozen water', 'To end a friendship', 'To feel cold', 'बातचीत शुरू करना', 'संवाद शुरू करना', 'जमी बर्फ तोड़ना', 'दोस्ती खत्म करना', 'ठंड महसूस करना'],
+  ['Costs an arm and a leg', 'Very expensive', 'Very cheap', 'Painful', 'Free of cost', 'बहुत महँगा होना', 'अत्यधिक महँगा', 'बहुत सस्ता', 'दर्दनाक', 'मुफ्त']
+);
+
 const englishTemplates = [
   function synonym(rng) {
     const [w, syn, ...wrongs] = pick(rng, SYNONYMS);
@@ -632,7 +673,7 @@ const physicsTemplates = [
 
 const chemistryTemplates = [
   function moles(rng) {
-    const mass = pick(rng, [8, 16, 20, 40]), mm = pick(rng, [16, 20, 32, 40]);
+    const mass = pick(rng, [8, 16, 20, 32, 40, 44, 56, 64, 80, 100]), mm = pick(rng, [16, 18, 20, 28, 32, 40, 44, 56]);
     const moles = mass / mm;
     const { options, answer } = numOptions(rng, fmt(moles), [fmt(moles + 0.5), fmt(moles - 0.25), fmt(mass * mm)]);
     return q('Chemistry', 'Mole Concept',
@@ -668,7 +709,7 @@ const chemistryTemplates = [
       `${hi} का परमाणु क्रमांक ${z} है।`);
   },
   function molarity(rng) {
-    const moles = pick(rng, [1, 2, 4]), vol = pick(rng, [1, 2, 4]);
+    const moles = pick(rng, [1, 2, 3, 4, 5, 6, 8]), vol = pick(rng, [1, 2, 4, 5]);
     const m = moles / vol;
     const { options, answer } = numOptions(rng, fmt(m), [fmt(m + 0.5), fmt(m * 2), fmt(moles + vol)]);
     return q('Chemistry', 'Solutions',
@@ -679,7 +720,7 @@ const chemistryTemplates = [
       `मोलरता = मोल/आयतन = ${moles}/${vol} = ${fmt(m)} M।`);
   },
   function gasVolume(rng) {
-    const n = pick(rng, [1, 2, 3]);
+    const n = pick(rng, [1, 2, 3, 4, 5, 0.5, 1.5, 2.5]);
     const v = n * 22.4;
     const { options, answer } = numOptions(rng, fmt(v), [fmt(v + 2.24), fmt(v - 2.24), fmt(n * 24)]);
     return q('Chemistry', 'Gaseous State',
@@ -702,6 +743,86 @@ const chemistryTemplates = [
       opts, opts, opts.indexOf(it.c),
       `${it.c} is a strong acid; it dissociates completely in water.`,
       `${it.hi} एक प्रबल अम्ल है; यह जल में पूर्णतः वियोजित होता है।`);
+  }
+,
+  function percentComposition(rng) {
+    const part = pick(rng, [10, 20, 25, 40, 50]), total = pick(rng, [100, 200, 250, 400]);
+    const pct = (part / total) * 100;
+    const { options, answer } = numOptions(rng, fmt(pct), [fmt(pct + 5), fmt(pct - 5), fmt(part)]);
+    return q('Chemistry', 'Mole Concept',
+      `A compound sample of ${total} g contains ${part} g of an element. What is the percentage of the element in the compound?`,
+      `${total} g के यौगिक नमूने में किसी तत्व के ${part} g हैं। यौगिक में उस तत्व का प्रतिशत कितना है?`,
+      options, options, answer,
+      `Percentage = (mass of element / total mass) x 100 = (${part}/${total}) x 100 = ${fmt(pct)}%.`,
+      `प्रतिशत = (तत्व का द्रव्यमान / कुल द्रव्यमान) x 100 = (${part}/${total}) x 100 = ${fmt(pct)}%।`);
+  },
+  function dilution(rng) {
+    const m1 = pick(rng, [2, 4, 5, 10]), v1 = pick(rng, [50, 100, 200]), v2 = pick(rng, [200, 250, 500, 1000]);
+    const m2 = (m1 * v1) / v2;
+    const { options, answer } = numOptions(rng, fmt(m2), [fmt(m2 * 2), fmt(m2 + 1), fmt(m1)]);
+    return q('Chemistry', 'Solutions',
+      `${v1} mL of a ${m1} M solution is diluted to ${v2} mL. What is the new molarity?`,
+      `${m1} M विलयन के ${v1} mL को ${v2} mL तक तनु किया जाता है। नई मोलरता क्या है?`,
+      options, options, answer,
+      `M1V1 = M2V2, so M2 = (${m1} x ${v1})/${v2} = ${fmt(m2)} M.`,
+      `M1V1 = M2V2, इसलिए M2 = (${m1} x ${v1})/${v2} = ${fmt(m2)} M।`);
+  },
+  function electrons(rng) {
+    const items = [
+      ['Hydrogen', 'हाइड्रोजन', 1], ['Helium', 'हीलियम', 2], ['Lithium', 'लिथियम', 3],
+      ['Boron', 'बोरॉन', 5], ['Fluorine', 'फ्लोरीन', 9], ['Neon', 'नियॉन', 10],
+      ['Magnesium', 'मैग्नीशियम', 12], ['Sulphur', 'गंधक', 16], ['Potassium', 'पोटैशियम', 19],
+      ['Zinc', 'जस्ता', 30], ['Silver', 'चाँदी', 47], ['Lead', 'सीसा', 82]
+    ];
+    const [en, hi, z] = pick(rng, items);
+    const { options, answer } = numOptions(rng, fmt(z), [fmt(z + 1), fmt(z - 1), fmt(z + 2)]);
+    return q('Chemistry', 'Atomic Structure',
+      `How many electrons are there in a neutral atom of ${en}?`,
+      `${hi} के उदासीन परमाणु में कितने इलेक्ट्रॉन होते हैं?`,
+      options, options, answer,
+      `A neutral atom has electrons equal to its atomic number. ${en} has atomic number ${z}, so it has ${z} electrons.`,
+      `उदासीन परमाणु में इलेक्ट्रॉनों की संख्या परमाणु क्रमांक के बराबर होती है। ${hi} का परमाणु क्रमांक ${z} है, इसलिए इसमें ${z} इलेक्ट्रॉन हैं।`);
+  },
+  function oxidationState(rng) {
+    const items = [
+      ['H2O', 'H₂O', '-2'], ['CO2', 'CO₂', '+4'], ['CH4', 'CH₄', '-4'],
+      ['NH3', 'NH₃', '-3'], ['SO2', 'SO₂', '+4'], ['HCl', 'HCl', '-1']
+    ];
+    const [plain, formula, correct] = pick(rng, items);
+    const wrongs = ['+2', '-1', '+1', '-2', '+4'].filter((x) => x !== correct).slice(0, 3);
+    const opts = shuffle(rng, [correct, ...wrongs]);
+    const central = { H2O: 'oxygen', CO2: 'carbon', CH4: 'carbon', NH3: 'nitrogen', SO2: 'sulphur', HCl: 'chlorine' }[plain];
+    return q('Chemistry', 'Redox Reactions',
+      `What is the oxidation number of ${central} in ${formula}?`,
+      `${formula} में ${central} की ऑक्सीकरण संख्या क्या है?`,
+      opts, opts, opts.indexOf(correct),
+      `Using H = +1 and O = -2 and the rule that oxidation numbers sum to zero for a neutral molecule, ${central} in ${formula} works out to ${correct}.`,
+      `H = +1 और O = -2 लेकर तथा उदासीन अणु में ऑक्सीकरण संख्याओं का योग शून्य होने के नियम से, ${formula} में ${central} की ऑक्सीकरण संख्या ${correct} आती है।`);
+  },
+  function halfLife(rng) {
+    const t = pick(rng, [2, 4, 5, 10]), n = pick(rng, [2, 3, 4]);
+    const left = 100 / Math.pow(2, n);
+    const { options, answer } = numOptions(rng, fmt(left), [fmt(left * 2), fmt(100 - left), fmt(left / 2)]);
+    return q('Chemistry', 'Chemical Kinetics',
+      `A radioactive substance has a half-life of ${t} years. What percentage remains after ${t * n} years?`,
+      `एक रेडियोधर्मी पदार्थ की अर्ध-आयु ${t} वर्ष है। ${t * n} वर्षों के बाद कितना प्रतिशत शेष रहेगा?`,
+      options, options, answer,
+      `${t * n} years = ${n} half-lives. Remaining = 100 / 2^${n} = ${fmt(left)}%.`,
+      `${t * n} वर्ष = ${n} अर्ध-आयुएँ। शेष = 100 / 2^${n} = ${fmt(left)}%।`);
+  },
+  function bondOrder(rng) {
+    const items = [
+      ['O2', 'O₂', '2'], ['N2', 'N₂', '3'], ['H2', 'H₂', '1'], ['F2', 'F₂', '1'], ['CO', 'CO', '3']
+    ];
+    const [plain, formula, correct] = pick(rng, items);
+    const wrongs = ['1', '1.5', '2', '2.5', '3'].filter((x) => x !== correct).slice(0, 3);
+    const opts = shuffle(rng, [correct, ...wrongs]);
+    return q('Chemistry', 'Chemical Bonding',
+      `What is the bond order of ${formula}?`,
+      `${formula} का बंध क्रम क्या है?`,
+      opts, opts, opts.indexOf(correct),
+      `From the molecular orbital configuration of ${formula}, bond order = (bonding electrons - antibonding electrons)/2 = ${correct}.`,
+      `${formula} के आणविक कक्षक विन्यास से, बंध क्रम = (बंधी इलेक्ट्रॉन - प्रतिरोधी इलेक्ट्रॉन)/2 = ${correct}।`);
   }
 ];
 
@@ -794,6 +915,8 @@ const jeeMathsTemplates = [
   }
 ];
 
+import { EXTRA_FACT_BANKS } from './factbanks-extra.js';
+
 // ---------------------------------------------------------------------------
 // FACT BANKS (General Awareness, General Science, Botany, Zoology)
 // Format: [topic, qEn, qHi, correct, wrong1, wrong2, wrong3]
@@ -861,13 +984,27 @@ export const FACT_BANKS = {
   ]
 };
 
-// Map fact-bank subjects (GA / Science / Botany / Zoology) to their banks.
+// Merge the extra freshly written banks (more GA/Science/Botany/Zoology +
+// History/Polity/Geography/Economy/Environment/Ethics/Bihar/Current Affairs).
+for (const [subject, entries] of Object.entries(EXTRA_FACT_BANKS)) {
+  FACT_BANKS[subject] = [...(FACT_BANKS[subject] || []), ...entries];
+}
+
+// Map fact-bank subjects to their banks.
 const FACT_SUBJECTS = {
   'General Awareness': 'General Awareness',
   'General Knowledge & Awareness': 'General Awareness',
   'General Science': 'General Science',
   'Botany': 'Botany',
-  'Zoology': 'Zoology'
+  'Zoology': 'Zoology',
+  'History': 'History',
+  'Polity': 'Polity',
+  'Geography': 'Geography',
+  'Economy': 'Economy',
+  'Environment & Science': 'Environment & Science',
+  'Ethics': 'Ethics',
+  'Bihar Special': 'Bihar Special',
+  'Current Affairs': 'Current Affairs'
 };
 
 function factQuestion(rng, subject) {
@@ -876,8 +1013,8 @@ function factQuestion(rng, subject) {
   const [topic, qEn, qHi, correct, ...wrongs] = pick(rng, bank);
   const opts = shuffle(rng, [correct, ...wrongs]);
   return q(subject, topic, qEn, qHi, opts, opts, opts.indexOf(correct),
-    `${correct} is the correct answer.`,
-    `${correct} सही उत्तर है।`);
+    `Step 1: Recall the key fact for this ${topic} question.\nStep 2: Check each option against that fact and eliminate the ones that do not match.\nStep 3: The option that matches is "${correct}".\nAnswer: ${correct}.`,
+    `चरण 1: इस ${topic} प्रश्न से जुड़ा मुख्य तथ्य याद कीजिए।\nचरण 2: प्रत्येक विकल्प को उस तथ्य से मिलाइए और जो मेल न खाएँ उन्हें हटाइए।\nचरण 3: जो विकल्प मेल खाता है वह "${correct}" है।\nउत्तर: ${correct}।`);
 }
 
 // ---------------------------------------------------------------------------
@@ -974,7 +1111,8 @@ export function generateQuestionForTopic(seedStr, subject, topic, examId = '') {
     const [t, qEn, qHi, correct, ...wrongs] = pick(rng, entries);
     const opts = shuffle(rng, [correct, ...wrongs]);
     const out = q(subject, t, qEn, qHi, opts, opts, opts.indexOf(correct),
-      `${correct} is the correct answer.`, `${correct} सही उत्तर है।`);
+      `Step 1: Recall the key fact for this ${t} question.\nStep 2: Eliminate the options that do not match that fact.\nStep 3: The matching option is "${correct}".\nAnswer: ${correct}.`,
+      `चरण 1: इस ${t} प्रश्न का मुख्य तथ्य याद कीजिए।\nचरण 2: जो विकल्प तथ्य से मेल न खाएँ उन्हें हटाइए।\nचरण 3: मेल खाने वाला विकल्प "${correct}" है।\nउत्तर: ${correct}।`);
     out.subject = subject;
     return out;
   }

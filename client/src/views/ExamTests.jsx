@@ -1,14 +1,35 @@
 import React, { useEffect, useState } from 'react';
-import { getWeightage } from '../api.js';
+import { downloadNotesPdf, getCatalog, getWeightage } from '../api.js';
 import { getExamLogo } from '../logos.js';
 
-// Test list for one exam, from GET /api/catalog data.
-// Props: exam (catalog entry with tests[]), passActive, onStartTest(exam, test), onBack, onNeedPass
-export default function ExamTests({ exam, passActive, onStartTest, onBack, onNeedPass }) {
-  const [tab, setTab] = useState('pyq');
+// Test list for one exam. A dropdown at the top switches between the
+// sub-exams of the same category (SSC: CGL/CHSL/GD/MTS, UPSC:
+// Prelims/Mains, JEE: Main/Advanced, and so on).
+export default function ExamTests({ exam: initialExam, passActive, onStartTest, onBack, onNeedPass }) {
+  const [exam, setExam] = useState(initialExam);
+  const [siblings, setSiblings] = useState([]);
+  const [tab, setTab] = useState('mock');
   const [weightage, setWeightage] = useState(null);
   const [weightageLoading, setWeightageLoading] = useState(true);
+  const [downloading, setDownloading] = useState(false);
   const tests = (exam?.tests || []).filter((t) => t.type === tab);
+
+  useEffect(() => { setExam(initialExam); }, [initialExam]);
+
+  useEffect(() => {
+    let alive = true;
+    getCatalog()
+      .then((cat) => {
+        if (!alive) return;
+        const list = (cat.exams || []).filter((e) => e.category === initialExam?.category);
+        setSiblings(list);
+        const fresh = list.find((e) => e.id === initialExam?.id);
+        if (fresh) setExam(fresh);
+      })
+      .catch(() => {});
+    return () => { alive = false; };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   useEffect(() => {
     let alive = true;
@@ -21,9 +42,25 @@ export default function ExamTests({ exam, passActive, onStartTest, onBack, onNee
     return () => { alive = false; };
   }, [exam?.id]);
 
+  const switchExam = (id) => {
+    const next = siblings.find((e) => e.id === id);
+    if (next) setExam(next);
+  };
+
   const openTest = (t) => {
-    if (t.locked || !passActive) return onNeedPass();
+    if (t.locked) return onNeedPass();
     onStartTest(exam, t);
+  };
+
+  const downloadNotes = async () => {
+    setDownloading(true);
+    try {
+      await downloadNotesPdf(exam.category);
+    } catch {
+      alert('Could not download the notes PDF. Please try again.');
+    } finally {
+      setDownloading(false);
+    }
   };
 
   const logo = getExamLogo(exam?.id);
@@ -44,34 +81,61 @@ export default function ExamTests({ exam, passActive, onStartTest, onBack, onNee
             </p>
           </div>
         </div>
-        <button className="btn btn-outline btn-sm" onClick={onBack}>← Saare Exams</button>
+        <button className="btn btn-outline btn-sm" onClick={onBack}>← All Exams</button>
       </div>
+
+      {siblings.length > 1 && (
+        <div className="card cat-picker">
+          <div className="field">
+            <label htmlFor="subexam">{exam?.category} — Select Paper</label>
+            <select id="subexam" value={exam?.id || ''} onChange={(e) => switchExam(e.target.value)}>
+              {siblings.map((ex) => (
+                <option key={ex.id} value={ex.id}>{ex.name}</option>
+              ))}
+            </select>
+          </div>
+          <div className="subexam-row">
+            {siblings.map((ex) => (
+              <button
+                key={ex.id}
+                className={`subexam-chip ${ex.id === exam?.id ? 'active' : ''}`}
+                onClick={() => switchExam(ex.id)}
+              >
+                {ex.name}
+              </button>
+            ))}
+          </div>
+        </div>
+      )}
 
       {!passActive && (
         <div className="info-box">
-          🔒 Tests locked hain — pehle <b>₹10 Day Pass</b> lo, phir saare 40 tests (20 PYQ + 20 Mock) unlimited milega.
-          <div className="mt"><button className="btn btn-gold btn-sm" onClick={onNeedPass}>₹10 Day Pass Lo</button></div>
+          <b>Mock Test 1 is free</b> — start it right away, no payment needed.
+          All other tests unlock with a pass starting at ₹9.
+          <div className="mt"><button className="btn btn-gold btn-sm" onClick={onNeedPass}>View Plans — from ₹9</button></div>
         </div>
       )}
 
       <div className="row mb">
-        <button className={`btn btn-sm ${tab === 'pyq' ? 'btn-gold' : 'btn-outline'}`} onClick={() => setTab('pyq')}>
-          Previous Year Papers (20)
-        </button>
         <button className={`btn btn-sm ${tab === 'mock' ? 'btn-gold' : 'btn-outline'}`} onClick={() => setTab('mock')}>
           New Mock Tests (20)
         </button>
+        <button className={`btn btn-sm ${tab === 'pyq' ? 'btn-gold' : 'btn-outline'}`} onClick={() => setTab('pyq')}>
+          Previous Year Papers (20)
+        </button>
+        <button className="btn btn-outline btn-sm" onClick={downloadNotes} disabled={downloading}>
+          {downloading ? 'Downloading…' : '📄 Notes PDF'}
+        </button>
       </div>
 
-      {/* PYQ topic-weightage map — ranked by real-PYQ frequency */}
       <div className="card">
-        <h3 style={{ margin: 0 }}>📊 Topic Weightage — Real PYQ mein kya aata hai</h3>
+        <h3 style={{ margin: 0 }}>📊 Topic Weightage — What Real PYQs Ask</h3>
         {weightageLoading ? (
           <div className="mt"><div className="skeleton" style={{ height: 20 }} /><div className="skeleton" style={{ height: 20, marginTop: 8 }} /></div>
         ) : weightage && weightage.topics && weightage.topics.length > 0 ? (
           <>
             <p className="muted" style={{ margin: '4px 0 10px' }}>
-              {weightage.totalRealPyqs} verified real PYQs ke basis par — topics ranked by frequency.
+              Based on {weightage.totalRealPyqs} verified real PYQs — topics ranked by frequency.
             </p>
             {weightage.topics.map((t) => (
               <div className="bar-row" key={`${t.subject}-${t.topic}`}>
@@ -87,18 +151,18 @@ export default function ExamTests({ exam, passActive, onStartTest, onBack, onNee
             )}
           </>
         ) : (
-          <p className="muted mt">Is exam ke liye weightage data abhi available nahi hai.</p>
+          <p className="muted mt">Weightage data is not available for this exam yet. Practice sets follow the official paper pattern.</p>
         )}
       </div>
 
       {tests.length === 0 ? (
         <div className="card empty">
           <img className="owl" src="/owl.svg" alt="owl" />
-          <p>Is section mein abhi koi test nahi mila.</p>
+          <p>No tests found in this section yet.</p>
         </div>
       ) : (
         tests.map((t) => (
-          <div key={t.id} className={`test-row ${t.locked || !passActive ? 'locked' : ''}`}>
+          <div key={t.id} className={`test-row ${t.locked ? 'locked' : ''}`}>
             <div className="info">
               <div className="title">{t.title}</div>
               <div className="meta">
@@ -109,14 +173,15 @@ export default function ExamTests({ exam, passActive, onStartTest, onBack, onNee
                   <span className="badge badge-pyq">{t.pyqCount} Real PYQ</span>
                 )}
                 {t.type === 'pyq' && t.pyqCount === 0 && (
-                  <span className="badge badge-practice">PYQ pattern</span>
+                  <span className="badge badge-practice">PYQ Pattern</span>
                 )}
                 {t.type === 'mock' && <span className="badge badge-practice">New Mock</span>}
-                {(t.locked || !passActive) && <span className="badge badge-lock">🔒 Locked</span>}
+                {t.free && !passActive && <span className="badge badge-pyq">Free</span>}
+                {t.locked && <span className="badge badge-lock">🔒 Locked</span>}
               </div>
             </div>
-            <button className="btn btn-sm" onClick={() => openTest(t)} disabled={t.locked || !passActive}>
-              {t.locked || !passActive ? 'Locked' : 'Start'}
+            <button className="btn btn-sm" onClick={() => openTest(t)}>
+              {t.locked ? '🔒 Unlock' : 'Start'}
             </button>
           </div>
         ))

@@ -21,7 +21,7 @@ export default function Progress({ onBack, onOpenAttempt }) {
         (ex.exams || []).forEach((e) => { map[e.id] = e.name; });
         setExamNames(map);
       })
-      .catch((err) => alive && setError(err.message || 'Progress load nahi hui.'))
+      .catch((err) => alive && setError(err.message || 'Could not load your progress.'))
       .finally(() => alive && setLoading(false));
     return () => { alive = false; };
   }, []);
@@ -29,19 +29,19 @@ export default function Progress({ onBack, onOpenAttempt }) {
   return (
     <div className="container">
       <div className="row space-between mb">
-        <h2 style={{ margin: 0, color: 'var(--navy-dark)' }}>📈 Meri Progress</h2>
+        <h2 style={{ margin: 0, color: 'var(--navy-dark)' }}>📈 My Progress</h2>
         <button className="btn btn-outline btn-sm" onClick={onBack}>← Dashboard</button>
       </div>
 
       {error && <div className="error-box">{error}</div>}
 
       {loading ? (
-        <div className="loading"><img className="owl" src="/owl.svg" alt="loading" /><p>Load ho raha hai…</p></div>
+        <div className="loading"><img className="owl" src="/owl.svg" alt="loading" /><p>Loading…</p></div>
       ) : !progress || progress.totalAttempts === 0 ? (
         <div className="card empty">
           <img className="owl" src="/owl.svg" alt="owl" />
-          <p><b>Abhi koi attempt nahi hai.</b></p>
-          <p className="small">Pehla mock test ya Daily Quiz do — yahan score trend, accuracy aur kamzor topics dikhenge.</p>
+          <p><b>No attempts yet.</b></p>
+          <p className="small">Take your first mock test or Daily Quiz — your score trend, accuracy and weak topics will appear here.</p>
         </div>
       ) : (
         <>
@@ -56,7 +56,7 @@ export default function Progress({ onBack, onOpenAttempt }) {
 
           {progress.trend && progress.trend.length > 0 && (
             <div className="card">
-              <h3>Score Trend (roz ka)</h3>
+              <h3>Daily Score Trend</h3>
               {progress.trend.map((t) => {
                 const pct = t.maxScore > 0 ? Math.round((t.score / t.maxScore) * 100) : 0;
                 return (
@@ -74,7 +74,7 @@ export default function Progress({ onBack, onOpenAttempt }) {
 
           {progress.weakest && progress.weakest.length > 0 && (
             <div className="card">
-              <h3>⚠️ Kamzor Topics — in par zyada practice karo</h3>
+              <h3>⚠️ Weak Subjects — practise these more</h3>
               {progress.weakest.map((w) => (
                 <div className="bar-row" key={w.subject}>
                   <div className="bar-label">
@@ -91,9 +91,9 @@ export default function Progress({ onBack, onOpenAttempt }) {
 
           {mistakes && mistakes.totalTagged > 0 && (
             <div className="card">
-              <h3>🧠 Mistake Pattern — galtiyan kis wajah se hui?</h3>
+              <h3>🧠 Mistake Pattern — why answers went wrong</h3>
               <p className="muted" style={{ margin: '0 0 10px' }}>
-                {mistakes.totalTagged} galat questions tag kiye gaye hain (Analysis screen se).
+                {mistakes.totalTagged} wrong questions have been tagged (from the analysis screen).
               </p>
               {(mistakes.byReason || []).map((r) => (
                 <div className="bar-row" key={r.reason}>
@@ -106,7 +106,7 @@ export default function Progress({ onBack, onOpenAttempt }) {
               ))}
               {mistakes.trend && mistakes.trend.length > 0 && (
                 <>
-                  <h3 className="mt">Roz ka Trend</h3>
+                  <h3 className="mt">Daily Trend</h3>
                   {mistakes.trend.map((t) => (
                     <div className="bar-row" key={t.date}>
                       <div className="bar-label">
@@ -163,7 +163,7 @@ export default function Progress({ onBack, onOpenAttempt }) {
                     <span><b>{examNames[a.exam] || a.exam}</b> <span className="muted small">• {a.kind} • {a.testId}</span></span>
                     <span><b>{a.score}/{a.maxScore}</b> <span className="muted small">({a.accuracy}%)</span></span>
                   </div>
-                  <div className="small muted">{a.createdAt ? new Date(a.createdAt).toLocaleString('en-IN') : ''} — analysis dekhne ke liye tap karo</div>
+                  <div className="small muted">{a.createdAt ? new Date(a.createdAt).toLocaleString('en-IN') : ''} — tap to view analysis</div>
                 </button>
               ))}
             </div>

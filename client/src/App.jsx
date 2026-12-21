@@ -10,6 +10,7 @@ import Analysis from './views/Analysis.jsx';
 import Bookmarks from './views/Bookmarks.jsx';
 import TopicPractice from './views/TopicPractice.jsx';
 import Progress from './views/Progress.jsx';
+import CurrentAffairs from './views/CurrentAffairs.jsx';
 
 const LANG_KEY = 'mm_lang';
 const THEME_KEY = 'mm_theme';
@@ -61,8 +62,9 @@ export default function App() {
     localStorage.setItem(LANG_KEY, l);
   };
 
-  // Route from a session object, per contract:
-  // logged-out -> login; no profile -> profile; no active pass -> payment; else dashboard.
+  // Freemium routing: logged-out -> login; no profile -> profile setup;
+  // otherwise straight to the dashboard. Payment is never asked after
+  // login — only when a locked test/quiz is opened.
   const routeFromSession = useCallback((session) => {
     if (!session || !session.loggedIn || !session.user) {
       setUser(null);
@@ -74,8 +76,7 @@ export default function App() {
     setUser(session.user);
     setPassActive(!!session.passActive);
     setPassExpiresAt(session.passExpiresAt || null);
-    if (!session.user.profileComplete) setView({ name: 'profile' });
-    else if (!session.passActive) setView({ name: 'payment' });
+    if (!session.user.profileComplete) setView({ name: 'profile-setup' });
     else setView({ name: 'dashboard' });
   }, []);
 
@@ -91,7 +92,7 @@ export default function App() {
       if (err instanceof ApiError && err.status === 401) {
         setView({ name: 'login' });
       } else {
-        setBootError(err.message || 'Session check nahi hua.');
+        setBootError(err.message || 'Could not verify your session.');
         setView({ name: 'login' });
       }
     }
@@ -149,7 +150,7 @@ export default function App() {
         setPassActive(false);
         setView({ name: 'payment' });
       } else {
-        alert(err.message || 'Test load nahi hua.');
+        alert(err.message || 'Could not load the test.');
         setView({ name: 'exam', exam });
       }
     }
@@ -157,7 +158,7 @@ export default function App() {
 
   const startDaily = (quiz) => {
     setTestCtx({
-      title: `Daily Quiz — ${quiz.exam || ''} (${quiz.date || 'aaj'})`,
+      title: `Daily Quiz — ${quiz.exam || ''} (${quiz.date || 'today'})`,
       questions: quiz.questions || [],
       durationMin: 15,
       kind: 'daily',
@@ -181,7 +182,7 @@ export default function App() {
 
   const startRevision = (rev, parentAnalysis) => {
     setTestCtx({
-      title: `Revision — Galat Questions (${(rev.questions || []).length})`,
+      title: `Revision — Wrong Questions (${(rev.questions || []).length})`,
       questions: rev.questions || [],
       durationMin: Math.max(10, (rev.questions || []).length),
       kind: 'revision',
@@ -191,9 +192,21 @@ export default function App() {
     setView({ name: 'test' });
   };
 
+  const startCurrentAffairs = (quiz) => {
+    setTestCtx({
+      title: `Current Affairs Quiz (${quiz.date || 'today'})`,
+      questions: quiz.questions || [],
+      durationMin: 15,
+      kind: 'current-affairs',
+      testId: quiz.quizId,
+      parentAttemptId: null,
+    });
+    setView({ name: 'test' });
+  };
+
   const startAdaptive = (quiz) => {
     setTestCtx({
-      title: `Weak Topics Practice — ${(quiz.topics || []).join(', ') || 'tumhare kamzor topics'}`,
+      title: `Weak Topics Practice — ${(quiz.topics || []).join(', ') || 'your weak topics'}`,
       questions: quiz.questions || [],
       durationMin: 15,
       kind: 'adaptive',
@@ -237,7 +250,7 @@ export default function App() {
       setAnalysis({ ...result, _testId: row ? row.testId : undefined });
       setView({ name: 'analysis' });
     } catch (err) {
-      alert(err.message || 'Attempt load nahi hua.');
+      alert(err.message || 'Could not load the attempt.');
     }
   };
 
@@ -247,7 +260,7 @@ export default function App() {
       <div className={`app ${lowData ? 'lowdata' : ''}`}>
         <div className="loading">
           <img className="owl" src="/owl.svg" alt="MockMantra" />
-          <p>MockMantra load ho raha hai…</p>
+          <p>Loading MockMantra…</p>
           {bootError && <div className="error-box" style={{ maxWidth: 420, margin: '12px auto' }}>{bootError}</div>}
         </div>
       </div>
@@ -273,33 +286,36 @@ export default function App() {
       <div className="topbar-inner">
         <div className="brand" onClick={goDashboard} style={{ cursor: 'pointer' }}>
           <img src="/owl.svg" alt="MockMantra owl" />
-          <span>MockMantra<small>₹10/day • Unlimited Tests</small></span>
+          <span>MockMantra<small>Free test in every exam • Plans from ₹9</small></span>
         </div>
         <div className="topbar-spacer" />
         <button
           className="btn-ghost-light icon-btn"
           onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}
-          title={theme === 'dark' ? 'Light mode karo' : 'Dark mode karo'}
-          aria-label="Theme badlo"
+          title={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
+          aria-label="Toggle theme"
         >
           {theme === 'dark' ? '☀️ Light' : '🌙 Dark'}
         </button>
         <button
           className={`btn-ghost-light icon-btn ${lowData ? 'active-toggle' : ''}`}
           onClick={() => setLowData(!lowData)}
-          title={lowData ? 'Low-data mode band karo' : 'Low-data mode: mascot images chhupao, kam data use karo'}
+          title={lowData ? 'Turn off low-data mode' : 'Low-data mode: hide images and use less data'}
           aria-label="Low-data mode toggle"
           aria-pressed={lowData}
         >
           {lowData ? '📶 Low-data: ON' : '📶 Low-data'}
         </button>
         <span className={`pass-chip ${passActive ? '' : 'expired'}`}>
-          {passActive ? '✓ Pass Active' : 'Pass nahi hai'}
+          {passActive ? '✓ Pass Active' : 'Free Plan'}
         </span>
         <div className="lang-toggle">
           <button className={lang === 'en' ? 'active' : ''} onClick={() => changeLang('en')}>EN</button>
           <button className={lang === 'hi' ? 'active' : ''} onClick={() => changeLang('hi')}>हिंदी</button>
         </div>
+        {user && (
+          <button className="btn-ghost-light" onClick={() => setView({ name: 'profile' })}>Profile</button>
+        )}
         {user && (
           <button className="btn-ghost-light" onClick={handleLogout}>Logout</button>
         )}
@@ -309,18 +325,40 @@ export default function App() {
 
   const footer = (
     <footer className="footer">
-      MockMantra — Previous Year Papers &amp; Mock Tests • JEE • NEET • Railways • SSC • Banking
+      MockMantra — Previous Year Papers &amp; Mock Tests • JEE • NEET • UPSC • State PCS • BPSC • SSC • Railways • Banking
       <br />
       <span className="small">
-        MockMantra is an independent practice app and is not affiliated with, endorsed by, or connected to NTA, RRB, SSC, IBPS, SBI or RBI. Logos are shown only to identify the exam.
+        MockMantra is an independent practice app and is not affiliated with, endorsed by, or connected to NTA, UPSC, State PSCs, BPSC, RRB, SSC, IBPS, SBI or RBI. Logos are shown only to identify the exam.
       </span>
     </footer>
   );
 
   let body = null;
   switch (view.name) {
+    case 'profile-setup':
+      body = <Profile user={user} mode="onboarding" onSaved={(u) => { setUser(u); setView({ name: 'dashboard' }); }} />;
+      break;
     case 'profile':
-      body = <Profile user={user} onSaved={(u) => { setUser(u); setView({ name: 'payment' }); }} />;
+      body = (
+        <Profile
+          user={user}
+          mode="view"
+          onSaved={(u) => setUser(u)}
+          onBack={goDashboard}
+          onNeedPass={goPayment}
+        />
+      );
+      break;
+    case 'current-affairs':
+      body = (
+        <CurrentAffairs
+          user={user}
+          passActive={passActive}
+          onStartQuiz={startCurrentAffairs}
+          onBack={goDashboard}
+          onNeedPass={goPayment}
+        />
+      );
       break;
     case 'payment':
       body = (
@@ -331,7 +369,7 @@ export default function App() {
             setPassExpiresAt(expiresAt);
             setView({ name: 'dashboard' });
           }}
-          onBackToDashboard={passActive ? goDashboard : null}
+          onBackToDashboard={goDashboard}
         />
       );
       break;
@@ -395,7 +433,7 @@ export default function App() {
       body = <Progress onBack={goDashboard} onOpenAttempt={openAttempt} />;
       break;
     default:
-      body = <div className="container"><div className="error-box">Kuch galat hua — wapas jao.</div></div>;
+      body = <div className="container"><div className="error-box">Something went wrong — please go back.</div></div>;
   }
 
   return (

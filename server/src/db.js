@@ -40,6 +40,10 @@ CREATE TABLE IF NOT EXISTS sessions (
 CREATE TABLE IF NOT EXISTS passes (
   user_id INTEGER PRIMARY KEY,
   expires_at INTEGER NOT NULL,
+  plan_id TEXT,
+  price_rupees INTEGER,
+  duration_days INTEGER,
+  activated_at INTEGER,
   FOREIGN KEY (user_id) REFERENCES users(id)
 );
 
@@ -81,6 +85,20 @@ CREATE TABLE IF NOT EXISTS mistake_reasons (
 );
 `);
 
+// Lightweight migrations for DBs created before these columns existed.
+function addColumnIfMissing(table, column, type) {
+  const cols = db.prepare(`PRAGMA table_info(${table})`).all();
+  if (!cols.some((c) => c.name === column)) {
+    db.exec(`ALTER TABLE ${table} ADD COLUMN ${column} ${type}`);
+  }
+}
+addColumnIfMissing('users', 'dob', 'TEXT');
+addColumnIfMissing('users', 'selected_exams', 'TEXT');
+addColumnIfMissing('passes', 'plan_id', 'TEXT');
+addColumnIfMissing('passes', 'price_rupees', 'INTEGER');
+addColumnIfMissing('passes', 'duration_days', 'INTEGER');
+addColumnIfMissing('passes', 'activated_at', 'INTEGER');
+
 export function getUserById(id) {
   return db.prepare('SELECT * FROM users WHERE id = ?').get(id) || null;
 }
@@ -97,6 +115,8 @@ export function publicUser(row) {
     name: row.name,
     email: row.email,
     targetExam: row.target_exam,
+    dob: row.dob || null,
+    selectedExams: row.selected_exams ? JSON.parse(row.selected_exams) : (row.target_exam ? [row.target_exam] : []),
     profileComplete: Boolean(row.name && row.email && row.target_exam)
   };
 }

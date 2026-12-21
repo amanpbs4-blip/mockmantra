@@ -1,51 +1,39 @@
 import React, { useEffect, useState } from 'react';
 import { getAdaptiveQuiz, getCatalog, getDailyQuiz, getExams, getPlan } from '../api.js';
 import { getExamLogo } from '../logos.js';
+import { CATEGORY_ORDER, groupExams } from './Profile.jsx';
 
-const CATEGORY_ORDER = ['JEE', 'NEET', 'Railways', 'SSC', 'Banking'];
-
-// Home hero journey — layout pattern adapted from Testbook's homepage
-// (structure only; all copy below is MockMantra's own, tied to real features).
 const JOURNEY = [
-  { step: 'Learn', text: 'PYQ topic-weightage map se jaano kis topic se kitne sawaal aate hain.' },
-  { step: 'Practice', text: '20 PYQ papers + 20 full mock tests — Hindi ya English mein.' },
-  { step: 'Improve', text: 'Har galti ki wajah samjho, weak topics par 7-din ka plan pao.' },
-  { step: 'Succeed', text: 'Rank aur progress dekho — exam ke din tak taiyaar raho.' },
+  { step: 'Learn', text: 'See the PYQ topic-weightage map and know which topics carry the most marks.' },
+  { step: 'Practice', text: 'Previous year papers and full mock tests in Hindi and English.' },
+  { step: 'Improve', text: 'Understand why each answer went wrong and follow a 7-day weak-topic plan.' },
+  { step: 'Succeed', text: 'Track your rank, accuracy and progress right up to exam day.' },
 ];
 
-// Real MockMantra numbers only — no invented users/selections.
-const STATS = [
-  { value: '16', label: 'Sub-Exams' },
-  { value: '640', label: 'Total Tests' },
-  { value: '137', label: 'Verified Real PYQs' },
-  { value: '₹10/day', label: 'Unlimited Access' },
-];
-
-// Our real differentiators — freshly written, not Testbook's wording.
 const WHY = [
   {
     icon: '🎯',
-    title: 'Kamzor topics, apna plan',
-    text: 'Har attempt ke baad tumhare kamzor topics par naye questions aur 7 din ka plan — jo tumhare saath badalta hai.',
+    title: 'Weak topics, your own plan',
+    text: 'After every attempt, new questions and a 7-day plan built around your weak topics.',
   },
   {
     icon: '🔍',
-    title: 'Galti ki wajah, sirf number nahi',
-    text: 'Har galat answer ke peeche ki wajah samjho, taaki wahi galti exam mein dobara na ho.',
+    title: 'The reason behind every mistake',
+    text: 'Tag why an answer went wrong, so the same mistake does not repeat in the exam hall.',
   },
   {
     icon: '🗺️',
     title: 'PYQ weightage map',
-    text: 'Verified real PYQs se bana topic map batata hai kis topic se kitne sawaal aate hain — time wahi lagao jahan marks hain.',
+    text: 'A topic map built from verified real PYQs shows where the questions actually come from.',
   },
   {
     icon: '📶',
-    title: 'Kam data mein bhi chale',
-    text: 'Halke pages, saved tests aur low-data mode — slow network par bhi tumhari practice rukti nahi.',
+    title: 'Works on low data',
+    text: 'Light pages, saved tests and a low-data mode keep your practice going on slow networks.',
   },
 ];
 
-export default function Dashboard({ user, passActive, passExpiresAt, onLogout, onOpenExam, onStartDaily, onStartAdaptive, cachedTest, onResumeTest, onGo, onNeedPass }) {
+export default function Dashboard({ user, passActive, passExpiresAt, onOpenExam, onStartDaily, onStartAdaptive, cachedTest, onResumeTest, onGo, onNeedPass }) {
   const [catalog, setCatalog] = useState(null);
   const [exams, setExams] = useState([]);
   const [daily, setDaily] = useState(null);
@@ -56,6 +44,9 @@ export default function Dashboard({ user, passActive, passExpiresAt, onLogout, o
   const [adaptiveError, setAdaptiveError] = useState('');
   const [plan, setPlan] = useState(null);
   const [planLoading, setPlanLoading] = useState(true);
+  // Home shows the target exam first; "View all exams" opens everything.
+  const [showAll, setShowAll] = useState(false);
+  const [category, setCategory] = useState('');
 
   useEffect(() => {
     let alive = true;
@@ -65,18 +56,16 @@ export default function Dashboard({ user, passActive, passExpiresAt, onLogout, o
         setCatalog(cat);
         setExams(ex.exams || []);
       })
-      .catch((err) => alive && setError(err.message || 'Dashboard load nahi hua.'))
+      .catch((err) => alive && setError(err.message || 'Could not load the dashboard.'))
       .finally(() => alive && setLoading(false));
     return () => { alive = false; };
   }, []);
 
-  // Daily quiz info (only when pass is active — endpoint needs a pass).
   useEffect(() => {
     if (!passActive) return;
     getDailyQuiz().then(setDaily).catch(() => {});
   }, [passActive]);
 
-  // Adaptive weak-topic practice (needs an active pass) + 7-day plan.
   useEffect(() => {
     if (!passActive) return;
     let alive = true;
@@ -84,7 +73,7 @@ export default function Dashboard({ user, passActive, passExpiresAt, onLogout, o
     setAdaptiveError('');
     getAdaptiveQuiz()
       .then((q) => alive && setAdaptive(q))
-      .catch((err) => alive && setAdaptiveError(err.message || 'Adaptive practice load nahi hui.'))
+      .catch((err) => alive && setAdaptiveError(err.message || 'Could not load adaptive practice.'))
       .finally(() => alive && setAdaptiveLoading(false));
     return () => { alive = false; };
   }, [passActive]);
@@ -95,23 +84,31 @@ export default function Dashboard({ user, passActive, passExpiresAt, onLogout, o
       .then((p) => alive && setPlan(p))
       .catch(() => alive && setPlan(null))
       .finally(() => alive && setPlanLoading(false));
+    return () => { alive = false; };
   }, []);
 
-  const targetExam = exams.find((e) => e.id === user?.targetExam);
+  const allExams = catalog?.exams || exams;
+  const targetExam = allExams.find((e) => e.id === user?.targetExam);
+  const targetCategory = targetExam?.category || '';
+  const activeCategory = category || targetCategory;
   const streak = daily?.streak ?? catalog?.streak ?? 0;
   const passText = passActive
-    ? `Pass active hai${passExpiresAt ? ' — ' + new Date(passExpiresAt).toLocaleString('en-IN', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) + ' tak' : ''}`
-    : 'Pass active nahi hai — test kholne ke liye ₹10 Day Pass lo.';
+    ? `Pass active${passExpiresAt ? ' — valid till ' + new Date(passExpiresAt).toLocaleString('en-IN', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) : ''}`
+    : 'Free plan: one test in every exam is open. Unlock everything from ₹9.';
 
-  const grouped = CATEGORY_ORDER.map((cat) => ({
-    cat,
-    list: (catalog?.exams || exams).filter((e) => e.category === cat),
-  })).filter((g) => g.list.length > 0);
-  (catalog?.exams || exams).forEach((e) => {
-    if (!CATEGORY_ORDER.includes(e.category) && !grouped.find((g) => g.cat === e.category)) {
-      grouped.push({ cat: e.category, list: (catalog?.exams || exams).filter((x) => x.category === e.category) });
-    }
-  });
+  const stats = [
+    { value: String(allExams.length || 22), label: 'Sub-Exams' },
+    { value: String((allExams.length || 22) * 40), label: 'Total Tests' },
+    { value: '137', label: 'Verified Real PYQs' },
+    { value: '₹9', label: 'Pass Starts At' },
+  ];
+
+  // Visible exam groups: target category only, unless viewing all / a
+  // category was picked from the dropdown.
+  const groupedAll = groupExams(allExams);
+  const grouped = showAll
+    ? groupedAll
+    : groupedAll.filter((g) => g.cat === activeCategory);
 
   const startDaily = async () => {
     if (!passActive) return onNeedPass();
@@ -121,7 +118,7 @@ export default function Dashboard({ user, passActive, passExpiresAt, onLogout, o
       if (q.attempted) return;
       onStartDaily(q);
     } catch (err) {
-      setError(err.message || 'Daily Quiz load nahi hua.');
+      setError(err.message || 'Could not load the Daily Quiz.');
     }
   };
 
@@ -130,17 +127,15 @@ export default function Dashboard({ user, passActive, passExpiresAt, onLogout, o
     try {
       const q = adaptive || (await getAdaptiveQuiz());
       if (!q.questions || q.questions.length === 0) {
-        setAdaptiveError('Adaptive practice ke liye koi question nahi mila.');
+        setAdaptiveError('No questions found for adaptive practice yet.');
         return;
       }
       onStartAdaptive(q);
     } catch (err) {
-      setAdaptiveError('Adaptive practice load nahi hui.');
+      setAdaptiveError('Could not load adaptive practice.');
     }
   };
 
-  // Per-exam test counts from the catalog when present (20 PYQ + 20 mock),
-  // otherwise the documented default.
   const testCounts = (ex) => {
     const tests = ex.tests || [];
     const pyq = tests.filter((t) => t.type === 'pyq').length;
@@ -150,16 +145,15 @@ export default function Dashboard({ user, passActive, passExpiresAt, onLogout, o
 
   return (
     <div className="container">
-      {/* Hero — headline, 4-step journey, real stats strip */}
       <div className="hero">
-        <h2>Namaste, {user?.name || 'Student'} 🙏</h2>
-        <div className="hero-headline">Exam ki taiyaari, asli PYQ se.</div>
+        <h2>Hello, {user?.name || 'Student'} 👋</h2>
+        <div className="hero-headline">Exam preparation with real previous year papers.</div>
         <p>
           Target Exam: <span className="gold-text">{targetExam?.name || user?.targetExam || '—'}</span>
         </p>
         <p>{passText}</p>
         {!passActive && (
-          <button className="btn btn-gold btn-sm mt" onClick={onNeedPass}>₹10 Day Pass Lo</button>
+          <button className="btn btn-gold btn-sm mt" onClick={onNeedPass}>View Plans — from ₹9</button>
         )}
         <div className="journey">
           {JOURNEY.map((j, i) => (
@@ -171,7 +165,7 @@ export default function Dashboard({ user, passActive, passExpiresAt, onLogout, o
           ))}
         </div>
         <div className="stats-strip">
-          {STATS.map((s) => (
+          {stats.map((s) => (
             <div key={s.label} className="stat">
               <b>{s.value}</b>
               <span>{s.label}</span>
@@ -191,25 +185,72 @@ export default function Dashboard({ user, passActive, passExpiresAt, onLogout, o
         </div>
       ) : (
         <>
-          {/* Resume an interrupted test (restored from local cache) */}
           {cachedTest && cachedTest.questions && cachedTest.questions.length > 0 && (
             <div className="card" style={{ borderColor: 'var(--gold)' }}>
-              <h3 style={{ margin: 0 }}>⏸️ Adhoora Test — Resume Karo</h3>
+              <h3 style={{ margin: 0 }}>⏸️ Unfinished Test — Resume</h3>
               <p className="muted" style={{ margin: '4px 0 10px' }}>
                 {cachedTest.title} • {Object.keys(cachedTest.answers || {}).length}/{cachedTest.questions.length} answered
-                — connection jaane par bhi tumhara test save hai.
+                — your test is saved even if the connection dropped.
               </p>
-              <button className="btn btn-gold btn-sm" onClick={onResumeTest}>Test Resume Karo →</button>
+              <button className="btn btn-gold btn-sm" onClick={onResumeTest}>Resume Test →</button>
             </div>
           )}
 
-          {/* Popular Test Series — exam cards with official body logos */}
           <div className="series-head">
-            <h2>Popular Test Series</h2>
+            <h2>{showAll ? 'All Test Series' : `${activeCategory || 'Your Exam'} Test Series`}</h2>
             <p className="muted" style={{ margin: '2px 0 0' }}>
-              Apna exam chuno — har exam mein 20 PYQ papers + 20 full mock tests, Hindi aur English mein.
+              {showAll
+                ? 'Every exam on MockMantra — pick one to see its papers and mock tests.'
+                : `Showing your target exam (${targetCategory}) first. Mock Test 1 is free in every exam.`}
             </p>
           </div>
+
+          {/* Exam dropdown: category first, then its sub-exams below */}
+          <div className="card cat-picker">
+            <div className="field">
+              <label htmlFor="dash-category">Select Exam</label>
+              <select
+                id="dash-category"
+                value={showAll ? '' : activeCategory}
+                onChange={(e) => {
+                  if (!e.target.value) { setShowAll(true); setCategory(''); }
+                  else { setShowAll(false); setCategory(e.target.value); }
+                }}
+              >
+                <option value="">View All Exams</option>
+                {CATEGORY_ORDER.filter((cat) => allExams.some((e) => e.category === cat)).map((cat) => (
+                  <option key={cat} value={cat}>{cat}{cat === targetCategory ? ' (Your Target)' : ''}</option>
+                ))}
+              </select>
+            </div>
+            {!showAll && activeCategory && (
+              <div className="subexam-row">
+                {allExams.filter((e) => e.category === activeCategory).map((ex) => (
+                  <button
+                    key={ex.id}
+                    className={`subexam-chip ${ex.id === user?.targetExam ? 'active' : ''}`}
+                    onClick={() => onOpenExam(ex)}
+                  >
+                    {ex.name}
+                  </button>
+                ))}
+              </div>
+            )}
+            <div className="row mt">
+              {showAll ? (
+                <button className="btn btn-outline btn-sm" onClick={() => { setShowAll(false); setCategory(targetCategory); }}>
+                  Show My Target Exam Only
+                </button>
+              ) : (
+                <button className="btn btn-outline btn-sm" onClick={() => setShowAll(true)}>
+                  View All Exams
+                </button>
+              )}
+              <button className="btn btn-outline btn-sm" onClick={() => onGo('current-affairs')}>📰 Current Affairs & Notes</button>
+              <button className="btn btn-outline btn-sm" onClick={() => onGo('profile')}>👤 My Profile</button>
+            </div>
+          </div>
+
           {grouped.map((g) => (
             <div key={g.cat}>
               <h3 className="cat-heading" data-cat={g.cat}>{g.cat}</h3>
@@ -234,6 +275,7 @@ export default function Dashboard({ user, passActive, passExpiresAt, onLogout, o
                       <div className="tile-breakdown">
                         <div>✓ {counts.pyq} Previous Year Papers</div>
                         <div>✓ {counts.mock} Full Mock Tests</div>
+                        {!passActive && <div>✓ Mock Test 1 — Free</div>}
                       </div>
                       <div className="meta">
                         {ex.totalQ} questions • {ex.durationMin} min per test
@@ -251,17 +293,16 @@ export default function Dashboard({ user, passActive, passExpiresAt, onLogout, o
           {grouped.length === 0 && (
             <div className="empty">
               <img className="owl" src="/owl.svg" alt="owl" />
-              <p>Koi exam nahi mila. Refresh karke dobara try karo.</p>
+              <p>No exams found. Please refresh and try again.</p>
             </div>
           )}
 
-          {/* Daily Quiz */}
           <div className="card">
             <div className="row space-between">
               <div>
-                <h3 style={{ margin: 0 }}>📝 Aaj ka Daily Quiz</h3>
+                <h3 style={{ margin: 0 }}>📝 Today's Daily Quiz</h3>
                 <p className="muted" style={{ margin: '4px 0 0' }}>
-                  10 questions • {targetExam?.name || 'Target exam'} • roz ek naya quiz
+                  10 questions • {targetExam?.name || 'Target exam'} • a new quiz every day
                 </p>
               </div>
               <div className="center">
@@ -271,22 +312,21 @@ export default function Dashboard({ user, passActive, passExpiresAt, onLogout, o
             </div>
             <div className="row mt">
               {daily?.attempted ? (
-                <span className="badge badge-pyq">✓ Aaj ka quiz ho gaya — kal phir aana!</span>
+                <span className="badge badge-pyq">✓ Today's quiz is done — come back tomorrow!</span>
               ) : (
-                <button className="btn btn-gold" onClick={startDaily} disabled={!passActive}>
-                  {passActive ? 'Daily Quiz Shuru Karo' : 'Pass lo, phir Quiz karo 🔒'}
+                <button className="btn btn-gold" onClick={startDaily}>
+                  {passActive ? 'Start Daily Quiz' : '🔒 Unlock Daily Quiz'}
                 </button>
               )}
               <button className="btn btn-outline btn-sm" onClick={() => onGo('topic')}>Topic Practice</button>
-              <button className="btn btn-outline btn-sm" onClick={() => onGo('progress')}>Meri Progress</button>
+              <button className="btn btn-outline btn-sm" onClick={() => onGo('progress')}>My Progress</button>
               <button className="btn btn-outline btn-sm" onClick={() => onGo('bookmarks')}>Bookmarks</button>
             </div>
           </div>
 
-          {/* Adaptive weak-topic practice */}
           {passActive && (
             <div className="card">
-              <h3 style={{ margin: 0 }}>🎯 Meri Weak Topics Practice</h3>
+              <h3 style={{ margin: 0 }}>🎯 My Weak Topics Practice</h3>
               {adaptiveLoading ? (
                 <div className="mt"><div className="skeleton" style={{ height: 20 }} /><div className="skeleton" style={{ height: 20, marginTop: 8 }} /></div>
               ) : adaptiveError ? (
@@ -294,7 +334,7 @@ export default function Dashboard({ user, passActive, passExpiresAt, onLogout, o
               ) : adaptive ? (
                 <>
                   <p className="muted" style={{ margin: '4px 0 0' }}>
-                    15 questions • sirf tumhare kamzor topics par — har attempt ke baad update hota hai.
+                    15 questions on your weakest topics — updated after every attempt.
                   </p>
                   <div className="row mt" style={{ gap: 6 }}>
                     {(adaptive.topics || []).map((t) => (
@@ -302,16 +342,15 @@ export default function Dashboard({ user, passActive, passExpiresAt, onLogout, o
                     ))}
                   </div>
                   <div className="row mt">
-                    <button className="btn btn-gold" onClick={startAdaptive}>Weak Topics Practice Shuru Karo</button>
+                    <button className="btn btn-gold" onClick={startAdaptive}>Start Weak Topics Practice</button>
                   </div>
                 </>
               ) : null}
             </div>
           )}
 
-          {/* 7-day improvement plan */}
           <div className="card">
-            <h3 style={{ margin: 0 }}>📅 7 Din Ka Plan</h3>
+            <h3 style={{ margin: 0 }}>📅 Your 7-Day Plan</h3>
             {planLoading ? (
               <div className="mt">
                 <div className="skeleton" style={{ height: 56 }} />
@@ -321,7 +360,7 @@ export default function Dashboard({ user, passActive, passExpiresAt, onLogout, o
             ) : plan && plan.days && plan.days.length > 0 ? (
               <>
                 <p className="muted" style={{ margin: '4px 0 10px' }}>
-                  Tumhare kamzor topics aur recent accuracy ke hisaab se — har attempt ke baad plan update hota hai.
+                  Built from your weak topics and recent accuracy — it updates after every attempt.
                 </p>
                 {plan.days.map((d) => (
                   <div key={d.day} className="plan-day">
@@ -341,15 +380,14 @@ export default function Dashboard({ user, passActive, passExpiresAt, onLogout, o
                 ))}
               </>
             ) : (
-              <p className="muted mt">Plan abhi load nahi hua — pehla test do, phir yahan tumhara 7-din ka plan dikhega.</p>
+              <p className="muted mt">Your plan is not ready yet — take your first test and your 7-day plan will appear here.</p>
             )}
           </div>
 
-          {/* Why MockMantra — our real differentiators */}
           <div className="series-head">
             <h2>Why MockMantra?</h2>
             <p className="muted" style={{ margin: '2px 0 0' }}>
-              Sirf tests nahi — tumhari taiyaari ko samajhne wala system.
+              Not just tests — a system that understands your preparation.
             </p>
           </div>
           <div className="why-grid">

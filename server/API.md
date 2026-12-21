@@ -21,7 +21,7 @@ Response: `{ "ok": true, "token": "...", "isNewUser": true, "user": { "id", "pho
 ### GET /api/auth/session
 Auth required. Response: `{ "loggedIn": true, "user": {...}, "passActive": true, "passExpiresAt": "ISO date or null", "sessionExpiresAt": "ISO date" }`
 - Login session vs day pass are separate: the login session lasts **30 calendar months** and is refreshed to a full 30 months on every authenticated request (sliding expiry), so a user who keeps using the app is never asked to log in again unless they log out. The session expiry is returned as `sessionExpiresAt`.
-- The ₹10 day pass is separate: `passActive` is true only while the pass is within its 24 hours. When it expires, the client shows ONLY the payment step — the user stays logged in and is never asked for OTP again.
+- The pass is separate: `passActive` is true only while the pass is within its 24 hours. When it expires, the client shows ONLY the payment step — the user stays logged in and is never asked for OTP again.
 
 ### POST /api/auth/logout
 Auth required. Response: `{ "ok": true }`
@@ -141,7 +141,7 @@ Auth required. Response:
 ## Payments / day pass
 
 ### POST /api/payments/create-order
-Auth required. Body: `{}` (amount is fixed Rs 10).
+Auth required. Body: `{ planId }` — day/week/month/quarter (₹9/₹29/₹49/₹99).
 Response in DEMO mode (no Razorpay keys): `{ "demo": true, "amount": 1000, "currency": "INR" }`
 With keys configured: `{ "demo": false, "orderId": "...", "keyId": "...", "amount": 1000, "currency": "INR" }`
 The frontend should use Razorpay Checkout with the order when `demo` is false.

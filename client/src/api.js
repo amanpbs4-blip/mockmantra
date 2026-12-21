@@ -39,7 +39,7 @@ async function request(path, { method = 'GET', body, auth = false } = {}) {
       body: body !== undefined ? JSON.stringify(body) : undefined,
     });
   } catch (e) {
-    throw new ApiError(0, 'Server se connect nahi ho pa raha. Internet / backend check karo.');
+    throw new ApiError(0, 'Could not connect to the server. Please check your internet connection.');
   }
   let data = {};
   try {
@@ -71,8 +71,10 @@ export const getSession = () => request('/auth/session', { auth: true });
 export const logout = () => request('/auth/logout', { method: 'POST', auth: true });
 
 // ---- Profile ----
-export const saveProfile = ({ name, email, targetExam }) =>
-  request('/profile', { method: 'POST', auth: true, body: { name, email, targetExam } });
+export const saveProfile = ({ name, email, targetExam, dob, selectedExams }) =>
+  request('/profile', { method: 'POST', auth: true, body: { name, email, targetExam, dob, selectedExams } });
+
+export const getMyProfile = () => request('/profile/me', { auth: true });
 
 // ---- Exams & catalogue ----
 export const getExams = () => request('/exams');
@@ -130,12 +132,37 @@ export const getPlan = () => request('/plan', { auth: true });
 export const getWeightage = (examId) =>
   request(`/exams/${encodeURIComponent(examId)}/weightage`, { auth: true });
 
-// ---- Payments / day pass ----
-export const createOrder = () =>
-  request('/payments/create-order', { method: 'POST', auth: true, body: {} });
+// ---- Current affairs & notes ----
+export const getCurrentAffairs = (tag) =>
+  request(`/current-affairs${tag ? `?tag=${encodeURIComponent(tag)}` : ''}`, { auth: true });
+export const getCurrentAffairsQuiz = () => request('/quiz/current-affairs', { auth: true });
+export const getNotesList = () => request('/notes', { auth: true });
 
-export const activatePass = (method, paymentId, orderId) => {
-  const body = { method };
+export async function downloadNotesPdf(category) {
+  const token = getToken();
+  const res = await fetch(`${BASE}/notes/${encodeURIComponent(category)}/pdf`, {
+    headers: token ? { Authorization: `Bearer ${token}` } : {},
+  });
+  if (!res.ok) throw new ApiError(res.status, 'Could not download the notes PDF. Please try again.');
+  const blob = await res.blob();
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = `MockMantra-${category.replace(/[^A-Za-z0-9]+/g, '-')}-Notes.pdf`;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  URL.revokeObjectURL(url);
+}
+
+// ---- Payments / pass plans ----
+export const getPlans = () => request('/payments/plans');
+export const createOrder = (planId) =>
+  request('/payments/create-order', { method: 'POST', auth: true, body: { planId } });
+
+export const activatePass = (method, paymentId, orderId, planId, signature) => {
+  const body = { method, planId };
+  if (signature) body.signature = signature;
   if (paymentId) body.paymentId = paymentId;
   if (orderId) body.orderId = orderId;
   return request('/pass/activate', { method: 'POST', auth: true, body });

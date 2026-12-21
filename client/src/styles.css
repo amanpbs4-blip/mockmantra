@@ -4,123 +4,130 @@
    JEE indigo, NEET teal, Railways orange, SSC rose, Banking violet.
    Mobile-first, plain CSS (no Tailwind). */
 
-:root {
-  /* Brand / legacy tokens (other views use --navy / --navy-dark as text) */
-  --navy: #4338ca;
-  --navy-dark: #3730a3;
-  --gold: #f59e0b;
-  --gold-dark: #b45309;
-  --on-gold: #2d1a05;          /* dark text that sits on amber/gold */
-  --danger-bg: #b91c1c;        /* solid red for buttons / timer-low */
+/* MockMantra — decent Navy + Teal design system (21 Dec 2026 review).
+   Calm navy headers, teal accents, clean light grey-blue background.
+   Dark theme: deep navy-charcoal with the same teal accent. */
 
-  /* Light theme — warm cream */
-  --bg: #fdf6ec;
+:root {
+  --navy: #14406b;
+  --navy-dark: #0d2c4a;
+  --gold: #0e7c86;
+  --gold-dark: #0a5f67;
+  --on-gold: #ffffff;
+  --danger-bg: #b91c1c;
+
+  --bg: #f2f5f8;
   --card: #ffffff;
-  --text: #2e2118;
-  --muted: #6b5b4a;
-  --border: #eadfcb;
-  --heading: #241708;
-  --link: #4338ca;
-  --outline: #4338ca;
-  --surface-muted: #f7eedd;
+  --text: #1c2b3a;
+  --muted: #5a6b7a;
+  --border: #d9e2ea;
+  --heading: #0d2c4a;
+  --link: #0a5f67;
+  --outline: #14406b;
+  --surface-muted: #e8eff4;
   --input-bg: #ffffff;
-  --track: #eadfcb;
-  --gold-soft: #fef3c7;
+  --track: #d9e2ea;
+  --gold-soft: #e0f2f3;
   --green: #15803d;
   --green-bg: #dcfce7;
   --green-text: #14532d;
   --red: #b91c1c;
   --red-bg: #fee2e2;
   --red-text: #7f1d1d;
-  --purple: #6d28d9;
-  --purple-bg: #ede9fe;
-  --purple-text: #4c1d95;
-  --gold-text: #92400e;
-  --streak: #c2410c;
+  --purple: #0e7c86;
+  --purple-bg: #e0f2f3;
+  --purple-text: #0a4a50;
+  --gold-text: #0a4a50;
+  --streak: #b45309;
 
-  /* Buttons / hero / splash gradients (light) */
-  --btn-bg: #4338ca;
-  --btn-bg-hover: #3730a3;
-  --cta-grad: linear-gradient(135deg, #fbbf24 0%, #f97316 100%);
-  --cta-grad-hover: linear-gradient(135deg, #f59e0b 0%, #ea580c 100%);
-  --hero-grad: linear-gradient(115deg, #5b21b6 0%, #9d174d 55%, #9a3412 100%);
-  --hero-sub: #fff7ed;
-  --topbar-grad: linear-gradient(90deg, #5b21b6 0%, #9d174d 100%);
-  --splash-grad: linear-gradient(165deg, #7c3aed 0%, #db2777 45%, #f59e0b 100%);
-  --score-grad: linear-gradient(135deg, #ede9fe 0%, #fce7f3 50%, #fef3c7 100%);
-  --timer-bg: #4c1d95;
-  --empty-bg: linear-gradient(180deg, #fff7ed 0%, #fdf2f8 100%);
+  --btn-bg: #14406b;
+  --btn-bg-hover: #0d2c4a;
+  --cta-grad: linear-gradient(135deg, #0e7c86 0%, #0a5f67 100%);
+  --cta-grad-hover: linear-gradient(135deg, #0a6a73 0%, #084a50 100%);
+  --hero-grad: linear-gradient(115deg, #0d2c4a 0%, #14406b 55%, #0e5a63 100%);
+  --hero-sub: #cfe3ee;
+  --topbar-grad: linear-gradient(90deg, #0d2c4a 0%, #123a5e 100%);
+  --splash-grad: linear-gradient(165deg, #0d2c4a 0%, #14406b 55%, #0e5a63 100%);
+  --score-grad: linear-gradient(135deg, #e8eff4 0%, #e0f2f3 100%);
+  --timer-bg: #0d2c4a;
+  --empty-bg: linear-gradient(180deg, #ffffff 0%, #e8eff4 100%);
 
-  /* Exam-family defaults (JEE indigo) — overridden per data-cat below */
-  --cat-accent: #4338ca;
-  --cat-tint: #e0e7ff;
-  --cat-text: #3730a3;
+  --cat-accent: #14406b;
+  --cat-tint: #e3ecf4;
+  --cat-text: #0d2c4a;
 
   --radius: 14px;
-  --shadow: 0 2px 10px rgba(90, 60, 20, 0.08);
+  --shadow: 0 2px 10px rgba(13, 44, 74, 0.08);
 }
 
-/* Dark theme — deep warm plum-charcoal, same accents brightened. */
 [data-theme="dark"] {
-  --navy: #a5b4fc;
-  --navy-dark: #e0e7ff;
-  --gold: #fbbf24;
-  --gold-dark: #fbbf24;
+  --navy: #7fb3d9;
+  --navy-dark: #d7e8f4;
+  --gold: #2bb3bf;
+  --gold-dark: #2bb3bf;
+  --on-gold: #062a2e;
   --danger-bg: #dc2626;
-  --bg: #211827;
-  --card: #2e2338;
-  --text: #f7f1e6;
-  --muted: #c8bdd2;
-  --border: #453652;
-  --heading: #fff9ef;
-  --link: #fcd34d;
-  --outline: #c4b5fd;
-  --surface-muted: #3a2c47;
-  --input-bg: #241a2e;
-  --track: #453652;
-  --gold-soft: #3a2c10;
+  --bg: #0e1a26;
+  --card: #162635;
+  --text: #e8f0f6;
+  --muted: #a8bccb;
+  --border: #284257;
+  --heading: #f0f6fb;
+  --link: #5fd3dc;
+  --outline: #7fb3d9;
+  --surface-muted: #1e3448;
+  --input-bg: #12222f;
+  --track: #284257;
+  --gold-soft: #0d3438;
   --green: #4ade80;
   --green-bg: #14532d;
   --green-text: #86efac;
   --red: #f87171;
   --red-bg: #7f1d1d;
   --red-text: #fca5a5;
-  --purple: #c4b5fd;
-  --purple-bg: #4c1d95;
-  --purple-text: #ddd6fe;
-  --gold-text: #fcd34d;
-  --streak: #fdba74;
-  --btn-bg: #6d28d9;
-  --btn-bg-hover: #5b21b6;
-  --cta-grad: linear-gradient(135deg, #fbbf24 0%, #fb923c 100%);
-  --cta-grad-hover: linear-gradient(135deg, #f59e0b 0%, #f97316 100%);
-  --hero-grad: linear-gradient(115deg, #5b21b6 0%, #9d174d 55%, #9a3412 100%);
-  --topbar-grad: linear-gradient(90deg, #4c1d95 0%, #831843 100%);
-  --splash-grad: linear-gradient(165deg, #4c1d95 0%, #9d174d 50%, #7c2d12 100%);
-  --score-grad: linear-gradient(135deg, #312e81 0%, #831843 55%, #7c2d12 100%);
-  --timer-bg: #6d28d9;
-  --empty-bg: linear-gradient(180deg, #3a2c47 0%, #3b2a3f 100%);
+  --purple: #5fd3dc;
+  --purple-bg: #0d3438;
+  --purple-text: #a5e8ed;
+  --gold-text: #5fd3dc;
+  --streak: #fbbf24;
+  --btn-bg: #1d5a8a;
+  --btn-bg-hover: #174a70;
+  --cta-grad: linear-gradient(135deg, #14919c 0%, #0e7c86 100%);
+  --cta-grad-hover: linear-gradient(135deg, #0e7c86 0%, #0a5f67 100%);
+  --hero-grad: linear-gradient(115deg, #0a2036 0%, #0d2c4a 55%, #0a4249 100%);
+  --hero-sub: #b9d2e2;
+  --topbar-grad: linear-gradient(90deg, #0a2036 0%, #0d2c4a 100%);
+  --splash-grad: linear-gradient(165deg, #0a2036 0%, #0d2c4a 55%, #0a4249 100%);
+  --score-grad: linear-gradient(135deg, #162635 0%, #0d3438 100%);
+  --timer-bg: #1d5a8a;
+  --empty-bg: linear-gradient(180deg, #162635 0%, #1e3448 100%);
   --shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
 }
 
 [data-theme="dark"] .error-box { border-color: rgba(248, 113, 113, 0.45); }
 [data-theme="dark"] .success-box { border-color: rgba(74, 222, 128, 0.45); }
-[data-theme="dark"] .info-box { border-color: rgba(251, 191, 36, 0.45); }
+[data-theme="dark"] .info-box { border-color: rgba(43, 179, 191, 0.45); }
 [data-theme="dark"] .palette button.answered,
-[data-theme="dark"] .palette button.marked { color: #211827; }
+[data-theme="dark"] .palette button.marked { color: #0e1a26; }
 
 /* ---------- Per exam-family colours ---------- */
-[data-cat="JEE"]      { --cat-accent: #4338ca; --cat-tint: #e0e7ff; --cat-text: #3730a3; }
-[data-cat="NEET"]     { --cat-accent: #0f766e; --cat-tint: #ccfbf1; --cat-text: #115e59; }
-[data-cat="Railways"] { --cat-accent: #c2410c; --cat-tint: #ffedd5; --cat-text: #9a3412; }
-[data-cat="SSC"]      { --cat-accent: #be123c; --cat-tint: #ffe4e6; --cat-text: #9f1239; }
-[data-cat="Banking"]  { --cat-accent: #7e22ce; --cat-tint: #f3e8ff; --cat-text: #6b21a8; }
+[data-cat="JEE"]      { --cat-accent: #14406b; --cat-tint: #e3ecf4; --cat-text: #0d2c4a; }
+[data-cat="NEET"]     { --cat-accent: #0e7c86; --cat-tint: #e0f2f3; --cat-text: #0a4a50; }
+[data-cat="UPSC"]     { --cat-accent: #7a5a1e; --cat-tint: #f4ecd9; --cat-text: #5c430f; }
+[data-cat="State PCS"]{ --cat-accent: #4a5d23; --cat-tint: #e9efdc; --cat-text: #37471a; }
+[data-cat="BPSC"]     { --cat-accent: #8a4a2b; --cat-tint: #f4e6dc; --cat-text: #66351e; }
+[data-cat="SSC"]      { --cat-accent: #33526e; --cat-tint: #e4ebf1; --cat-text: #243c52; }
+[data-cat="Railways"] { --cat-accent: #5b4a68; --cat-tint: #eae6ef; --cat-text: #43364e; }
+[data-cat="Banking"]  { --cat-accent: #20655a; --cat-tint: #e0efec; --cat-text: #174c43; }
 
-[data-theme="dark"] [data-cat="JEE"]      { --cat-accent: #818cf8; --cat-tint: #23265f; --cat-text: #c7d2fe; }
-[data-theme="dark"] [data-cat="NEET"]     { --cat-accent: #2dd4bf; --cat-tint: #134e4a; --cat-text: #99f6e4; }
-[data-theme="dark"] [data-cat="Railways"] { --cat-accent: #fb923c; --cat-tint: #431407; --cat-text: #fed7aa; }
-[data-theme="dark"] [data-cat="SSC"]      { --cat-accent: #fb7185; --cat-tint: #4c0519; --cat-text: #fecdd3; }
-[data-theme="dark"] [data-cat="Banking"]  { --cat-accent: #c084fc; --cat-tint: #3b0764; --cat-text: #e9d5ff; }
+[data-theme="dark"] [data-cat="JEE"]      { --cat-accent: #7fb3d9; --cat-tint: #17334d; --cat-text: #c2dcee; }
+[data-theme="dark"] [data-cat="NEET"]     { --cat-accent: #2bb3bf; --cat-tint: #0d3438; --cat-text: #a5e8ed; }
+[data-theme="dark"] [data-cat="UPSC"]     { --cat-accent: #d9b45b; --cat-tint: #38300f; --cat-text: #ecd9a3; }
+[data-theme="dark"] [data-cat="State PCS"]{ --cat-accent: #a3bf6a; --cat-tint: #26330f; --cat-text: #d2e3ae; }
+[data-theme="dark"] [data-cat="BPSC"]     { --cat-accent: #d99a6a; --cat-tint: #38220f; --cat-text: #ecc9a3; }
+[data-theme="dark"] [data-cat="SSC"]      { --cat-accent: #93aec4; --cat-tint: #1c3042; --cat-text: #c9d9e6; }
+[data-theme="dark"] [data-cat="Railways"] { --cat-accent: #b3a3c4; --cat-tint: #2a2233; --cat-text: #d9cfe6; }
+[data-theme="dark"] [data-cat="Banking"]  { --cat-accent: #5fc4b3; --cat-tint: #0f332c; --cat-text: #a3e0d4; }
 
 * { box-sizing: border-box; }
 
@@ -158,7 +165,7 @@ input, select, textarea { font-family: inherit; font-size: 1rem; }
 }
 .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.15rem; letter-spacing: 0.2px; }
 .brand img { width: 38px; height: 38px; border-radius: 50%; background: #fff; }
-.brand small { display: block; font-size: 0.68rem; font-weight: 500; color: #fcd34d; }
+.brand small { display: block; font-size: 0.68rem; font-weight: 500; color: #8fd6dc; }
 .topbar-spacer { flex: 1; }
 .pass-chip {
   background: var(--gold);
@@ -290,19 +297,19 @@ input, select, textarea { font-family: inherit; font-size: 1rem; }
 }
 .hero h2 { margin: 0 0 4px; color: #fff; font-size: 1.3rem; }
 .hero p { margin: 2px 0; color: var(--hero-sub); font-size: 0.9rem; }
-.hero .gold-text { color: #fcd34d; font-weight: 700; }
+.hero .gold-text { color: #8fd6dc; font-weight: 700; }
 .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
 @media (min-width: 640px) { .grid { grid-template-columns: repeat(3, 1fr); } }
 .exam-tile {
   background: var(--card); border: 1.5px solid var(--border); border-radius: var(--radius);
   padding: 14px; text-align: left; box-shadow: var(--shadow);
 }
-.exam-tile:hover { border-color: var(--gold); }
+.exam-tile:hover { border-color: var(--cat-accent); }
 .exam-tile[data-cat] {
   border-top: 4px solid var(--cat-accent);
   padding-top: 11px;
 }
-.exam-tile[data-cat]:hover { border-color: var(--cat-accent); box-shadow: 0 6px 18px rgba(90, 60, 20, 0.14); }
+.exam-tile[data-cat]:hover { border-color: var(--cat-accent); box-shadow: 0 6px 18px rgba(13, 44, 74, 0.16); }
 .exam-tile .cat {
   font-size: 0.7rem; font-weight: 800; letter-spacing: 0.6px; text-transform: uppercase;
   color: var(--gold-dark);
@@ -664,3 +671,48 @@ input, select, textarea { font-family: inherit; font-size: 1rem; }
 .why-item .why-icon { font-size: 1.4rem; }
 .why-item h4 { margin: 6px 0 4px; color: var(--heading); font-size: 0.95rem; }
 .why-item p { margin: 0; font-size: 0.85rem; color: var(--muted); }
+
+
+/* ---------- Category dropdown / sub-exam picker ---------- */
+.cat-picker { margin-bottom: 16px; }
+.cat-picker .field { margin-bottom: 0; }
+.subexam-row { display: flex; gap: 8px; flex-wrap: wrap; margin: 10px 0 4px; }
+.subexam-chip {
+  background: var(--card); border: 1.5px solid var(--border); color: var(--text);
+  border-radius: 999px; padding: 7px 14px; font-size: 0.88rem; font-weight: 700;
+}
+.subexam-chip.active { background: var(--btn-bg); border-color: var(--btn-bg); color: #fff; }
+[data-theme="dark"] .subexam-chip.active { color: #eaf4fb; }
+
+/* ---------- Pricing plans ---------- */
+.plan-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin: 14px 0; }
+.plan-card {
+  background: var(--card); border: 1.5px solid var(--border); border-radius: 12px;
+  padding: 14px 10px; text-align: center; color: var(--text);
+}
+.plan-card .plan-price { font-size: 1.5rem; font-weight: 900; color: var(--heading); }
+.plan-card .plan-label { font-size: 0.85rem; color: var(--muted); font-weight: 700; }
+.plan-card .plan-per { font-size: 0.75rem; color: var(--muted); }
+.plan-card.selected { border-color: var(--gold); background: var(--gold-soft); box-shadow: var(--shadow); }
+.plan-badge {
+  display: inline-block; background: var(--gold); color: var(--on-gold);
+  font-size: 0.68rem; font-weight: 800; padding: 2px 8px; border-radius: 999px; margin-bottom: 6px;
+}
+
+/* ---------- Profile ---------- */
+.profile-head { display: flex; gap: 14px; align-items: center; }
+.avatar {
+  width: 58px; height: 58px; border-radius: 50%; flex-shrink: 0;
+  background: var(--hero-grad); color: #fff; font-weight: 900; font-size: 1.4rem;
+  display: inline-flex; align-items: center; justify-content: center;
+}
+.kv-row { display: flex; justify-content: space-between; gap: 12px; padding: 8px 0; border-top: 1px solid var(--border); font-size: 0.92rem; }
+.kv-row:first-of-type { border-top: 0; }
+.kv-row .k { color: var(--muted); }
+.kv-row .v { font-weight: 700; color: var(--heading); text-align: right; }
+
+/* ---------- Current affairs ---------- */
+.ca-item { padding: 12px 0; border-top: 1px solid var(--border); }
+.ca-item:first-of-type { border-top: 0; }
+.ca-date { font-size: 0.78rem; font-weight: 800; color: var(--gold-dark); text-transform: uppercase; letter-spacing: 0.4px; }
+.ca-title { font-weight: 800; color: var(--heading); margin: 2px 0 4px; }

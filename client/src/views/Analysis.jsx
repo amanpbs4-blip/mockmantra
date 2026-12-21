@@ -4,17 +4,17 @@ import { addBookmark, getRevision, qOptions, qSolution, qText, saveMistakeReason
 const LETTERS = ['A', 'B', 'C', 'D'];
 
 const MISTAKE_REASONS = [
-  { key: 'concept', label: 'Concept nahi aata' },
+  { key: 'concept', label: 'Concept not clear' },
   { key: 'silly', label: 'Silly mistake' },
-  { key: 'time', label: 'Time khatam' },
-  { key: 'guess', label: 'Guess kiya tha' },
+  { key: 'time', label: 'Ran out of time' },
+  { key: 'guess', label: 'Guessed the answer' },
 ];
 
 // Deterministic confetti pieces (no random on every render).
 const CONFETTI = Array.from({ length: 24 }, (_, i) => ({
   left: (i * 37 + 5) % 100,
   delay: ((i * 7) % 10) / 10,
-  color: ['#f5b301', '#16a34a', '#7c3aed', '#dc2626', '#1e2a4a'][i % 5],
+  color: ['#0e7c86', '#16a34a', '#14406b', '#d9a441', '#5fd3dc'][i % 5],
   size: 6 + (i % 3) * 3,
 }));
 
@@ -54,7 +54,7 @@ export default function Analysis({ analysis, lang, onLangChange, onRevise, onBac
       await saveMistakeReasons(analysis.attemptId, next);
       setReasonSaved((p) => ({ ...p, [qId]: true }));
     } catch (err) {
-      alert(err.message || 'Reason save nahi hua. Dobara try karo.');
+      alert(err.message || 'Could not save the reason. Please try again.');
     } finally {
       setReasonSaving((p) => ({ ...p, [qId]: false }));
     }
@@ -71,7 +71,7 @@ export default function Analysis({ analysis, lang, onLangChange, onRevise, onBac
       await addBookmark(q);
       setBookmarked((prev) => new Set(prev).add(q.id));
     } catch (err) {
-      alert(err.message || 'Bookmark save nahi hua.');
+      alert(err.message || 'Could not save the bookmark.');
     } finally {
       setBmBusy((p) => ({ ...p, [q.id]: false }));
     }
@@ -85,7 +85,7 @@ export default function Analysis({ analysis, lang, onLangChange, onRevise, onBac
       const rev = await getRevision(analysis.attemptId);
       onRevise(rev, analysis);
     } catch (err) {
-      setRevError(err.message || 'Revision questions load nahi hui.');
+      setRevError(err.message || 'Could not load the revision questions.');
     } finally {
       setRevBusy(false);
     }
@@ -94,8 +94,8 @@ export default function Analysis({ analysis, lang, onLangChange, onRevise, onBac
   const verdict = (q) => {
     if (q.chosen === undefined || q.chosen === null) return { cls: 'skipped', label: 'Skipped' };
     return q.chosen === q.correctAnswer
-      ? { cls: 'correct', label: '✓ Sahi' }
-      : { cls: 'wrong', label: '✗ Galat' };
+      ? { cls: 'correct', label: '✓ Correct' }
+      : { cls: 'wrong', label: '✗ Wrong' };
   };
 
   return (
@@ -137,7 +137,7 @@ export default function Analysis({ analysis, lang, onLangChange, onRevise, onBac
           </div>
           {wrongQs.length > 0 && (
             <button className="btn btn-gold btn-sm" onClick={startRevision} disabled={revBusy}>
-              {revBusy ? 'Load ho raha hai…' : `Revise Wrong Questions (${wrongQs.length})`}
+              {revBusy ? 'Loading…' : `Revise Wrong Questions (${wrongQs.length})`}
             </button>
           )}
           <button className="btn btn-outline btn-sm" onClick={onBack}>Dashboard</button>
@@ -164,8 +164,8 @@ export default function Analysis({ analysis, lang, onLangChange, onRevise, onBac
       )}
 
       <div className="card">
-        <h3>Har Question ka Review</h3>
-        {qs.length === 0 && <p className="muted">Review ke liye koi question nahi mila.</p>}
+        <h3>Question-by-Question Review</h3>
+        {qs.length === 0 && <p className="muted">No questions found for review.</p>}
         {qs.map((q, i) => {
           const v = verdict(q);
           const sol = qSolution(q, lang);
@@ -188,17 +188,17 @@ export default function Analysis({ analysis, lang, onLangChange, onRevise, onBac
                   return (
                     <div key={oi} className={`option ${cls}`} style={{ cursor: 'default' }}>
                       <span className="letter">{LETTERS[oi]}</span>
-                      <span>{opt}{oi === q.correctAnswer ? ' ✓ (Sahi jawab)' : ''}{oi === q.chosen && oi !== q.correctAnswer ? ' — tumhara jawab' : ''}</span>
+                      <span>{opt}{oi === q.correctAnswer ? ' ✓ (Correct answer)' : ''}{oi === q.chosen && oi !== q.correctAnswer ? ' — your answer' : ''}</span>
                     </div>
                   );
                 })}
               </div>
               {sol && (
-                <div className="solution"><b>Solution:</b> {sol}</div>
+                <div className="solution"><b>Step-by-Step Solution:</b>{'\n'}{sol}</div>
               )}
               {v.cls === 'wrong' && (
                 <div className="mistake-tags">
-                  <span className="mistake-tags-label">Galti kyun hui? {reasonSaved[q.id] ? <span className="saved-tick">✓ Saved</span> : ''}</span>
+                  <span className="mistake-tags-label">Why did this go wrong? {reasonSaved[q.id] ? <span className="saved-tick">✓ Saved</span> : ''}</span>
                   <div className="row" style={{ gap: 6 }}>
                     {MISTAKE_REASONS.map((r) => (
                       <button
@@ -219,7 +219,7 @@ export default function Analysis({ analysis, lang, onLangChange, onRevise, onBac
                 onClick={() => bookmarkQ(q)}
                 disabled={bookmarked.has(q.id) || bmBusy[q.id]}
               >
-                {bookmarked.has(q.id) ? '✓ Bookmarked' : bmBusy[q.id] ? 'Save ho raha hai…' : '🔖 Bookmark karo'}
+                {bookmarked.has(q.id) ? '✓ Bookmarked' : bmBusy[q.id] ? 'Saving…' : '🔖 Bookmark'}
               </button>
             </div>
           );

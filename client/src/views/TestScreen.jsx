@@ -94,7 +94,7 @@ export default function TestScreen({ title, questions, durationMin, kind, testId
         try { localStorage.setItem(PENDING_SUBMIT_KEY, JSON.stringify(payload)); } catch { /* ignore */ }
         setOfflinePending(true);
       } else {
-        setError(err.message || 'Submit nahi hua. Dobara try karo.');
+        setError(err.message || 'Could not submit. Please try again.');
       }
     }
   };
@@ -113,7 +113,7 @@ export default function TestScreen({ title, questions, durationMin, kind, testId
       setSubmitting(false);
       if (!(err instanceof ApiError && err.status === 0)) {
         setOfflinePending(false);
-        setError(err.message || 'Submit nahi hua. Dobara try karo.');
+        setError(err.message || 'Could not submit. Please try again.');
       }
       // Still offline — stay in the pending state, retry later.
     }
@@ -177,8 +177,8 @@ export default function TestScreen({ title, questions, durationMin, kind, testId
       <div className="container narrow">
         <div className="empty">
           <img className="owl" src="/owl.svg" alt="owl" />
-          <p>Is test mein koi question nahi mila.</p>
-          <button className="btn" onClick={onExit}>Wapas Jao</button>
+          <p>No questions were found in this test.</p>
+          <button className="btn" onClick={onExit}>Go Back</button>
         </div>
       </div>
     );
@@ -223,10 +223,10 @@ export default function TestScreen({ title, questions, durationMin, kind, testId
       {offlinePending && (
         <div className="info-box offline-banner">
           📶 <b>Offline — answers saved, will submit when online.</b>
-          <span className="muted"> Tumhare answers is device par safe hain. Connection wapas aate hi test apne aap submit ho jayega.</span>
+          <span className="muted"> Your answers are safe on this device. The test will submit automatically when the connection returns.</span>
           <div className="mt">
             <button className="btn btn-gold btn-sm" onClick={retrySubmit} disabled={submitting}>
-              {submitting ? 'Submit ho raha hai…' : 'Abhi Dobara Submit Karo'}
+              {submitting ? 'Submitting…' : 'Retry Submit Now'}
             </button>
           </div>
         </div>
@@ -254,7 +254,7 @@ export default function TestScreen({ title, questions, durationMin, kind, testId
           </div>
           <div className="row space-between mt">
             <button className="btn btn-outline btn-sm" onClick={toggleMark}>
-              {marked.has(idx) ? '★ Marked — hatao' : '☆ Mark for Review'}
+              {marked.has(idx) ? '★ Marked — Remove' : '☆ Mark for Review'}
             </button>
             <div className="row">
               <button className="btn btn-outline btn-sm" disabled={idx === 0} onClick={() => setIdx(idx - 1)}>
@@ -295,15 +295,15 @@ export default function TestScreen({ title, questions, durationMin, kind, testId
             <span><span className="dot" style={{ background: 'var(--purple)' }} />Marked ({counts.marked})</span>
             <span><span className="dot" style={{ background: '#cbd5e1' }} />Not answered</span>
           </div>
-          <button className="btn btn-outline btn-block mt" onClick={exitTest}>Test Chhodo (bina submit)</button>
-          <p className="small muted mt">Time khatam hote hi test auto-submit ho jayega.</p>
+          <button className="btn btn-outline btn-block mt" onClick={exitTest}>Leave Test (without submitting)</button>
+          <p className="small muted mt">The test will auto-submit when the time runs out.</p>
         </div>
       </div>
 
       {confirming && (
         <div className="confirm-overlay">
           <div className="confirm-box">
-            <h3>Test submit karein?</h3>
+            <h3>Submit this test?</h3>
             <p>
               Answered: <b>{counts.answered}</b> / {questions.length}
               <br />
@@ -311,12 +311,12 @@ export default function TestScreen({ title, questions, durationMin, kind, testId
               <br />
               Marked for review: <b>{counts.marked}</b>
             </p>
-            <p className="muted small">Submit ke baad answers change nahi honge. Analysis mein score, rank aur solutions milenge.</p>
+            <p className="muted small">Answers cannot be changed after submission. Your score, rank and step-by-step solutions will appear in the analysis.</p>
             <div className="row">
               <button className="btn btn-gold" onClick={submit} disabled={submitting}>
-                {submitting ? 'Submit ho raha hai…' : 'Haan, Submit Karo'}
+                {submitting ? 'Submitting…' : 'Yes, Submit'}
               </button>
-              <button className="btn btn-outline" onClick={() => setConfirming(false)}>Wapas Jao</button>
+              <button className="btn btn-outline" onClick={() => setConfirming(false)}>Go Back</button>
             </div>
           </div>
         </div>

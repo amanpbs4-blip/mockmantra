@@ -5,7 +5,7 @@ RRB NTPC, RRB JE, RRB Group D, SSC CGL, SSC CHSL, SSC GD, SSC MTS, IBPS PO,
 IBPS Clerk, SBI PO, SBI Clerk, RBI Assistant** — 16 sub-exams, 40 full-length
 tests each (20 Previous Year Papers + 20 New Mock Tests), bilingual
 Hindi + English, with test analysis, revision, adaptive practice and a
-₹10/day pass.
+pass plans (₹9/day, ₹29/week, ₹49/month, ₹99/3 months).
 
 > **You own this code.** It is a standalone project: run it locally, deploy it
 > to your own hosting, and publish it to the Play Store. No MockMantra data
@@ -20,7 +20,7 @@ npm run dev            # starts backend on :5000 and frontend on :5173
 
 Open http://localhost:5173. The demo flow: enter a mobile number → the
 6-digit OTP is **shown on screen** (demo mode) → fill name, email and target
-exam → activate the ₹10 demo pass → dashboard with all tests.
+exam → activate the demo pass → dashboard with all tests.
 
 Production single-server mode:
 
@@ -103,11 +103,11 @@ mockmantra/
   JEE Main 75/180, NEET 180/720 marks, Banking 100/60, etc.) and real
   negative marking (ALP/NTPC −1/3, SSC −0.5, Banking −0.25, JEE/NEET −1).
 - **Flow:** mobile → 6-digit OTP → profile (name, email, target exam) →
-  ₹10/day pass → dashboard. Tests stay locked without login + profile +
+  pass plans (₹9/day, ₹29/week, ₹49/month, ₹99/3 months) → dashboard. Tests stay locked without login + profile +
   active pass.
 - **Login session (30 months):** once logged in with OTP, the user stays
   logged in for **30 months** (sliding expiry — every use extends it to a
-  full 30 months; only an explicit Logout ends it). The ₹10 day pass is
+  full 30 months; only an explicit Logout ends it). The pass is
   separate and lasts 24 hours: when it expires, the app shows ONLY the
   payment step — the user is never asked to log in / enter OTP again, and
   while the pass is active the payment screen never appears.
@@ -136,7 +136,7 @@ mockmantra/
 | Feature | Now (demo) | To go live |
 |---|---|---|
 | OTP | Code shown on screen (`DEMO_OTP=true`) | Set `DEMO_OTP=false` + `MSG91_AUTH_KEY` (+ `MSG91_TEMPLATE_ID`) or Twilio keys in `server/.env`. See `server/src/sms.js`. |
-| ₹10 pass | Activates instantly (`method: "demo"`) | Set `RAZORPAY_KEY_ID` + `RAZORPAY_KEY_SECRET`. The frontend then opens Razorpay Checkout with a real order; the server verifies the payment signature. See `server/src/payments.js`. |
+| pass | Activates instantly (`method: "demo"`) | Set `RAZORPAY_KEY_ID` + `RAZORPAY_KEY_SECRET`. The frontend then opens Razorpay Checkout with a real order; the server verifies the payment signature. See `server/src/payments.js`. |
 | Data | SQLite file `server/data/mockmantra.db` | Same file works in production; back it up. For heavy traffic, move to Postgres (the queries are plain SQL). |
 
 **Never commit real keys.** Copy `.env.example` to `server/.env` and keep it

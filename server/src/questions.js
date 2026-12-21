@@ -64,6 +64,61 @@ function realToQuestion(r, examId, type, num, index) {
   };
 }
 
+
+/** Turn a one-line solution into clear step-by-step lines.
+ *  Already-stepped solutions (fact questions) pass through unchanged. */
+export function elaborateSolution(text, lang = 'en') {
+  const t = String(text || '').trim();
+  if (!t) return t;
+  if (/^(Step|चरण)\s*1/.test(t)) return t;
+  // Split on sentence ends, semicolons and implication arrows.
+  const parts = t
+    .split(/(?<=[.।])\s+|;\s*|\s*⇒\s*/)
+    .map((x) => x.trim().replace(/[.।]$/, ''))
+    .filter(Boolean);
+  if (parts.length <= 1) {
+    const label = lang === 'hi' ? 'चरण' : 'Step';
+    const ans = lang === 'hi' ? 'उत्तर' : 'Answer';
+    return `${label} 1: ${parts[0] || t}.\n${ans}: ${parts[0] || t}.`;
+  }
+  const label = lang === 'hi' ? 'चरण' : 'Step';
+  const lines = parts.map((part, i) => `${label} ${i + 1}: ${part}.`);
+  lines.push(`${lang === 'hi' ? 'उत्तर' : 'Answer'}: ${parts[parts.length - 1]}.`);
+  return lines.join('\n');
+}
+
+function withSteps(q) {
+  return {
+    ...q,
+    solutionEn: elaborateSolution(q.solutionEn, 'en'),
+    solutionHi: elaborateSolution(q.solutionHi, 'hi')
+  };
+}
+
+const normQ = (q) => String(q.qEn || '').toLowerCase().replace(/\s+/g, ' ').trim();
+
+/** Generate one question for a slot, retrying with variant seeds until it
+ *  is not a repeat of a question already used in this paper/quiz. */
+function uniqueQuestion(seedBase, subject, examId, used, topic = undefined) {
+  let last = null;
+  for (let attempt = 0; attempt < 400; attempt++) {
+    const seed = attempt === 0 ? seedBase : `${seedBase}:retry${attempt}`;
+    const g = topic !== undefined
+      ? generateQuestionForTopic(seed, subject, topic, examId)
+      : generateQuestionFor(seed, subject, examId);
+    last = g;
+    if (!used.has(normQ(g))) {
+      used.add(normQ(g));
+      return g;
+    }
+  }
+  // Bank exhausted for this subject: keep the last generated question
+  // (should not happen with current bank sizes; logged for visibility).
+  console.warn('[questions] could not dedupe', seedBase, subject);
+  used.add(normQ(last));
+  return last;
+}
+
 /** Build a full-length paper. Returns { test, questions } (WITH answers —
  *  the route layer strips answers before sending to the client). */
 export function buildPaper(examId, type, num) {
@@ -73,19 +128,25 @@ export function buildPaper(examId, type, num) {
   for (const s of exam.subjects) {
     for (let i = 0; i < s.count; i++) slots.push(s.name);
   }
+  const used = new Set();
   const questions = slots.map((subject, i) => {
-    const g = generateQuestionFor(`${examId}:${type}:${num}:${i}`, subject, examId);
-    return {
+    const g = uniqueQuestion(`${examId}:${type}:${num}:${i}`, subject, examId, used);
+    return withSteps({
       id: `${examId}:${type}:${num}:${i}`,
       subject, topic: g.topic, kind: 'practice',
       qEn: g.qEn, qHi: g.qHi, optionsEn: g.optionsEn, optionsHi: g.optionsHi,
       answer: g.answer, solutionEn: g.solutionEn, solutionHi: g.solutionHi
-    };
+    });
   });
   if (type === 'pyq') {
     const reals = rotatedRealPyqs(examId, num);
+    const realUsed = new Set();
     reals.forEach((r, k) => {
-      if (k < questions.length) questions[k] = realToQuestion(r, examId, type, num, k);
+      if (k >= questions.length) return;
+      const key = String(r.questionEn || '').toLowerCase().replace(/\s+/g, ' ').trim();
+      if (realUsed.has(key)) return; // never repeat a real PYQ in one paper
+      realUsed.add(key);
+      questions[k] = withSteps(realToQuestion(r, examId, type, num, k));
     });
   }
   return {
@@ -126,13 +187,14 @@ export function buildTopicQuiz(examId, subject, dateStr = istDateStr()) {
   const exam = getExam(examId);
   if (!exam || !exam.subjects.some((s) => s.name === subject)) return null;
   const quizId = `${examId}:topic:${encodeURIComponent(subject)}:${dateStr}`;
+  const used = new Set();
   const questions = Array.from({ length: 15 }, (_, i) => {
-    const g = generateQuestionForTopic(`${quizId}:${i}`, subject, null, examId);
-    return {
+    const g = uniqueQuestion(`${quizId}:${i}`, subject, examId, used, null);
+    return withSteps({
       id: `${quizId}:${i}`, subject, topic: g.topic, kind: 'practice',
       qEn: g.qEn, qHi: g.qHi, optionsEn: g.optionsEn, optionsHi: g.optionsHi,
       answer: g.answer, solutionEn: g.solutionEn, solutionHi: g.solutionHi
-    };
+    });
   });
   return { quizId, exam: examId, subject, questions };
 }
@@ -143,15 +205,16 @@ export function buildDailyQuiz(examId, dateStr = istDateStr()) {
   const quizId = `${examId}:daily:${dateStr}`;
   const alloc = allocateCounts(exam, 10);
   const questions = [];
+  const used = new Set();
   let idx = 0;
   for (const { subject, count } of alloc) {
     for (let i = 0; i < count; i++) {
-      const g = generateQuestionFor(`${quizId}:${idx}`, subject, examId);
-      questions.push({
+      const g = uniqueQuestion(`${quizId}:${idx}`, subject, examId, used);
+      questions.push(withSteps({
         id: `${quizId}:${idx}`, subject, topic: g.topic, kind: 'practice',
         qEn: g.qEn, qHi: g.qHi, optionsEn: g.optionsEn, optionsHi: g.optionsHi,
         answer: g.answer, solutionEn: g.solutionEn, solutionHi: g.solutionHi
-      });
+      }));
       idx++;
     }
   }
@@ -164,16 +227,17 @@ export function buildAdaptiveQuiz(examId, topics, dateStr = istDateStr()) {
   const slug = topics.map((t) => encodeURIComponent(t)).join('+');
   const quizId = `${examId}:adaptive:${dateStr}:${slug}`;
   const questions = [];
+  const used = new Set();
   for (let i = 0; i < 15; i++) {
     const topic = topics[i % topics.length];
     // Find which subject this topic belongs to (probe the exam's subjects).
     const subject = subjectForTopic(exam, topic);
-    const g = generateQuestionForTopic(`${quizId}:${i}`, subject, topic, examId);
-    questions.push({
+    const g = uniqueQuestion(`${quizId}:${i}`, subject, examId, used, topic);
+    questions.push(withSteps({
       id: `${quizId}:${i}`, subject, topic: g.topic, kind: 'practice',
       qEn: g.qEn, qHi: g.qHi, optionsEn: g.optionsEn, optionsHi: g.optionsHi,
       answer: g.answer, solutionEn: g.solutionEn, solutionHi: g.solutionHi
-    });
+    }));
   }
   return { quizId, exam: examId, topics, questions };
 }
@@ -187,9 +251,28 @@ export function subjectForTopic(exam, topic) {
   return exam.subjects[0].name;
 }
 
+/** Daily current-affairs quiz (10 questions, freshly written bank). */
+export function buildCurrentAffairsQuiz(dateStr = istDateStr()) {
+  const quizId = `current-affairs:daily:${dateStr}`;
+  const used = new Set();
+  const questions = Array.from({ length: 10 }, (_, i) => {
+    const g = uniqueQuestion(`${quizId}:${i}`, 'Current Affairs', '', used);
+    return withSteps({
+      id: `${quizId}:${i}`, subject: 'Current Affairs', topic: g.topic, kind: 'practice',
+      qEn: g.qEn, qHi: g.qHi, optionsEn: g.optionsEn, optionsHi: g.optionsHi,
+      answer: g.answer, solutionEn: g.solutionEn, solutionHi: g.solutionHi
+    });
+  });
+  return { quizId, exam: 'current-affairs', date: dateStr, questions };
+}
+
 /** Rebuild any paper/quiz from its id (used for grading + revision). */
 export function getQuestionsByTestId(testIdStr) {
   const parts = String(testIdStr).split(':');
+  if (parts[0] === 'current-affairs' && parts[1] === 'daily') {
+    const quiz = buildCurrentAffairsQuiz(parts[2]);
+    return { kind: 'current-affairs', exam: 'current-affairs', questions: quiz.questions };
+  }
   if (parts.length >= 3 && parts[1] === 'daily') {
     const [examId, , dateStr] = parts;
     const quiz = buildDailyQuiz(examId, dateStr);

@@ -12,7 +12,7 @@ export default function Bookmarks({ lang, onLangChange, onBack }) {
     setLoading(true);
     getBookmarks()
       .then((res) => setItems(res.bookmarks || []))
-      .catch((err) => setError(err.message || 'Bookmarks load nahi hui.'))
+      .catch((err) => setError(err.message || 'Could not load bookmarks.'))
       .finally(() => setLoading(false));
   };
 
@@ -23,14 +23,14 @@ export default function Bookmarks({ lang, onLangChange, onBack }) {
       await deleteBookmark(id);
       setItems((prev) => prev.filter((b) => b.id !== id));
     } catch (err) {
-      setError(err.message || 'Bookmark delete nahi hua.');
+      setError(err.message || 'Could not delete the bookmark.');
     }
   };
 
   return (
     <div className="container">
       <div className="row space-between mb">
-        <h2 style={{ margin: 0, color: 'var(--navy-dark)' }}>🔖 Mere Bookmarks</h2>
+        <h2 style={{ margin: 0, color: 'var(--navy-dark)' }}>🔖 My Bookmarks</h2>
         <div className="row">
           <div className="lang-toggle" style={{ borderColor: 'var(--navy)' }}>
             <button className={lang === 'en' ? 'active' : ''} onClick={() => onLangChange('en')} style={{ color: lang === 'en' ? 'var(--navy-dark)' : 'var(--navy)' }}>EN</button>
@@ -43,12 +43,12 @@ export default function Bookmarks({ lang, onLangChange, onBack }) {
       {error && <div className="error-box">{error}</div>}
 
       {loading ? (
-        <div className="loading"><img className="owl" src="/owl.svg" alt="loading" /><p>Load ho raha hai…</p></div>
+        <div className="loading"><img className="owl" src="/owl.svg" alt="loading" /><p>Loading…</p></div>
       ) : items.length === 0 ? (
         <div className="card empty">
           <img className="owl" src="/owl.svg" alt="owl" />
-          <p><b>Abhi koi bookmark nahi hai.</b></p>
-          <p className="small">Analysis screen par kisi bhi question ke neeche "Bookmark karo" dabao — wo yahan save ho jayega, revision ke liye.</p>
+          <p><b>No bookmarks yet.</b></p>
+          <p className="small">Tap "Bookmark" below any question on the analysis screen — it will be saved here for revision.</p>
         </div>
       ) : (
         items.map((b) => {
@@ -68,14 +68,14 @@ export default function Bookmarks({ lang, onLangChange, onBack }) {
                 {qOptions(q, lang).map((opt, i) => (
                   <div key={i} className={`option ${i === q.correctAnswer ? 'correct' : ''}`} style={{ cursor: 'default' }}>
                     <span className="letter">{LETTERS[i]}</span>
-                    <span>{opt}{i === q.correctAnswer ? ' ✓ (Sahi jawab)' : ''}</span>
+                    <span>{opt}{i === q.correctAnswer ? ' ✓ (Correct answer)' : ''}</span>
                   </div>
                 ))}
               </div>
-              {sol && <div className="solution"><b>Solution:</b> {sol}</div>}
+              {sol && <div className="solution"><b>Step-by-Step Solution:</b>{'\n'}{sol}</div>}
               <div className="row space-between mt">
                 <span className="small muted">{b.createdAt ? new Date(b.createdAt).toLocaleDateString('en-IN') : ''}</span>
-                <button className="btn btn-danger btn-sm" onClick={() => remove(b.id)}>Remove karo</button>
+                <button className="btn btn-danger btn-sm" onClick={() => remove(b.id)}>Remove</button>
               </div>
             </div>
           );

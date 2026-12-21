@@ -5,7 +5,7 @@ const OTP_LEN = 6;
 
 export default function Login({ onLoggedIn }) {
   const [phone, setPhone] = useState('');
-  const [step, setStep] = useState('phone'); // 'phone' | 'otp'
+  const [step, setStep] = useState('phone');
   const [otp, setOtp] = useState(Array(OTP_LEN).fill(''));
   const [demoOtp, setDemoOtp] = useState(null);
   const [expiresIn, setExpiresIn] = useState(300);
@@ -20,7 +20,7 @@ export default function Login({ onLoggedIn }) {
     e && e.preventDefault();
     const p = cleanPhone(phone);
     if (p.length !== 10) {
-      setError('Sahi 10-digit mobile number daalo.');
+      setError('Please enter a valid 10-digit mobile number.');
       return;
     }
     setError('');
@@ -30,10 +30,10 @@ export default function Login({ onLoggedIn }) {
       setDemoOtp(res.demo ? res.otp || null : null);
       setExpiresIn(res.expiresInSec || 300);
       setStep('otp');
-      setNotice(res.demo ? '' : 'OTP SMS se bheja gaya hai.');
+      setNotice(res.demo ? '' : 'An OTP has been sent to your mobile number by SMS.');
       setTimeout(() => inputsRef.current[0] && inputsRef.current[0].focus(), 50);
     } catch (err) {
-      setError(err.message || 'OTP bhejne mein problem hui. Dobara try karo.');
+      setError(err.message || 'Could not send the OTP. Please try again.');
     } finally {
       setBusy(false);
     }
@@ -55,7 +55,7 @@ export default function Login({ onLoggedIn }) {
     e && e.preventDefault();
     const code = otp.join('');
     if (code.length !== OTP_LEN) {
-      setError('Poora 6-digit OTP daalo.');
+      setError('Please enter the complete 6-digit OTP.');
       return;
     }
     setError('');
@@ -65,7 +65,7 @@ export default function Login({ onLoggedIn }) {
       if (res.token) setToken(res.token);
       onLoggedIn(res.user || null);
     } catch (err) {
-      setError(err.message || 'Galat OTP. Dobara try karo.');
+      setError(err.message || 'Incorrect OTP. Please try again.');
       setOtp(Array(OTP_LEN).fill(''));
       inputsRef.current[0] && inputsRef.current[0].focus();
     } finally {
@@ -78,7 +78,7 @@ export default function Login({ onLoggedIn }) {
       <div className="splash-card">
         <img className="owl owl-float" src="/owl.svg" alt="MockMantra owl" />
         <h1>Mock<span>Mantra</span></h1>
-        <p className="tag">Previous Year Papers + Mock Tests — JEE • NEET • Railways • SSC • Banking</p>
+        <p className="tag">Previous Year Papers + Mock Tests — JEE • NEET • UPSC • SSC • Railways • Banking</p>
 
         {error && <div className="error-box">{error}</div>}
         {notice && <div className="success-box">{notice}</div>}
@@ -91,22 +91,22 @@ export default function Login({ onLoggedIn }) {
                 id="phone"
                 type="tel"
                 inputMode="numeric"
-                placeholder="98102 62081"
+                placeholder="Enter your 10-digit mobile number"
                 value={phone}
                 onChange={(e) => setPhone(e.target.value)}
                 autoComplete="tel"
               />
-              <div className="hint">10-digit Indian mobile number. OTP se login hoga — password ki zaroorat nahi.</div>
+              <div className="hint">Login with an OTP — no password needed. Explore the app free; one test in every exam is open without payment.</div>
             </div>
             <button className="btn btn-gold btn-block" type="submit" disabled={busy}>
-              {busy ? 'OTP bhej rahe hain…' : 'OTP Bhejo'}
+              {busy ? 'Sending OTP…' : 'Send OTP'}
             </button>
-            <p className="muted small mt">₹10 Day Pass — 24 hours unlimited tests. Pehle login karo, phir pass lo.</p>
+            <p className="muted small mt">Pass plans start at ₹9 for 1 day — ₹29/week, ₹49/month, ₹99/3 months.</p>
           </form>
         ) : (
           <form onSubmit={verify}>
             <p className="muted" style={{ margin: '0 0 4px' }}>
-              OTP bheja gaya: <b>+91 {cleanPhone(phone)}</b>
+              OTP sent to: <b>+91 {cleanPhone(phone)}</b>
             </p>
             <div className="otp-boxes">
               {otp.map((d, i) => (
@@ -125,20 +125,20 @@ export default function Login({ onLoggedIn }) {
             </div>
             {demoOtp && (
               <div className="demo-otp">
-                Demo mode — tumhara OTP: <b>{demoOtp}</b>
-                <div className="small muted">Demo mein OTP screen par dikhta hai. Production mein SMS se aayega.</div>
+                Demo mode — your OTP is: <b>{demoOtp}</b>
+                <div className="small muted">In demo mode the OTP is shown on screen. In production it arrives by SMS.</div>
               </div>
             )}
-            <p className="small muted">OTP {Math.floor(expiresIn / 60)} minute mein expire hoga.</p>
+            <p className="small muted">The OTP expires in {Math.floor(expiresIn / 60)} minutes.</p>
             <button className="btn btn-gold btn-block" type="submit" disabled={busy}>
-              {busy ? 'Verify ho raha hai…' : 'Login Karo'}
+              {busy ? 'Verifying…' : 'Login'}
             </button>
             <div className="row mt" style={{ justifyContent: 'center' }}>
               <button type="button" className="link-btn" onClick={sendOtp} disabled={busy}>
-                OTP dobara bhejo
+                Resend OTP
               </button>
               <button type="button" className="link-btn" onClick={() => { setStep('phone'); setError(''); setOtp(Array(OTP_LEN).fill('')); }}>
-                Number badlo
+                Change Number
               </button>
             </div>
           </form>
