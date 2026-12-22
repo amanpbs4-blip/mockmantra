@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { getExams, getMyProfile, saveProfile } from '../api.js';
+import { t } from '../i18n.js';
 
 export const CATEGORY_ORDER = ['JEE', 'NEET', 'UPSC', 'State PCS', 'BPSC', 'SSC', 'Railways', 'Banking'];
 
@@ -22,7 +23,7 @@ function fmtDate(iso) {
 }
 
 // mode: 'onboarding' (first-time setup) | 'view' (profile page with edit)
-export default function Profile({ user, mode = 'onboarding', onSaved, onBack, onNeedPass }) {
+export default function Profile({ lang = 'en', user, mode = 'onboarding', onSaved, onBack, onNeedPass }) {
   const [exams, setExams] = useState([]);
   const [name, setName] = useState(user?.name || '');
   const [email, setEmail] = useState(user?.email || '');
@@ -96,30 +97,30 @@ export default function Profile({ user, mode = 'onboarding', onSaved, onBack, on
   const form = (
     <form onSubmit={submit}>
       <div className="field">
-        <label htmlFor="name">Full Name</label>
-        <input id="name" value={name} onChange={(e) => setName(e.target.value)} placeholder="Enter your full name" />
+        <label htmlFor="name">{t(lang, 'fullName')}</label>
+        <input id="name" value={name} onChange={(e) => setName(e.target.value)} placeholder={t(lang, 'fullNamePh')} />
       </div>
       <div className="field">
-        <label htmlFor="email">Email</label>
+        <label htmlFor="email">{t(lang, 'email')}</label>
         <input id="email" type="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="you@example.com" />
       </div>
       <div className="field">
-        <label htmlFor="dob">Date of Birth</label>
+        <label htmlFor="dob">{t(lang, 'dateOfBirth')}</label>
         <input id="dob" type="date" value={dob} onChange={(e) => setDob(e.target.value)} />
       </div>
       <div className="field">
-        <label htmlFor="category">Which exam are you preparing for?</label>
+        <label htmlFor="category">{t(lang, 'whichExam')}</label>
         <select id="category" value={category} onChange={(e) => chooseCategory(e.target.value)}>
-          <option value="">— Select exam —</option>
+          <option value="">{t(lang, 'selectExamOpt')}</option>
           {grouped.map((g) => (
             <option key={g.cat} value={g.cat}>{g.cat}</option>
           ))}
         </select>
-        <div className="hint">Your home screen will show tests for this exam first. You can view all exams any time.</div>
+        <div className="hint">{t(lang, 'whichExamHint')}</div>
       </div>
       {category && (
         <div className="field">
-          <label>{category} — choose your paper</label>
+          <label>{t(lang, 'choosePaper', { cat: category })}</label>
           <div className="subexam-row">
             {subExams.map((ex) => (
               <button
@@ -135,7 +136,7 @@ export default function Profile({ user, mode = 'onboarding', onSaved, onBack, on
         </div>
       )}
       <div className="field">
-        <label>Also interested in (optional)</label>
+        <label>{t(lang, 'alsoInterested')}</label>
         <div className="subexam-row">
           {grouped.map((g) => {
             const ids = g.list.map((e) => e.id);
@@ -157,10 +158,10 @@ export default function Profile({ user, mode = 'onboarding', onSaved, onBack, on
         </div>
       </div>
       <button className="btn btn-gold btn-block" type="submit" disabled={busy}>
-        {busy ? 'Saving…' : mode === 'onboarding' ? 'Save and Continue' : 'Save Changes'}
+        {busy ? t(lang, 'saving') : mode === 'onboarding' ? t(lang, 'saveContinue') : t(lang, 'saveChanges')}
       </button>
       {mode === 'view' && (
-        <button type="button" className="link-btn mt" onClick={() => setEditing(false)}>Cancel</button>
+        <button type="button" className="link-btn mt" onClick={() => setEditing(false)}>{t(lang, 'cancel')}</button>
       )}
     </form>
   );
@@ -171,11 +172,11 @@ export default function Profile({ user, mode = 'onboarding', onSaved, onBack, on
         <div className="card">
           <div className="center">
             <img src="/owl.svg" alt="MockMantra owl" style={{ width: 64, height: 64 }} />
-            <h2>Create Your Profile</h2>
-            <p className="muted">Tell us your target exam — your home screen will open with that exam's tests. No payment is needed to explore the app.</p>
+            <h2>{t(lang, 'createProfile')}</h2>
+            <p className="muted">{t(lang, 'createProfileSub')}</p>
           </div>
           {error && <div className="error-box">{error}</div>}
-          {loading ? <p className="muted center">Loading exam list…</p> : form}
+          {loading ? <p className="muted center">{t(lang, 'loadingExamList')}</p> : form}
         </div>
       </div>
     );
@@ -188,8 +189,8 @@ export default function Profile({ user, mode = 'onboarding', onSaved, onBack, on
   return (
     <div className="container narrow">
       <div className="row space-between mb">
-        <h2 style={{ margin: 0, color: 'var(--navy-dark)' }}>My Profile</h2>
-        <button className="btn btn-outline btn-sm" onClick={onBack}>← Dashboard</button>
+        <h2 style={{ margin: 0, color: 'var(--navy-dark)' }}>{t(lang, 'myProfile').replace('👤 ', '')}</h2>
+        <button className="btn btn-outline btn-sm" onClick={onBack}>{t(lang, 'dashboardBack')}</button>
       </div>
       {error && <div className="error-box">{error}</div>}
 
@@ -197,66 +198,66 @@ export default function Profile({ user, mode = 'onboarding', onSaved, onBack, on
         <div className="profile-head">
           <span className="avatar">{(profileUser?.name || 'S').trim().charAt(0).toUpperCase()}</span>
           <div>
-            <h3 style={{ margin: 0 }}>{profileUser?.name || 'Student'}</h3>
+            <h3 style={{ margin: 0 }}>{profileUser?.name || t(lang, 'student')}</h3>
             <div className="muted small">+91 {profileUser?.phone || '—'}</div>
           </div>
         </div>
         <div className="mt">
-          <div className="kv-row"><span className="k">Date of Birth</span><span className="v">{profileUser?.dob ? fmtDate(profileUser.dob) : 'Not added'}</span></div>
-          <div className="kv-row"><span className="k">Email</span><span className="v">{profileUser?.email || '—'}</span></div>
-          <div className="kv-row"><span className="k">Target Exam</span><span className="v">{examName(profileUser?.targetExam)}</span></div>
+          <div className="kv-row"><span className="k">{t(lang, 'dateOfBirth')}</span><span className="v">{profileUser?.dob ? fmtDate(profileUser.dob) : t(lang, 'notAdded')}</span></div>
+          <div className="kv-row"><span className="k">{t(lang, 'email')}</span><span className="v">{profileUser?.email || '—'}</span></div>
+          <div className="kv-row"><span className="k">{t(lang, 'targetExam').replace(':', '')}</span><span className="v">{examName(profileUser?.targetExam)}</span></div>
           <div className="kv-row">
-            <span className="k">Selected Exams</span>
+            <span className="k">{t(lang, 'selectedExams')}</span>
             <span className="v">{(profileUser?.selectedExams || []).map(examName).join(', ') || '—'}</span>
           </div>
         </div>
         {!editing && (
-          <button className="btn btn-outline btn-sm mt" onClick={() => setEditing(true)}>Edit Profile</button>
+          <button className="btn btn-outline btn-sm mt" onClick={() => setEditing(true)}>{t(lang, 'editProfile')}</button>
         )}
-        {editing && (loading ? <p className="muted center">Loading…</p> : form)}
+        {editing && (loading ? <p className="muted center">{t(lang, 'loadingShort')}</p> : form)}
       </div>
 
       <div className="card">
-        <h3>My Pass</h3>
+        <h3>{t(lang, 'myPass')}</h3>
         {pass?.active ? (
           <>
-            <div className="kv-row"><span className="k">Plan</span><span className="v">₹{pass.priceRupees} — {pass.durationDays} day{pass.durationDays === 1 ? '' : 's'}</span></div>
-            <div className="kv-row"><span className="k">Activated On</span><span className="v">{fmtDate(pass.activatedAt)}</span></div>
-            <div className="kv-row"><span className="k">Valid Till</span><span className="v">{fmtDate(pass.expiresAt)}</span></div>
-            <div className="kv-row"><span className="k">Days Left</span><span className="v">{pass.daysLeft} day{pass.daysLeft === 1 ? '' : 's'}</span></div>
+            <div className="kv-row"><span className="k">{t(lang, 'plan')}</span><span className="v">₹{pass.priceRupees} — {pass.durationDays} {pass.durationDays === 1 ? t(lang, 'dayUnit') : t(lang, 'daysUnit')}</span></div>
+            <div className="kv-row"><span className="k">{t(lang, 'activatedOn')}</span><span className="v">{fmtDate(pass.activatedAt)}</span></div>
+            <div className="kv-row"><span className="k">{t(lang, 'validTill')}</span><span className="v">{fmtDate(pass.expiresAt)}</span></div>
+            <div className="kv-row"><span className="k">{t(lang, 'daysLeft')}</span><span className="v">{pass.daysLeft} {pass.daysLeft === 1 ? t(lang, 'dayUnit') : t(lang, 'daysUnit')}</span></div>
           </>
         ) : (
           <>
             <p className="muted" style={{ margin: '0 0 10px' }}>
-              No active pass. One test in every exam is free — unlock everything from ₹9.
+              {t(lang, 'noActivePass')}
             </p>
-            <button className="btn btn-gold btn-sm" onClick={onNeedPass}>View Plans</button>
+            <button className="btn btn-gold btn-sm" onClick={onNeedPass}>{t(lang, 'viewPlans')}</button>
           </>
         )}
       </div>
 
       <div className="card">
-        <h3>My Performance</h3>
+        <h3>{t(lang, 'myPerformance')}</h3>
         {perf ? (
           <>
             <div className="stat-grid" style={{ marginTop: 0 }}>
-              <div className="stat"><div className="v">{perf.totalAttempts}</div><div className="l">Tests Attempted</div></div>
-              <div className="stat"><div className="v">{perf.avgScorePct}%</div><div className="l">Average Score</div></div>
-              <div className="stat"><div className="v">{perf.avgAccuracy}%</div><div className="l">Average Accuracy</div></div>
-              <div className="stat"><div className="v">🔥 {perf.streak}</div><div className="l">Day Streak</div></div>
+              <div className="stat"><div className="v">{perf.totalAttempts}</div><div className="l">{t(lang, 'testsAttempted')}</div></div>
+              <div className="stat"><div className="v">{perf.avgScorePct}%</div><div className="l">{t(lang, 'avgScore')}</div></div>
+              <div className="stat"><div className="v">{perf.avgAccuracy}%</div><div className="l">{t(lang, 'avgAccuracy')}</div></div>
+              <div className="stat"><div className="v">🔥 {perf.streak}</div><div className="l">{t(lang, 'dayStreakCap')}</div></div>
             </div>
             {(perf.byExam || []).map((b) => (
               <div className="kv-row" key={b.exam}>
                 <span className="k">{b.examName}</span>
-                <span className="v">{b.attempts} attempts • {b.avgAccuracy}% accuracy</span>
+                <span className="v">{t(lang, 'attemptsAccuracy', { n: b.attempts, acc: b.avgAccuracy })}</span>
               </div>
             ))}
             {perf.totalAttempts === 0 && (
-              <p className="muted small">No tests attempted yet. Start with the free Mock Test 1 in your target exam.</p>
+              <p className="muted small">{t(lang, 'noTestsYet')}</p>
             )}
           </>
         ) : (
-          <p className="muted">Loading performance…</p>
+          <p className="muted">{t(lang, 'loadingPerformance')}</p>
         )}
       </div>
     </div>

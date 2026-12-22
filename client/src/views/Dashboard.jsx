@@ -2,38 +2,23 @@ import React, { useEffect, useState } from 'react';
 import { getAdaptiveQuiz, getCatalog, getDailyQuiz, getExams, getPlan } from '../api.js';
 import { getExamLogo } from '../logos.js';
 import { CATEGORY_ORDER, groupExams } from './Profile.jsx';
+import { t } from '../i18n.js';
 
 const JOURNEY = [
-  { step: 'Learn', text: 'See the PYQ topic-weightage map and know which topics carry the most marks.' },
-  { step: 'Practice', text: 'Previous year papers and full mock tests in Hindi and English.' },
-  { step: 'Improve', text: 'Understand why each answer went wrong and follow a 7-day weak-topic plan.' },
-  { step: 'Succeed', text: 'Track your rank, accuracy and progress right up to exam day.' },
+  { step: 'journeyLearn', text: 'journeyLearnText' },
+  { step: 'journeyPractice', text: 'journeyPracticeText' },
+  { step: 'journeyImprove', text: 'journeyImproveText' },
+  { step: 'journeySucceed', text: 'journeySucceedText' },
 ];
 
 const WHY = [
-  {
-    icon: '🎯',
-    title: 'Weak topics, your own plan',
-    text: 'After every attempt, new questions and a 7-day plan built around your weak topics.',
-  },
-  {
-    icon: '🔍',
-    title: 'The reason behind every mistake',
-    text: 'Tag why an answer went wrong, so the same mistake does not repeat in the exam hall.',
-  },
-  {
-    icon: '🗺️',
-    title: 'PYQ weightage map',
-    text: 'A topic map built from verified real PYQs shows where the questions actually come from.',
-  },
-  {
-    icon: '📶',
-    title: 'Works on low data',
-    text: 'Light pages, saved tests and a low-data mode keep your practice going on slow networks.',
-  },
+  { icon: '🎯', title: 'why1Title', text: 'why1Text' },
+  { icon: '🔍', title: 'why2Title', text: 'why2Text' },
+  { icon: '🗺️', title: 'why3Title', text: 'why3Text' },
+  { icon: '📶', title: 'why4Title', text: 'why4Text' },
 ];
 
-export default function Dashboard({ user, passActive, passExpiresAt, onOpenExam, onStartDaily, onStartAdaptive, cachedTest, onResumeTest, onGo, onNeedPass }) {
+export default function Dashboard({ lang = 'en', user, passActive, passExpiresAt, onOpenExam, onStartDaily, onStartAdaptive, cachedTest, onResumeTest, onGo, onNeedPass }) {
   const [catalog, setCatalog] = useState(null);
   const [exams, setExams] = useState([]);
   const [daily, setDaily] = useState(null);
@@ -93,14 +78,16 @@ export default function Dashboard({ user, passActive, passExpiresAt, onOpenExam,
   const activeCategory = category || targetCategory;
   const streak = daily?.streak ?? catalog?.streak ?? 0;
   const passText = passActive
-    ? `Pass active${passExpiresAt ? ' — valid till ' + new Date(passExpiresAt).toLocaleString('en-IN', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) : ''}`
-    : 'Free plan: one test in every exam is open. Unlock everything from ₹9.';
+    ? (passExpiresAt
+        ? t(lang, 'passActiveTill', { date: new Date(passExpiresAt).toLocaleString(lang === 'hi' ? 'hi-IN' : 'en-IN', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) })
+        : t(lang, 'passActiveShort'))
+    : t(lang, 'freePlanText');
 
   const stats = [
-    { value: String(allExams.length || 22), label: 'Sub-Exams' },
-    { value: String((allExams.length || 22) * 40), label: 'Total Tests' },
-    { value: '137', label: 'Verified Real PYQs' },
-    { value: '₹9', label: 'Pass Starts At' },
+    { value: String(allExams.length || 22), label: t(lang, 'statSubExams') },
+    { value: String((allExams.length || 22) * 40), label: t(lang, 'statTotalTests') },
+    { value: '137', label: t(lang, 'statPyqs') },
+    { value: '₹9', label: t(lang, 'statPassStarts') },
   ];
 
   // Visible exam groups: target category only, unless viewing all / a
@@ -146,21 +133,21 @@ export default function Dashboard({ user, passActive, passExpiresAt, onOpenExam,
   return (
     <div className="container">
       <div className="hero">
-        <h2>Hello, {user?.name || 'Student'} 👋</h2>
-        <div className="hero-headline">Exam preparation with real previous year papers.</div>
+        <h2>{t(lang, 'hello', { name: user?.name || t(lang, 'student') })}</h2>
+        <div className="hero-headline">{t(lang, 'heroHeadline')}</div>
         <p>
-          Target Exam: <span className="gold-text">{targetExam?.name || user?.targetExam || '—'}</span>
+          {t(lang, 'targetExam')} <span className="gold-text">{targetExam?.name || user?.targetExam || '—'}</span>
         </p>
         <p>{passText}</p>
         {!passActive && (
-          <button className="btn btn-gold btn-sm mt" onClick={onNeedPass}>View Plans — from ₹9</button>
+          <button className="btn btn-gold btn-sm mt" onClick={onNeedPass}>{t(lang, 'viewPlansFrom')}</button>
         )}
         <div className="journey">
           {JOURNEY.map((j, i) => (
             <div key={j.step} className="journey-step">
               <div className="journey-num">{i + 1}</div>
-              <b>{j.step}</b>
-              <span>{j.text}</span>
+              <b>{t(lang, j.step)}</b>
+              <span>{t(lang, j.text)}</span>
             </div>
           ))}
         </div>
@@ -187,28 +174,27 @@ export default function Dashboard({ user, passActive, passExpiresAt, onOpenExam,
         <>
           {cachedTest && cachedTest.questions && cachedTest.questions.length > 0 && (
             <div className="card" style={{ borderColor: 'var(--gold)' }}>
-              <h3 style={{ margin: 0 }}>⏸️ Unfinished Test — Resume</h3>
+              <h3 style={{ margin: 0 }}>{t(lang, 'unfinishedTest')}</h3>
               <p className="muted" style={{ margin: '4px 0 10px' }}>
-                {cachedTest.title} • {Object.keys(cachedTest.answers || {}).length}/{cachedTest.questions.length} answered
-                — your test is saved even if the connection dropped.
+                {cachedTest.title} • {t(lang, 'answeredOf', { done: Object.keys(cachedTest.answers || {}).length, total: cachedTest.questions.length })}
               </p>
-              <button className="btn btn-gold btn-sm" onClick={onResumeTest}>Resume Test →</button>
+              <button className="btn btn-gold btn-sm" onClick={onResumeTest}>{t(lang, 'resumeTest')}</button>
             </div>
           )}
 
           <div className="series-head">
-            <h2>{showAll ? 'All Test Series' : `${activeCategory || 'Your Exam'} Test Series`}</h2>
+            <h2>{showAll ? t(lang, 'allTestSeries') : t(lang, 'examTestSeries', { cat: activeCategory || t(lang, 'yourExam') })}</h2>
             <p className="muted" style={{ margin: '2px 0 0' }}>
               {showAll
-                ? 'Every exam on MockMantra — pick one to see its papers and mock tests.'
-                : `Showing your target exam (${targetCategory}) first. Mock Test 1 is free in every exam.`}
+                ? t(lang, 'allSeriesSub')
+                : t(lang, 'targetSeriesSub', { cat: targetCategory })}
             </p>
           </div>
 
           {/* Exam dropdown: category first, then its sub-exams below */}
           <div className="card cat-picker">
             <div className="field">
-              <label htmlFor="dash-category">Select Exam</label>
+              <label htmlFor="dash-category">{t(lang, 'selectExam')}</label>
               <select
                 id="dash-category"
                 value={showAll ? '' : activeCategory}
@@ -217,9 +203,9 @@ export default function Dashboard({ user, passActive, passExpiresAt, onOpenExam,
                   else { setShowAll(false); setCategory(e.target.value); }
                 }}
               >
-                <option value="">View All Exams</option>
+                <option value="">{t(lang, 'viewAllExams')}</option>
                 {CATEGORY_ORDER.filter((cat) => allExams.some((e) => e.category === cat)).map((cat) => (
-                  <option key={cat} value={cat}>{cat}{cat === targetCategory ? ' (Your Target)' : ''}</option>
+                  <option key={cat} value={cat}>{cat}{cat === targetCategory ? ' ' + t(lang, 'yourTarget') : ''}</option>
                 ))}
               </select>
             </div>
@@ -239,15 +225,15 @@ export default function Dashboard({ user, passActive, passExpiresAt, onOpenExam,
             <div className="row mt">
               {showAll ? (
                 <button className="btn btn-outline btn-sm" onClick={() => { setShowAll(false); setCategory(targetCategory); }}>
-                  Show My Target Exam Only
+                  {t(lang, 'showTargetOnly')}
                 </button>
               ) : (
                 <button className="btn btn-outline btn-sm" onClick={() => setShowAll(true)}>
-                  View All Exams
+                  {t(lang, 'viewAllExams')}
                 </button>
               )}
-              <button className="btn btn-outline btn-sm" onClick={() => onGo('current-affairs')}>📰 Current Affairs & Notes</button>
-              <button className="btn btn-outline btn-sm" onClick={() => onGo('profile')}>👤 My Profile</button>
+              <button className="btn btn-outline btn-sm" onClick={() => onGo('current-affairs')}>{t(lang, 'currentAffairsNotes')}</button>
+              <button className="btn btn-outline btn-sm" onClick={() => onGo('profile')}>{t(lang, 'myProfile')}</button>
             </div>
           </div>
 
@@ -270,19 +256,19 @@ export default function Dashboard({ user, passActive, passExpiresAt, onOpenExam,
                       </div>
                       <div className="name">{ex.name}</div>
                       <div className="meta">
-                        {counts.total} Tests • Hindi + English
+                        {t(lang, 'testsHindiEnglish', { n: counts.total })}
                       </div>
                       <div className="tile-breakdown">
-                        <div>✓ {counts.pyq} Previous Year Papers</div>
-                        <div>✓ {counts.mock} Full Mock Tests</div>
-                        {!passActive && <div>✓ Mock Test 1 — Free</div>}
+                        <div>{t(lang, 'pyqPapers', { n: counts.pyq })}</div>
+                        <div>{t(lang, 'fullMocks', { n: counts.mock })}</div>
+                        {!passActive && <div>{t(lang, 'mock1Free')}</div>}
                       </div>
                       <div className="meta">
-                        {ex.totalQ} questions • {ex.durationMin} min per test
+                        {t(lang, 'questionsPerTest', { q: ex.totalQ, min: ex.durationMin })}
                         <br />
                         {ex.subjects ? ex.subjects.map((s) => s.name).join(' • ') : ''}
                       </div>
-                      <div className="tile-cta">Start Practice →</div>
+                      <div className="tile-cta">{t(lang, 'startPractice')}</div>
                     </button>
                   );
                 })}
@@ -293,40 +279,40 @@ export default function Dashboard({ user, passActive, passExpiresAt, onOpenExam,
           {grouped.length === 0 && (
             <div className="empty">
               <img className="owl" src="/owl.svg" alt="owl" />
-              <p>No exams found. Please refresh and try again.</p>
+              <p>{t(lang, 'noExams')}</p>
             </div>
           )}
 
           <div className="card">
             <div className="row space-between">
               <div>
-                <h3 style={{ margin: 0 }}>📝 Today's Daily Quiz</h3>
+                <h3 style={{ margin: 0 }}>{t(lang, 'dailyQuiz')}</h3>
                 <p className="muted" style={{ margin: '4px 0 0' }}>
-                  10 questions • {targetExam?.name || 'Target exam'} • a new quiz every day
+                  {t(lang, 'dailyQuizSub', { exam: targetExam?.name || t(lang, 'targetExam').replace(':', '') })}
                 </p>
               </div>
               <div className="center">
                 <div className="streak"><span className="flame">🔥</span> {streak}</div>
-                <div className="small muted">day streak</div>
+                <div className="small muted">{t(lang, 'dayStreak')}</div>
               </div>
             </div>
             <div className="row mt">
               {daily?.attempted ? (
-                <span className="badge badge-pyq">✓ Today's quiz is done — come back tomorrow!</span>
+                <span className="badge badge-pyq">{t(lang, 'dailyDone')}</span>
               ) : (
                 <button className="btn btn-gold" onClick={startDaily}>
-                  {passActive ? 'Start Daily Quiz' : '🔒 Unlock Daily Quiz'}
+                  {passActive ? t(lang, 'startDailyQuiz') : t(lang, 'unlockDailyQuiz')}
                 </button>
               )}
-              <button className="btn btn-outline btn-sm" onClick={() => onGo('topic')}>Topic Practice</button>
-              <button className="btn btn-outline btn-sm" onClick={() => onGo('progress')}>My Progress</button>
-              <button className="btn btn-outline btn-sm" onClick={() => onGo('bookmarks')}>Bookmarks</button>
+              <button className="btn btn-outline btn-sm" onClick={() => onGo('topic')}>{t(lang, 'topicPractice')}</button>
+              <button className="btn btn-outline btn-sm" onClick={() => onGo('progress')}>{t(lang, 'myProgress')}</button>
+              <button className="btn btn-outline btn-sm" onClick={() => onGo('bookmarks')}>{t(lang, 'bookmarks')}</button>
             </div>
           </div>
 
           {passActive && (
             <div className="card">
-              <h3 style={{ margin: 0 }}>🎯 My Weak Topics Practice</h3>
+              <h3 style={{ margin: 0 }}>{t(lang, 'weakPractice')}</h3>
               {adaptiveLoading ? (
                 <div className="mt"><div className="skeleton" style={{ height: 20 }} /><div className="skeleton" style={{ height: 20, marginTop: 8 }} /></div>
               ) : adaptiveError ? (
@@ -334,7 +320,7 @@ export default function Dashboard({ user, passActive, passExpiresAt, onOpenExam,
               ) : adaptive ? (
                 <>
                   <p className="muted" style={{ margin: '4px 0 0' }}>
-                    15 questions on your weakest topics — updated after every attempt.
+                    {t(lang, 'weakPracticeSub')}
                   </p>
                   <div className="row mt" style={{ gap: 6 }}>
                     {(adaptive.topics || []).map((t) => (
@@ -342,7 +328,7 @@ export default function Dashboard({ user, passActive, passExpiresAt, onOpenExam,
                     ))}
                   </div>
                   <div className="row mt">
-                    <button className="btn btn-gold" onClick={startAdaptive}>Start Weak Topics Practice</button>
+                    <button className="btn btn-gold" onClick={startAdaptive}>{t(lang, 'startWeakPractice')}</button>
                   </div>
                 </>
               ) : null}
@@ -350,7 +336,7 @@ export default function Dashboard({ user, passActive, passExpiresAt, onOpenExam,
           )}
 
           <div className="card">
-            <h3 style={{ margin: 0 }}>📅 Your Weekly Plan{plan?.weekStart ? ` (${new Date(plan.weekStart).toLocaleDateString('en-IN', { day: 'numeric', month: 'short' })} – ${new Date(plan.weekEnd).toLocaleDateString('en-IN', { day: 'numeric', month: 'short' })})` : ''}</h3>
+            <h3 style={{ margin: 0 }}>{t(lang, 'weeklyPlan')}{plan?.weekStart ? ` (${new Date(plan.weekStart).toLocaleDateString(lang === 'hi' ? 'hi-IN' : 'en-IN', { day: 'numeric', month: 'short' })} – ${new Date(plan.weekEnd).toLocaleDateString(lang === 'hi' ? 'hi-IN' : 'en-IN', { day: 'numeric', month: 'short' })})` : ''}</h3>
             {planLoading ? (
               <div className="mt">
                 <div className="skeleton" style={{ height: 56 }} />
@@ -360,17 +346,15 @@ export default function Dashboard({ user, passActive, passExpiresAt, onOpenExam,
             ) : plan && plan.days && plan.days.length > 0 ? (
               <>
                 <p className="muted" style={{ margin: '4px 0 10px' }}>
-                  {plan.personalized
-                    ? 'Built from your own results — your weakest topics get the most practice this week. It changes every week as your performance changes.'
-                    : 'A starter plan that rotates every week. Take a few tests and it will focus on your weakest topics automatically.'}
+                  {plan.personalized ? t(lang, 'planPersonalized') : t(lang, 'planStarter')}
                 </p>
                 {plan.focusAreas && plan.focusAreas.length > 0 && (
                   <div className="mb">
-                    <b>🎯 Focus areas (your weakest topics)</b>
+                    <b>{t(lang, 'focusAreas')}</b>
                     <div className="row mt" style={{ gap: 6 }}>
                       {plan.focusAreas.map((f) => (
                         <span key={`${f.subject}-${f.topic}`} className="badge badge-gold">
-                          {f.topic} • {f.accuracy}% accuracy ({f.wrong}/{f.attempted} wrong)
+                          {f.topic} • {t(lang, 'accuracyWrong', { acc: f.accuracy, wrong: f.wrong, attempted: f.attempted })}
                         </span>
                       ))}
                     </div>
@@ -378,12 +362,12 @@ export default function Dashboard({ user, passActive, passExpiresAt, onOpenExam,
                 )}
                 {plan.days.map((d) => (
                   <div key={d.day} className="plan-day">
-                    <div className="plan-day-num">Day {d.day}</div>
+                    <div className="plan-day-num">{t(lang, 'day', { n: d.day })}</div>
                     <div className="plan-day-body">
                       <div className="plan-day-date">
-                        {d.date ? new Date(d.date).toLocaleDateString('en-IN', { weekday: 'short', day: 'numeric', month: 'short' }) : ''}{d.isToday ? ' • Today' : ''}
+                        {d.date ? new Date(d.date).toLocaleDateString(lang === 'hi' ? 'hi-IN' : 'en-IN', { weekday: 'short', day: 'numeric', month: 'short' }) : ''}{d.isToday ? ' • ' + t(lang, 'today') : ''}
                         {(d.focus || []).length > 0 && (
-                          <span> • Focus: <b>{(d.focus || []).join(', ')}</b></span>
+                          <span> • {t(lang, 'focus')}: <b>{(d.focus || []).join(', ')}</b></span>
                         )}
                       </div>
                       <ul className="plan-tasks">
@@ -394,22 +378,22 @@ export default function Dashboard({ user, passActive, passExpiresAt, onOpenExam,
                 ))}
               </>
             ) : (
-              <p className="muted mt">Your plan is not ready yet — take your first test and your 7-day plan will appear here.</p>
+              <p className="muted mt">{t(lang, 'planNotReady')}</p>
             )}
           </div>
 
           <div className="series-head">
-            <h2>Why MockMantra?</h2>
+            <h2>{t(lang, 'whyTitle')}</h2>
             <p className="muted" style={{ margin: '2px 0 0' }}>
-              Not just tests — a system that understands your preparation.
+              {t(lang, 'whySub')}
             </p>
           </div>
           <div className="why-grid">
             {WHY.map((w) => (
               <div key={w.title} className="why-item">
                 <div className="why-icon">{w.icon}</div>
-                <h4>{w.title}</h4>
-                <p>{w.text}</p>
+                <h4>{t(lang, w.title)}</h4>
+                <p>{t(lang, w.text)}</p>
               </div>
             ))}
           </div>

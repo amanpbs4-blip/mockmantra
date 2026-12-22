@@ -11,6 +11,7 @@ import Bookmarks from './views/Bookmarks.jsx';
 import TopicPractice from './views/TopicPractice.jsx';
 import Progress from './views/Progress.jsx';
 import CurrentAffairs from './views/CurrentAffairs.jsx';
+import { t } from './i18n.js';
 
 const LANG_KEY = 'mm_lang';
 const THEME_KEY = 'mm_theme';
@@ -260,7 +261,7 @@ export default function App() {
       <div className={`app ${lowData ? 'lowdata' : ''}`}>
         <div className="loading">
           <img className="owl" src="/owl.svg" alt="MockMantra" />
-          <p>Loading MockMantra…</p>
+          <p>{t(lang, 'loading')}</p>
           {bootError && <div className="error-box" style={{ maxWidth: 420, margin: '12px auto' }}>{bootError}</div>}
         </div>
       </div>
@@ -286,7 +287,7 @@ export default function App() {
       <div className="topbar-inner">
         <div className="brand" onClick={goDashboard} style={{ cursor: 'pointer' }}>
           <img src="/owl.svg" alt="MockMantra owl" />
-          <span>MockMantra<small>Free test in every exam • Plans from ₹9</small></span>
+          <span>MockMantra<small>{t(lang, 'brandTagline')}</small></span>
         </div>
         <div className="topbar-spacer" />
         <button
@@ -295,7 +296,7 @@ export default function App() {
           title={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
           aria-label="Toggle theme"
         >
-          {theme === 'dark' ? '☀️ Light' : '🌙 Dark'}
+          {theme === 'dark' ? t(lang, 'light') : t(lang, 'dark')}
         </button>
         <button
           className={`btn-ghost-light icon-btn ${lowData ? 'active-toggle' : ''}`}
@@ -304,20 +305,20 @@ export default function App() {
           aria-label="Low-data mode toggle"
           aria-pressed={lowData}
         >
-          {lowData ? '📶 Low-data: ON' : '📶 Low-data'}
+          {lowData ? t(lang, 'lowDataOn') : t(lang, 'lowData')}
         </button>
         <span className={`pass-chip ${passActive ? '' : 'expired'}`}>
-          {passActive ? '✓ Pass Active' : 'Free Plan'}
+          {passActive ? t(lang, 'passActive') : t(lang, 'freePlan')}
         </span>
         <div className="lang-toggle">
           <button className={lang === 'en' ? 'active' : ''} onClick={() => changeLang('en')}>EN</button>
           <button className={lang === 'hi' ? 'active' : ''} onClick={() => changeLang('hi')}>हिंदी</button>
         </div>
         {user && (
-          <button className="btn-ghost-light" onClick={() => setView({ name: 'profile' })}>Profile</button>
+          <button className="btn-ghost-light" onClick={() => setView({ name: 'profile' })}>{t(lang, 'profile')}</button>
         )}
         {user && (
-          <button className="btn-ghost-light" onClick={handleLogout}>Logout</button>
+          <button className="btn-ghost-light" onClick={handleLogout}>{t(lang, 'logout')}</button>
         )}
       </div>
     </header>
@@ -325,10 +326,10 @@ export default function App() {
 
   const footer = (
     <footer className="footer">
-      MockMantra — Previous Year Papers &amp; Mock Tests • JEE • NEET • UPSC • State PCS • BPSC • SSC • Railways • Banking
+      {t(lang, 'footerTitle')}
       <br />
       <span className="small">
-        MockMantra is an independent practice app and is not affiliated with, endorsed by, or connected to NTA, UPSC, State PSCs, BPSC, RRB, SSC, IBPS, SBI or RBI. Logos are shown only to identify the exam.
+        {t(lang, 'footerDisclaimer')}
       </span>
     </footer>
   );
@@ -336,11 +337,12 @@ export default function App() {
   let body = null;
   switch (view.name) {
     case 'profile-setup':
-      body = <Profile user={user} mode="onboarding" onSaved={(u) => { setUser(u); setView({ name: 'dashboard' }); }} />;
+      body = <Profile lang={lang} user={user} mode="onboarding" onSaved={(u) => { setUser(u); setView({ name: 'dashboard' }); }} />;
       break;
     case 'profile':
       body = (
         <Profile
+          lang={lang}
           user={user}
           mode="view"
           onSaved={(u) => setUser(u)}
@@ -376,6 +378,7 @@ export default function App() {
     case 'dashboard':
       body = (
         <Dashboard
+          lang={lang}
           user={user}
           passActive={passActive}
           passExpiresAt={passExpiresAt}

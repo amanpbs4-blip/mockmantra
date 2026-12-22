@@ -1,4 +1,6 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
+import { t } from '../i18n.js';
 import { ApiError, PENDING_SUBMIT_KEY, TEST_CACHE_KEY, qOptions, qText, submitAttempt } from '../api.js';
 
 const LETTERS = ['A', 'B', 'C', 'D'];
@@ -161,6 +163,19 @@ export default function TestScreen({ title, questions, durationMin, kind, testId
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
+  // Submit confirmation: Esc closes, background scroll locked while open.
+  useEffect(() => {
+    if (!confirming) return undefined;
+    const onKey = (e) => { if (e.key === 'Escape' && !submitting) setConfirming(false); };
+    document.addEventListener('keydown', onKey);
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    return () => {
+      document.removeEventListener('keydown', onKey);
+      document.body.style.overflow = prevOverflow;
+    };
+  }, [confirming, submitting]);
+
   const q = questions[idx];
   const answeredCount = Object.keys(answers).length;
   const counts = useMemo(
@@ -300,26 +315,33 @@ export default function TestScreen({ title, questions, durationMin, kind, testId
         </div>
       </div>
 
-      {confirming && (
-        <div className="confirm-overlay">
-          <div className="confirm-box">
-            <h3>Submit this test?</h3>
+      {confirming && createPortal(
+        <div
+          className="confirm-overlay"
+          role="dialog"
+          aria-modal="true"
+          aria-label={t(lang, 'submitTitle')}
+          onClick={() => { if (!submitting) setConfirming(false); }}
+        >
+          <div className="confirm-box" onClick={(e) => e.stopPropagation()}>
+            <h3>{t(lang, 'submitTitle')}</h3>
             <p>
-              Answered: <b>{counts.answered}</b> / {questions.length}
+              {t(lang, 'answered')}: <b>{counts.answered}</b> / {questions.length}
               <br />
-              Not answered: <b>{questions.length - counts.answered}</b>
+              {t(lang, 'notAnswered')}: <b>{questions.length - counts.answered}</b>
               <br />
-              Marked for review: <b>{counts.marked}</b>
+              {t(lang, 'markedReview')}: <b>{counts.marked}</b>
             </p>
-            <p className="muted small">Answers cannot be changed after submission. Your score, rank and step-by-step solutions will appear in the analysis.</p>
+            <p className="muted small">{t(lang, 'submitNote')}</p>
             <div className="row">
-              <button className="btn btn-gold" onClick={submit} disabled={submitting}>
-                {submitting ? 'Submitting…' : 'Yes, Submit'}
+              <button className="btn btn-gold" onClick={submit} disabled={submitting} autoFocus>
+                {submitting ? t(lang, 'submitting') : t(lang, 'yesSubmit')}
               </button>
-              <button className="btn btn-outline" onClick={() => setConfirming(false)}>Go Back</button>
+              <button className="btn btn-outline" onClick={() => setConfirming(false)} disabled={submitting}>{t(lang, 'goBack')}</button>
             </div>
           </div>
-        </div>
+        </div>,
+        document.body
       )}
     </div>
   );
