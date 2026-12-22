@@ -183,8 +183,13 @@ Response: `{ "quizId": "rrb-alp:adaptive:2026-12-04", "exam": "rrb-alp", "topics
 Submit with POST /api/attempts/submit `{ kind: "adaptive", testId: <quizId>, answers }`.
 
 ### GET /api/plan
-Auth required. Returns a 7-day improvement plan that updates after every
-attempt, based on the user's weakest topics and recent accuracy.
+Auth required. Returns the personalized weekly (Mon–Sun) plan. Focus areas
+are the user's weakest topics from topic-wise accuracy across attempts,
+with recent attempts weighted more; the weakest topic gets the most
+practice slots. The plan regenerates as performance changes, and with too
+little data topics rotate by week — it is never the same plan every week.
+Response includes `weekStart`, `weekEnd`, `personalized`, and `focusAreas`
+(topic, subject, accuracy, attempted, wrong).
 Response:
 ```json
 { "generatedAt": "2026-12-04",
@@ -211,3 +216,15 @@ exam. When an exam has few sourced PYQs, the note says so plainly.
   working if the connection drops; answers are submitted when back online.
 - The API sends small JSON payloads (no answers with test questions) and the
   server enables gzip compression for API responses.
+
+
+### GET /api/current-affairs
+Auth required. Returns current-affairs items from the **last 3 calendar
+months only** (`windowMonths: 3`, `fromDate` = cutoff). Items auto-add:
+the server fetches public RSS feeds (The Hindu national/economy/science/
+sport/international; no API key) at startup and every `CA_REFRESH_HOURS`
+(default 6), keeps exam-relevant headline + short summary with `source`
+and `sourceUrl`, and prunes anything older than 3 months. Curated notes
+are served only while inside the same 3-month window. Set
+`CA_AUTO_FETCH=false` to disable, or `CA_FEEDS=url|Source|Tag,...` to
+override feeds. No MCQ is auto-generated from fetched items.

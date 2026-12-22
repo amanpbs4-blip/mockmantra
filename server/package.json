@@ -1,1 +1,16 @@
-{"dependencies":{"cors":"^2.8.5","express":"^4.19.2"},"description":"MockMantra backend — Express + SQLite (node:sqlite), deterministic question generator, OTP + day-pass APIs.","name":"mockmantra-server","private":true,"scripts":{"dev":"node --watch src/index.js","start":"node src/index.js"},"type":"module","version":"1.0.0"}
+{
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  },
+  "description": "MockMantra backend \u2014 Express + SQLite (node:sqlite), deterministic question generator, OTP + day-pass APIs.",
+  "name": "mockmantra-server",
+  "private": true,
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "type": "module",
+  "version": "1.0.0"
+}

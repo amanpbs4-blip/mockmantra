@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 import express from 'express';
 import cors from 'cors';
 import { router } from './routes.js';
+import { startCurrentAffairsScheduler } from './currentAffairs.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
@@ -55,6 +56,10 @@ if (fs.existsSync(path.join(distDir, 'index.html'))) {
 }
 
 const PORT = Number(process.env.PORT || 5000);
+// Current affairs auto-add: fetch fresh items at boot, then periodically.
+// Failures are logged inside and never block startup.
+startCurrentAffairsScheduler();
+
 app.listen(PORT, () => {
   console.log(`[mockmantra] API listening on http://localhost:${PORT}`);
   console.log(`[mockmantra] OTP mode: ${process.env.DEMO_OTP === 'false' ? 'REAL SMS' : 'DEMO (code shown on screen)'}`);

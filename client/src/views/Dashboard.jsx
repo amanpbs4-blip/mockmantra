@@ -350,7 +350,7 @@ export default function Dashboard({ user, passActive, passExpiresAt, onOpenExam,
           )}
 
           <div className="card">
-            <h3 style={{ margin: 0 }}>📅 Your 7-Day Plan</h3>
+            <h3 style={{ margin: 0 }}>📅 Your Weekly Plan{plan?.weekStart ? ` (${new Date(plan.weekStart).toLocaleDateString('en-IN', { day: 'numeric', month: 'short' })} – ${new Date(plan.weekEnd).toLocaleDateString('en-IN', { day: 'numeric', month: 'short' })})` : ''}</h3>
             {planLoading ? (
               <div className="mt">
                 <div className="skeleton" style={{ height: 56 }} />
@@ -360,14 +360,28 @@ export default function Dashboard({ user, passActive, passExpiresAt, onOpenExam,
             ) : plan && plan.days && plan.days.length > 0 ? (
               <>
                 <p className="muted" style={{ margin: '4px 0 10px' }}>
-                  Built from your weak topics and recent accuracy — it updates after every attempt.
+                  {plan.personalized
+                    ? 'Built from your own results — your weakest topics get the most practice this week. It changes every week as your performance changes.'
+                    : 'A starter plan that rotates every week. Take a few tests and it will focus on your weakest topics automatically.'}
                 </p>
+                {plan.focusAreas && plan.focusAreas.length > 0 && (
+                  <div className="mb">
+                    <b>🎯 Focus areas (your weakest topics)</b>
+                    <div className="row mt" style={{ gap: 6 }}>
+                      {plan.focusAreas.map((f) => (
+                        <span key={`${f.subject}-${f.topic}`} className="badge badge-gold">
+                          {f.topic} • {f.accuracy}% accuracy ({f.wrong}/{f.attempted} wrong)
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+                )}
                 {plan.days.map((d) => (
                   <div key={d.day} className="plan-day">
                     <div className="plan-day-num">Day {d.day}</div>
                     <div className="plan-day-body">
                       <div className="plan-day-date">
-                        {d.date ? new Date(d.date).toLocaleDateString('en-IN', { weekday: 'short', day: 'numeric', month: 'short' }) : ''}
+                        {d.date ? new Date(d.date).toLocaleDateString('en-IN', { weekday: 'short', day: 'numeric', month: 'short' }) : ''}{d.isToday ? ' • Today' : ''}
                         {(d.focus || []).length > 0 && (
                           <span> • Focus: <b>{(d.focus || []).join(', ')}</b></span>
                         )}

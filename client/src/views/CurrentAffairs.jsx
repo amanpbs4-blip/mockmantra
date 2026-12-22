@@ -82,19 +82,26 @@ export default function CurrentAffairs({ user, passActive, onStartQuiz, onBack, 
 
       <div className="card">
         <h3>Latest Updates</h3>
+        <p className="muted small" style={{ margin: '0 0 6px' }}>
+          Updated automatically • only the last 3 months are shown, older items are removed.
+        </p>
         {loading ? (
           <p className="muted">Loading current affairs…</p>
         ) : items.length === 0 ? (
-          <p className="muted">No updates found for this exam yet.</p>
+          <p className="muted">Fresh updates are being fetched — please check again in a few minutes.</p>
         ) : (
           items.map((item, i) => (
             <div className="ca-item" key={`${item.date}-${i}`}>
               <div className="ca-date">
                 {new Date(item.date).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' })}
                 {(item.tags || []).length > 0 && <span> • {item.tags.join(', ')}</span>}
+                {item.source && <span> • Source: {item.source}</span>}
               </div>
               <div className="ca-title">{item.title}</div>
               <p className="muted" style={{ margin: 0 }}>{item.summary}</p>
+              {item.sourceUrl && (
+                <a className="small" href={item.sourceUrl} target="_blank" rel="noreferrer">Read full report →</a>
+              )}
             </div>
           ))
         )}

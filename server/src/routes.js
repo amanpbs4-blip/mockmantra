@@ -11,7 +11,9 @@ import {
 import { topicListForSubject } from './generator.js';
 import { sendOtpSms, demoMode } from './sms.js';
 import { createOrder, verifyRazorpayPayment, PASS_PLANS, getPlan } from './payments.js';
-import { CURRENT_AFFAIRS, EXAM_NOTES } from './content.js';
+import { EXAM_NOTES } from './content.js';
+import { getFreshCurrentAffairs, caCutoffDate } from './currentAffairs.js';
+import { buildWeeklyPlan, rankFocusAreas } from './weeklyPlan.js';
 import { buildNotesPdf } from './pdf.js';
 
 export const router = express.Router();
@@ -453,7 +455,7 @@ router.get('/quiz/daily', auth, requirePass, (req, res) => {
 function topicStats(userId, examId) {
   // Aggregate per-topic accuracy across the user's attempts for one exam.
   const rows = db.prepare(
-    "SELECT test_id, answers_json FROM attempts WHERE user_id = ? AND exam = ? AND kind IN ('test', 'daily', 'topic', 'adaptive') ORDER BY created_at DESC LIMIT 50"
+    "SELECT test_id, answers_json, created_at FROM attempts WHERE user_id = ? AND exam = ? AND kind IN ('test', 'daily', 'topic', 'adaptive') ORDER BY created_at DESC LIMIT 50"
   ).all(userId, examId);
   const stats = {};
   const builtCache = {};
@@ -462,13 +464,18 @@ function topicStats(userId, examId) {
     const built = builtCache[row.test_id];
     if (!built) continue;
     const answers = JSON.parse(row.answers_json || '{}');
+    // Recent attempts count more: weakness must reflect how the student is
+    // doing NOW, so last week's mistakes outweigh two-month-old ones.
+    const ageDays = Math.max(0, (Date.now() - new Date(String(row.created_at).replace(' ', 'T') + 'Z').getTime()) / 86400000);
+    const weight = ageDays <= 7 ? 1 : ageDays <= 30 ? 0.7 : 0.4;
     for (const q of built.questions) {
       const chosen = answers[q.id];
       if (chosen === undefined || chosen === null || chosen === '') continue;
       const key = `${q.subject}|||${q.topic}`;
-      const s = (stats[key] = stats[key] || { subject: q.subject, topic: q.topic, attempted: 0, wrong: 0 });
+      const s = (stats[key] = stats[key] || { subject: q.subject, topic: q.topic, attempted: 0, wrong: 0, weightedAttempted: 0, weightedWrong: 0 });
       s.attempted++;
-      if (Number(chosen) !== q.answer) s.wrong++;
+      s.weightedAttempted += weight;
+      if (Number(chosen) !== q.answer) { s.wrong++; s.weightedWrong += weight; }
     }
   }
   return Object.values(stats).map((s) => ({
@@ -518,37 +525,23 @@ router.get('/practice/adaptive', auth, requirePass, (req, res) => {
 
 router.get('/plan', auth, (req, res) => {
   const examId = req.user.target_exam || 'rrb-alp';
-  const topics = weakestTopics(req.user.id, examId, 3);
+  const exam = getExam(examId);
   const stats = topicStats(req.user.id, examId);
   const avgAccuracy = stats.length
     ? Math.round((stats.reduce((a, s) => a + (s.attempted - s.wrong), 0) / Math.max(1, stats.reduce((a, s) => a + s.attempted, 0))) * 1000) / 10
     : null;
-  const dayTasks = [
-    [`15-question adaptive practice on ${topics[0]}`, 'Revise yesterday’s wrong questions'],
-    [`Topic quiz: ${topics[1] || topics[0]}`, 'Daily Quiz (10 questions)'],
-    [`15-question adaptive practice on ${topics[1] || topics[0]}`, 'Read solutions of all wrong answers'],
-    ['Full mock test (timed)', 'Analyse mistakes — tag the reason for each wrong answer'],
-    [`Topic quiz: ${topics[2] || topics[0]}`, 'Daily Quiz (10 questions)'],
-    [`15-question adaptive practice on ${topics[2] || topics[0]}`, 'Revise bookmarked questions'],
-    ['Full mock test (timed) + weekly review', 'Check Progress screen: score trend & weakest topics']
-  ];
-  const today = new Date();
-  const days = dayTasks.map((tasks, i) => {
-    const d = new Date(today.getTime() + i * 86400000);
-    return {
-      day: i + 1,
-      date: istDateStr(d),
-      focus: [topics[i % topics.length]],
-      tasks
-    };
-  });
-  res.json({
-    generatedAt: istDateStr(),
-    exam: examId,
-    weakestTopics: topics,
-    avgAccuracy,
-    days
-  });
+  // Personalized weekly plan: weakest topics (recency-weighted) get the most
+  // slots; thin data rotates by week so the plan never repeats identically.
+  const focusAreas = rankFocusAreas(stats, 5);
+  const rotationPool = [];
+  for (const subj of exam?.subjects || []) {
+    for (const topic of topicListForSubject(subj.name, examId)) {
+      rotationPool.push({ subject: subj.name, topic });
+    }
+  }
+  res.json(buildWeeklyPlan({
+    examId, todayStr: istDateStr(), focusAreas, rotationPool, avgAccuracy
+  }));
 });
 
 // ---------------------------------------------------------------------------
@@ -652,8 +645,15 @@ router.get('/exams/:id/weightage', auth, (req, res) => {
 // ---------------------------------------------------------------------------
 router.get('/current-affairs', auth, (req, res) => {
   const tag = String(req.query.tag || '');
-  const items = tag ? CURRENT_AFFAIRS.filter((i) => (i.tags || []).includes(tag)) : CURRENT_AFFAIRS;
-  res.json({ items, passActive: passStatus(req.user.id).active });
+  // Only the last 3 months, auto-updated from public feeds (see
+  // currentAffairs.js). Older items are filtered out and pruned.
+  const items = getFreshCurrentAffairs(tag);
+  res.json({
+    items,
+    passActive: passStatus(req.user.id).active,
+    windowMonths: 3,
+    fromDate: caCutoffDate()
+  });
 });
 
 router.get('/quiz/current-affairs', auth, requirePass, (req, res) => {
