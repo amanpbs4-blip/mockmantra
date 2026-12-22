@@ -183,8 +183,8 @@ input, select, textarea { font-family: inherit; font-size: 1rem; }
 }
 .lang-toggle button.active { background: var(--gold); color: var(--on-gold); }
 .btn-ghost-light {
-  background: transparent; color: #fff; border: 1px solid rgba(255,255,255,0.5);
-  border-radius: 999px; padding: 5px 12px; font-size: 0.85rem;
+  background: rgba(255,255,255,0.14); color: #fff; border: 1px solid rgba(255,255,255,0.65);
+  border-radius: 999px; padding: 5px 12px; font-size: 0.85rem; font-weight: 600;
 }
 
 /* ---------- Cards / generic ---------- */
@@ -298,8 +298,8 @@ input, select, textarea { font-family: inherit; font-size: 1rem; }
 .hero h2 { margin: 0 0 4px; color: #fff; font-size: 1.3rem; }
 .hero p { margin: 2px 0; color: var(--hero-sub); font-size: 0.9rem; }
 .hero .gold-text { color: #8fd6dc; font-weight: 700; }
-.grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
-@media (min-width: 640px) { .grid { grid-template-columns: repeat(3, 1fr); } }
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+@media (min-width: 640px) { .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .exam-tile {
   background: var(--card); border: 1.5px solid var(--border); border-radius: var(--radius);
   padding: 14px; text-align: left; box-shadow: var(--shadow);
@@ -395,7 +395,7 @@ input, select, textarea { font-family: inherit; font-size: 1rem; }
 }
 .score-hero .big { font-size: 2.4rem; font-weight: 900; color: var(--heading); line-height: 1.1; }
 .score-hero .big span { font-size: 1.2rem; color: var(--muted); font-weight: 700; }
-.stat-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 14px; }
+.stat-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 14px; }
 @media (min-width: 640px) { .stat-grid { grid-template-columns: repeat(4, 1fr); } }
 .stat { background: var(--bg); border-radius: 10px; padding: 10px; text-align: center; }
 .stat .v { font-size: 1.25rem; font-weight: 800; color: var(--heading); }
@@ -654,7 +654,7 @@ input, select, textarea { font-family: inherit; font-size: 1rem; }
 /* Why MockMantra */
 .why-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
   margin-bottom: 8px;
 }
@@ -685,7 +685,7 @@ input, select, textarea { font-family: inherit; font-size: 1rem; }
 [data-theme="dark"] .subexam-chip.active { color: #eaf4fb; }
 
 /* ---------- Pricing plans ---------- */
-.plan-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin: 14px 0; }
+.plan-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 14px 0; }
 .plan-card {
   background: var(--card); border: 1.5px solid var(--border); border-radius: 12px;
   padding: 14px 10px; text-align: center; color: var(--text);
@@ -716,3 +716,35 @@ input, select, textarea { font-family: inherit; font-size: 1rem; }
 .ca-item:first-of-type { border-top: 0; }
 .ca-date { font-size: 0.78rem; font-weight: 800; color: var(--gold-dark); text-transform: uppercase; letter-spacing: 0.4px; }
 .ca-title { font-weight: 800; color: var(--heading); margin: 2px 0 4px; }
+
+/* ---------- Mobile header / layout fix (22 Dec 2026) ----------
+   Root cause: .topbar-inner was a non-wrapping flex row holding brand +
+   Dark + Low-data + pass chip + language toggle + Profile + Logout
+   (~700px of nowrap content). On a phone it overflowed the navy bar,
+   widening the whole page (cards cut on the left, big empty area on
+   the right) and pushing Profile/Logout onto the light page
+   background where their white text was invisible. */
+.topbar-inner { flex-wrap: wrap; }
+.brand { min-width: 0; }
+.exam-tile, .why-item, .plan-card, .stat { min-width: 0; overflow-wrap: break-word; }
+img { max-width: 100%; }
+
+@media (max-width: 640px) {
+  .container { padding: 12px; }
+  .topbar-inner { padding: 8px 12px; gap: 6px; }
+  .topbar-spacer { display: none; }
+  .brand { flex: 1 1 100%; font-size: 1.05rem; gap: 8px; }
+  .brand img { width: 32px; height: 32px; }
+  .brand small { font-size: 0.62rem; }
+  .btn-ghost-light { padding: 4px 9px; font-size: 0.78rem; }
+  .pass-chip { padding: 4px 8px; font-size: 0.72rem; }
+  .lang-toggle button { padding: 4px 8px; font-size: 0.75rem; }
+  .card { padding: 14px; }
+  .exam-tile { padding: 12px; }
+  .tile-top { flex-wrap: wrap; }
+  .exam-logo { min-width: 0; }
+  .exam-logo img { max-width: 84px; }
+  .journey-step { min-width: 0; flex-basis: calc(50% - 4px); }
+  .test-row { flex-wrap: wrap; }
+  .test-row .info { min-width: 0; }
+}
